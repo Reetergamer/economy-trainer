@@ -1,0 +1,169 @@
+ECONOMY: AUTHOR MAP AND THE GREAT DEPRESSION
+Revision notes prepared 29 November 2026
+
+SCOPE AND HOW TO USE THESE NOTES
+
+These notes cover John Kenneth Galbraith and Richard Peet/Elaine Hartwick in the supplied materials used through Session 5. Slides determine the main learning priorities. Assigned readings provide the authors' explanations and criticisms. The Depression section explicitly adds verified historical context to connect mechanisms that the slides introduce separately.
+
+An author reporting another economist's theory does not become its originator. Distinguish the theory being described, the textbook authors' interpretation, and the evidence offered for a criticism. Critical judgements below are attributed to their authors rather than treated as uncontested facts.
+
+JOHN KENNETH GALBRAITH: TWO COURSE CONNECTIONS
+
+1. The crash material in Sessions 3 and 4
+
+The Great Crash slide refers to Galbraith's The Great Crash, 1929 alongside credit-based securities speculation and Florida property speculation. The central course association is speculative asset purchases, borrowing, optimistic expectations and vulnerability when prices stop rising. The slide references the book rather than presenting its complete argument; it does not establish that the stock-market crash alone explains the entire Depression.
+
+2. The Affluent Society excerpt assigned in Session 5
+
+The principal connection to the session's title is conventional wisdom and the time-sensitivity of economic ideas. Galbraith argues that accepted ideas can retain authority because they are familiar, reassuring, convenient and endorsed by influential institutions. Acceptability and empirical adequacy are different tests. This is not a claim that every familiar idea is false.
+
+Conventional wisdom is not restricted to conservatives or liberals. Different groups can defend their own familiar interpretations. Established professional standing and intellectual investment also encourage resistance to challenges. Galbraith argues that changing events can eventually expose an interpretation's inadequacy, creating an opening for competing ideas. Do not turn this into a guarantee that a crisis automatically produces the best replacement policy.
+
+His balanced-budget example connects directly to the Depression. If private incomes and tax revenues collapse, a government trying to balance its budget by raising taxes and cutting expenditure can further weaken demand. With workers and machinery idle, additional spending can raise production and employment. A rule once considered financially prudent therefore needs evaluation against the circumstances in which it is used. This is not an argument for unlimited deficits in every situation.
+
+The broader supplied excerpt also develops these themes:
+
+- Historical change: ideas inherited from a world of widespread scarcity may become inadequate for relatively affluent economies. His criticism concerns failure to update ideas as circumstances change, rather than simply dismissing the achievements of their original authors.
+- Private and public provision: extensive private consumption can coexist with inadequate schools, public services and environmental conditions. Rising private production does not settle which collective needs are being met.
+- Consumer demand: advertising, salesmanship, status and imitation help shape wants. Preferences are not necessarily wholly independent of the producers responding to them.
+- Poverty and distribution: national affluence does not imply that poverty or large inequalities have disappeared.
+- Economic security: competition and business fluctuations expose people to risks that can arise from circumstances beyond their own performance. The reading questions treating insecurity as an unquestionable virtue of the system.
+- History of economic thought: Galbraith discusses the persistence of concerns about poverty, inequality and insecurity in the traditions of Smith, Ricardo, Malthus, Marx and Marshall. These remain those thinkers' arguments as interpreted by Galbraith.
+- Revisability: in the later-edition introduction, Galbraith acknowledges changing his earlier assessment of inflation as labour-market and institutional conditions changed. That is a historical reassessment, not a universal claim that one factor explains all inflation.
+
+Core name association: GALBRAITH -> conventional wisdom, changing economic circumstances, and the need to reassess inherited ideas. In the earlier crash material, also associate him with the analysis of speculation.
+
+RICHARD PEET AND ELAINE HARTWICK: TEXTBOOK AUTHORS AND CRITICS
+
+They wrote Theories of Development: Contentions, Arguments, Alternatives, from which several assigned excerpts are taken. Much of the text explains other people's work: Smith, Ricardo, Mill, List, Marshall, Schumpeter, Keynes, Solow, Romer, Hayek and Friedman. Keep those original attributions.
+
+Their own recurring concern is that economic theories and policies operate within historical institutions and unequal relations of power. They ask whose interests a theory represents, whose gains a policy produces, and whether conditional models justify broad claims about development and social welfare.
+
+CLASSICAL ECONOMICS AND TRADE
+
+- Human behaviour: they challenge the presentation of competitive, profit-seeking exchange as a universal account of human motivation. Cooperation and historically different social arrangements matter in their critique.
+- Historical and class setting: they interpret classical economics as connected to the rise of capitalist producers against the older feudal and mercantilist order. They challenge extending those historical commitments into supposedly universal and politically neutral prescriptions.
+- Socially constructed specialisation: Britain's cloth industry was supported by state policy, institutions and acquired skills. Existing national specialisation therefore need not be an unalterable natural destiny. This challenges conclusions about how specialisation arose and what development policies are appropriate; institutional influence does not, by itself, invalidate Ricardo's opportunity-cost arithmetic.
+- Distribution of trade gains: greater combined production does not alone specify the exchange ratio, each country's actual gains, or the gains of different social groups. They use terms of trade and power relations to challenge an automatic inference of universally shared benefit. Terms of trade are not a concept invented by Peet and Hartwick.
+- Unequal development: they argue that free trade between unequally developed economies can reinforce existing advantages. This overlaps with List's concern about established industrial powers and infant industries; it does not make every argument on the slide exclusively List's.
+
+Their England-Portugal discussion includes colonial extraction and Portugal's external deficits. The examination priority is the argument about institutions, terms of trade and unequal benefits; the reading's detailed historical commodities are supporting examples.
+
+NEOCLASSICAL ECONOMICS
+
+- Behavioural assumptions: they question the adequacy of perfectly informed, individually optimising actors as an empirical account of economic behaviour.
+- Models and applicability: mathematical coherence does not alone establish empirical accuracy or justify extending a model's conclusions beyond its assumptions.
+- Historical development: they stress industrial policies, protection and subsidies in countries often presented as examples of development through free markets alone.
+- Distribution and justice: they criticise moves from marginal-productivity explanations to the normative claim that existing rewards are necessarily fair or deserved. Their discussion includes J. B. Clark; do not attribute his distributive theory to Peet and Hartwick.
+
+The text also reports criticisms by Simon, Kahneman, Stiglitz and others. These remain those scholars' contributions. Detailed reading-only examples should not displace the main criticisms actually highlighted in the slides.
+
+KEYNESIANISM AND POSTWAR GROWTH
+
+They describe Keynes's demand, investment, confidence and employment mechanisms and the subsequent social-democratic and growth debates. These are not a separate original Peet-Hartwick model. Their interpretation emphasises the importance of public action and the social and distributional purposes it can serve.
+
+They distinguish social and military Keynesianism. Either category of spending can support demand, while its purpose and distribution of benefits differ. Military expenditure is not inherently the more economically relevant category.
+
+NEOLIBERALISM AND THE 1970s CRISIS
+
+- Crisis and interpretation: stagflation was real, but blaming social Keynesianism and concluding that it had to be abandoned was, in their account, a contested political interpretation. Hayek and Friedman gained influence within that debate.
+- Continued public expenditure: their military-Keynesianism discussion qualifies a simple narrative in which the neoliberal turn eliminated demand-supporting government expenditure.
+- Institutions: drawing on Polanyi, they argue that markets require political and legal construction. Recognising useful price signals does not prove that every state intervention is harmful.
+- Social and environmental costs: they challenge the inference that market prices necessarily represent all consequences relevant to development. Their criticism supports considering public objectives beyond private profitability.
+- Power and freedom: they ask whose freedom and bargaining power market-oriented reforms expand, and whose security or influence they reduce.
+- International lending: they connect IMF/World Bank lending and structural adjustment to policy changes in borrowing countries. They criticise tensions between reduced labour protection or public capacity and the goal of reducing poverty.
+
+These are the authors' critical interpretations. Do not convert them into a claim that every market, every reform or every country has identical outcomes. Mill's production/distribution distinction and List's infant-industry argument remain distinct contributions that their discussion draws upon.
+
+WHY THE GREAT DEPRESSION HAPPENED
+
+Verified historical context connecting the slide topics
+
+First distinguish three things: the earlier Florida property boom, the October 1929 stock-market crash, and the broader, prolonged Great Depression. A speculative episode, a financial-market collapse and a sustained contraction of production and employment are different phenomena that can interact.
+
+1. Speculation and financial vulnerability
+
+Florida experienced a major property boom and bust in the mid-1920s, before the 1929 stock-market crash. Optimism, property speculation and rapidly expanding credit exposed buyers and banks to losses. This is an earlier example of speculative vulnerability; it is not a complete causal explanation for the worldwide Depression.
+
+Stocks also rose strongly during the 1920s. Borrowing allowed investors to buy more shares than their own money alone would permit. This magnified gains while prices rose and vulnerability when they fell. Falling collateral values and demands to repay or provide additional funds could intensify selling.
+
+2. Weakening activity and the crash
+
+The American contraction began before the October crash. Monetary tightening in 1928-29 contributed to weaker activity. The crash then damaged wealth and confidence and increased uncertainty. Households postponed major purchases, such as cars, and businesses became more reluctant to invest. Do not look for a single news event that explains every sale or the entire downturn.
+
+3. Banking panics and monetary contraction
+
+From 1930, banking panics and failures deepened the crisis. Depositors sought cash, banks faced pressure and lending contracted. Friedman and Schwartz emphasised the Federal Reserve's failure to counter monetary contraction and provide reliable lender-of-last-resort support. The Fed also tightened again in 1931. Their argument concerns policy actions and omissions, not just one interest-rate increase or one crash day.
+
+4. Production, employment and spending reinforced one another
+
+Lower purchases meant fewer orders. Firms reduced output and employment. Lost wages weakened other businesses' sales, causing further cutbacks. A shop did not need to own shares to lose revenue when its customers lost their jobs. Keynes's demand framework explains how the economy could remain below full employment rather than promptly recovering through price adjustments alone.
+
+5. Deflation and debt made adjustment harder
+
+Falling incomes and spending placed downward pressure on prices. Lower prices did not automatically restore earlier sales because customers had less income or access to credit. Meanwhile, fixed money debts did not fall with firms' selling prices and revenues. Repayment became more burdensome relative to income, increasing defaults and pressure on banks. Financial contraction and falling spending therefore reinforced each other.
+
+6. International transmission
+
+The international gold standard transmitted monetary and deflationary pressures and constrained national responses. International trade and lending contracted as economies weakened. The Depression's global scale requires more than a story about Florida property or American shareholders alone.
+
+Economists debate the relative importance of particular causes and countries' experiences differ. This is a connected account of important mechanisms, not a claim that one universally accepted short list exhausts the historical literature.
+
+HOW THE COURSE'S EXPLANATIONS FIT
+
+- Early Hayek cycle account: credit expansion encourages an unsustainable structure of investment; the downturn exposes projects requiring adjustment and reallocation. Do not reduce this to the mere fact that loans must eventually be repaid.
+- Keynes: investment depends on expectations and financing conditions; insufficient aggregate demand can sustain low output and involuntary unemployment. Public spending can support demand when private spending is insufficient.
+- Friedman and Schwartz: monetary-policy failures and banking distress caused or permitted a severe contraction in money and intensified the downturn.
+- Galbraith in the crash discussion: speculative optimism and borrowing help explain financial fragility; the slide's book reference is not an exhaustive explanation of the Depression.
+
+These mechanisms concern different questions and can interact. Their policy conclusions nevertheless differ. Keep cause of the boom, trigger/amplification of the crash, propagation of the Depression, and proposed recovery policy separate.
+
+ACCURACY REPAIRS TO THE LATEST OIL-CRISIS ANSWER
+
+The user correctly identified the production-cost and household-purchasing-power channels. Four qualifications remain important:
+
+- Extra public spending can add inflationary pressure if demand rises relative to available production. It is not inevitably inflationary merely because prices are already high; available workers, inputs, capacity and the form of spending matter.
+- OPEC had five founding countries, including Venezuela outside the Middle East and non-Arab Iran.
+- A targeted embargo may completely stop participating exporters' sales to a particular destination while exports elsewhere continue.
+- The 1973 embargo involved participating Arab exporters in the OAPEC context, not OPEC's whole membership.
+
+SOURCES
+
+Course files (original locations):
+
+/Users/home/Documents/Allgemein Schule/Studium/Economy/3-Week/Sitzung3_Neoclassical Economics and Its Critics.pdf
+Crash material: PDF18-24. Similar material recurs in the Session4 Keynesian slides.
+
+/Users/home/Documents/Allgemein Schule/Studium/Economy/5-Week/Session 5 Growth Models Time.pdf
+Galbraith, The Affluent Society excerpt. Conventional wisdom: PDF7-12, printed6-17. Wider excerpt includes the later-edition introduction and historical discussions.
+
+/Users/home/Documents/Allgemein Schule/Studium/Economy/2-Week/Session 2 Classical Economics.pdf
+Peet/Hartwick's own classical critique: PDF22-26, printed41-45.
+
+/Users/home/Documents/Allgemein Schule/Studium/Economy/3-Week/Session 3 Neoclassical Economics.pdf
+Neoclassical critique: PDF7-11, printed48-52.
+
+/Users/home/Documents/Allgemein Schule/Studium/Economy/4-Week/Session 4 Keynesian Economics.pdf
+Keynesian mechanisms and social/military distinction: PDF3-6, printed56-59.
+
+/Users/home/Documents/Allgemein Schule/Studium/Economy/5-Week/Session 5 Neoliberalism.pdf
+Crisis interpretation: PDF3-4, printed77-78. Lending and adjustment: PDF13-19. Neoliberal critique: PDF25-27, printed99-101.
+
+External verification for the added historical connections:
+
+Federal Reserve Bank of Atlanta, Droning through the Roaring Twenties, section on the Florida boom:
+https://www.atlantafed.org/who-we-are/atlanta-fed-history/first-75-years/droning-through-the-roaring-twenties
+
+Federal Reserve History, Stock Market Crash of 1929:
+https://www.federalreservehistory.org/essays/stock-market-crash-of-1929
+
+Federal Reserve History, Banking Panics of 1930-31:
+https://www.federalreservehistory.org/essays/banking-panics-1930-31
+
+Ben Bernanke, Money, Gold, and the Great Depression (2004):
+https://www.federalreserve.gov/boarddocs/speeches/2004/200403022/default.htm
+
+Federal Reserve History, Oil Shock of 1973-74:
+https://www.federalreservehistory.org/essays/oil-shock-of-1973-74
+
+END OF REVISION NOTES

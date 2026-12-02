@@ -1,0 +1,571 @@
+WEB EDITION: explanations and figure-reading notes. Original figures are available in your course slide decks.
+
+Session 5: Time-sensitivity of Economic Models: Keynesianism, Growth and the Neoliberal Turn
+OFFLINE STUDY GUIDE
+Complete slide coverage, with the slides as the primary source and assigned readings used to explain mechanisms.
+Work through each consecutive four-slide block, answer its four comprehension questions, then check the separate answer book. The vocabulary list is at the end.
+Diagram images and source PDFs are included for offline use. Hypothetical examples are teaching applications, not additional historical observations.
+Sharing edition: no previous scores, personal study checkpoint or written responses are included. Track your own progress in the offline trainer.
+The 22 lecture slides determine the learning and question scope. Assigned readings supply explanations, causal context and qualifications. Precise reading-only examples are not examination trivia.
+Page references are PDF positions counted from the first page of each supplied file. The Galbraith reading contains two printed book pages on many PDF pages; printed pagination is not substituted for PDF positions.
+Session 5 Growth Models Time.pdf contains John Kenneth Galbraith’s The Affluent Society, rather than a technical Solow-Romer chapter. Its relevant contribution concerns changing circumstances and established economic ideas.
+The 20-10 notes and relevant 27-10 notes are supplementary recollections. Their graph descriptions, 1930s inflation wording and Beveridge association require explicit correction against the slides and readings.
+The date 15-12 in 20-10.rtf is an unverified note, not an official personal examination confirmation.
+Setup slides and the media prompt are retained for orientation. No unseen video content is invented or tested. Numerical examples labelled hypothetical are not historical estimates.
+
+
+Block S5-B1: slides 1-4
+
+Slide 1: Economy: the setting for Session 5
+Connection: This opens the session and establishes its course context.
+This title page identifies the Economy course and its lecturer, Ulrich Glassmann. It contains no economic proposition to memorise. Its role is to mark a new session after the study of the Great Depression and Keynesianism.
+The session examines why an approach that gained authority during one crisis lost political authority during another. Keep three levels distinct: a model’s assumptions, the historical circumstances in which a policy is applied, and the political argument about which policy should be chosen.
+Sources: S5 slides, PDF p.1
+
+Slide 2: Depression, neoliberal turn, varieties of capitalism
+Connection: The title page becomes a map of the historical and comparative argument.
+The sequence moves from Session 4, on the Great Depression and the rise of Keynesianism, to Session 5, on the time-sensitivity of economic models and the neoliberal turn. Session 6 compares varieties of capitalism. The connecting question is how economic ideas interact with historical conditions and institutions.
+The Great Depression made unemployment and unused productive resources central problems for John Maynard Keynes. The 1970s brought weak growth and unemployment alongside inflation. This session asks why that combination challenged familiar policy expectations. The later comparison of capitalist institutions helps explain why countries need not respond identically to an international shock.
+Sources: S5 slides, PDF p.2
+
+Slide 3: Time-sensitivity: ideas can outlast their circumstances
+Connection: The course map is narrowed to the intellectual problem behind a change of policy.
+This repeated course outline emphasises the current session rather than introducing another theory. Time-sensitivity means that a model’s usefulness depends partly on the circumstances to which it is applied. A model explaining idle factories and insufficient demand may require modification when energy costs rise sharply or productive capacity becomes a binding constraint.
+John Kenneth Galbraith supplies assigned-reading context. In The Affluent Society he argues that ideas can remain socially acceptable after the world they explain has changed. His conventional-wisdom argument concerns the persistence of accepted explanations; it is not proof that every established theory is false. Apply that caution symmetrically to Keynesianism and its market-oriented challengers.
+Sources: S5 slides, PDF p.2,3; S5 assigned reading: Growth Models Time, PDF p.5,7,8,9,10,11,12
+
+Slide 4: Why Keynesianism declined and neoliberalism rose
+Connection: Time-sensitivity becomes the specific historical question.
+The guiding question requires an explanation of historical change, not merely a list of rival economists. Changing economic problems weakened confidence in familiar demand management; Friedrich Hayek and Milton Friedman offered influential criticisms; political leaders and international institutions translated market-oriented ideas into policies.
+Richard Peet and Elaine Hartwick stress that the 1970s crisis was open to several interpretations. Oil costs, productivity difficulties and political conflict cannot simply be reduced to a mistake by Keynes. Their reading distinguishes real economic problems from the argument that abandoning social Keynesianism was the necessary solution. The learning task is to explain stagflation and then assess why one interpretation became politically influential.
+Sources: S5 slides, PDF p.4; S5 assigned reading: Neoliberalism, PDF p.2,3,4
+
+FOUR COMPREHENSION QUESTIONS
+1. [S5-B1-C1] What does time-sensitivity mean when comparing economic models?
+2. [S5-B1-C2] Why does comparing the 1930s with the 1970s matter for the question about Keynesianism?
+3. [S5-B1-C3] How does John Kenneth Galbraith explain the persistence of economic ideas?
+4. [S5-B1-C4] Why is the rise of neoliberalism more than a comparison of rival economists?
+
+Block S5-B2: slides 5-8
+
+Slide 5: Keynes versus Hayek: a media prompt
+Connection: The next two slides make the introductory contrast explicit.
+The slide links to a video titled Keynes vs. Hayek - The Fight of the Century. Its purpose is to introduce or revisit the disagreement between John Maynard Keynes and Friedrich Hayek before the two schematic diagrams.
+The supplied slide contains a title and a viewing instruction, not a transcript. No particular scenes or conclusions are attributed to the video here. The learnable comparison is explained from the diagrams and assigned reading: Keynesian demand management addresses inadequate spending and idle resources; the Hayek-associated comparison stresses productive constraints and price coordination.
+Source qualification / correction:
+The linked video was not treated as watched material. Its URL alone does not establish its contents.
+Sources: S5 slides, PDF p.5
+
+Slide 6: Keynes: demand management with unused capacity
+Connection: The introductory contrast becomes a model with explicit spare-capacity assumptions.
+The diagram represents a strongly simplified Keynesian depressed economy. The vertical axis is the price level; the horizontal axis is real gross domestic product, the volume of production adjusted for price changes. Red downward-sloping lines show aggregate demand before and after expansion. The horizontal supply line represents a range in which firms can increase output while prices and wages remain relatively sticky.
+John Maynard Keynes’s premise is that resources can remain unemployed because planned spending is too low. Additional demand gives firms a reason to use idle workers and equipment. The rightward movement between the two black equilibrium points therefore raises real output at the same depicted price level. Public spending is one way to start this process; the diagram abstracts from the multiplier and financing details.
+The conclusion depends on the supply assumption. No inflation describes this horizontal-supply illustration, not a universal promise about every Keynesian policy or historical period. Galbraith’s assigned account explains why deficit spending could chiefly restore production during a severe depression, while allowing that prices might also recover from previous deflation.
+Illustrative application: Hypothetical example: a furniture workshop has idle machines and unemployed workers because orders are scarce. Additional public orders raise production before the workshop needs to bid up wages or buy scarce equipment. This illustrates the assumed range; it is not historical data.
+Figure: Course files: 5-Week/Sitzung5_Neoliberalism.pdf, PDF p.6
+Vertical axis: price level. Horizontal axis: real GDP. No numerical historical observations are plotted.
+Solid red: initial aggregate demand. Dashed red: higher aggregate demand. Red arrows show a shift, not movement along one unchanged curve.
+Black horizontal line: aggregate supply over a spare-capacity range. The black dots have the same price and different output levels.
+The no-inflation result depends on the flat supply assumption; bottlenecks or rising costs can change it.
+Source qualification / correction:
+Do not infer that demand stimulus is inflation-free in every economy or useful only during deflation.
+Sources: S5 slides, PDF p.6; S5 assigned reading: Growth Models Time, PDF p.10,11; Supplementary notes 20-10, PDF p.1; Supplementary notes 27-10, PDF p.1
+
+Slide 7: The supply-side comparison: capacity and inflation
+Connection: Changing the supply assumption changes the result of increased demand.
+The Hayek-associated diagram uses the same axes but makes aggregate supply vertical at a given productive capacity. The question is what happens when spending increases while output cannot expand in response. Moving demand from its solid to its dashed red position then raises the price level at unchanged output on the original vertical supply line.
+The blue arrows show a different operation: increased productive capacity shifts supply right. Comparing the black dots on the same demand curve, this permits more real output at a lower price level. Investment, improved productive organisation and technological progress can expand capacity; the slide does not establish that foreign or external investment is the only route.
+Friedrich Hayek’s wider argument concerns dispersed knowledge and market coordination. Prices help people adjust plans without any one planner possessing all the information. The diagram is a course illustration of a capacity-constrained supply-side argument, not a complete statement of Hayek’s business-cycle theory. Its conclusion is conditional: raising demand alone cannot create the real resources that the vertical supply assumption treats as fixed.
+Illustrative application: Hypothetical example: a factory already uses all available machines and shifts. More orders can increase selling prices before output expands. Installing equipment later expands capacity. Buying it also creates some demand, but the blue arrows represent its effect on supply.
+Figure: Course files: 5-Week/Sitzung5_Neoliberalism.pdf, PDF p.7
+Vertical axis: price level; horizontal axis: real GDP. There is no numerical historical scale.
+Solid vertical black line: initial supply. Dashed vertical black line: expanded capacity.
+Solid and dashed red lines represent different demand levels. With initial supply fixed, higher demand raises price without raising output.
+Blue arrows shift supply right. On either unchanged demand curve, this raises output and lowers price in the illustration.
+The four dots compare distinct changes; they do not necessarily form one chronological sequence.
+Source qualification / correction:
+Vertical supply is a schematic course comparison, not a claim that actual short-run supply is always vertical.
+The notes confuse supplier decisions with a demand shift. Capacity expansion shifts aggregate supply here.
+Sources: S5 slides, PDF p.7; S5 assigned reading: Neoliberalism, PDF p.6,7; Supplementary notes 20-10, PDF p.1; Supplementary notes 27-10, PDF p.1
+
+Slide 8: Postwar policy and Solow’s long-run growth question
+Connection: The short-run diagrams lead to the question of how capacity grows over time.
+The slide brings together two policy settings and a different theoretical question. Keynesian demand management could coexist with social-democratic welfare arrangements. William Beveridge’s 1942 report belongs to the history of social security. Military Keynesianism instead refers to supporting activity through military expenditure. Both forms of spending affect demand, but their purposes, beneficiaries and outputs differ.
+Robert Solow’s growth model asks how productive capacity develops over a long period. Adding capital per worker faces diminishing returns if technology is fixed: another machine is usually less productive when workers already have many machines. In the basic framework, sustained growth in output per worker therefore depends on technological progress treated as exogenous. Exogenous means outside the model’s explanation, not necessarily imported from abroad.
+A steady state is a stable growth configuration, not necessarily zero total growth. Distinguish raising current utilisation of capacity from raising future capacity or productivity. Solow’s growth-accounting work also identifies changes not explained by measured inputs. That residual is broader than a direct measurement of pure invention and should not be equated with the model itself.
+Source qualification / correction:
+Beveridge and military Keynesianism are separate items; the notes wrongly merge them.
+The growth model and growth-accounting residual are related but distinct; technology being exogenous does not mean it has no economic causes.
+Sources: S5 slides, PDF p.8; S5 assigned reading: Neoliberalism, PDF p.3,4; Supplementary notes 27-10, PDF p.1; Robert Solow, Technical Change and the Aggregate Production Function (1957) <https://la.utexas.edu/users/hcleaver/330T/350kPEESolowTechChange.pdf>
+
+FOUR COMPREHENSION QUESTIONS
+1. [S5-B2-C1] Why does higher aggregate demand raise output at unchanged prices in the simplified Keynesian diagram?
+2. [S5-B2-C2] What changes when aggregate supply is vertical in the Hayek-associated comparison?
+3. [S5-B2-C3] How do Beveridge’s welfare-state context and military Keynesianism differ?
+4. [S5-B2-C4] What does exogenous technical progress mean in Robert Solow’s basic growth framework?
+
+Block S5-B3: slides 9-12
+
+Slide 9: Paul Romer: technological change inside the explanation
+Connection: Romer addresses the process left outside the basic Solow framework.
+Paul Romer’s new growth theory changes the treatment of technical progress. Instead of treating improvements in technology as unexplained, it connects them to economic activity: research, skills, incentives and investment in creating ideas. The question becomes why people devote resources to innovation and how the resulting knowledge affects production.
+Knowledge differs from an ordinary rival input. One machine cannot normally serve two factories simultaneously, but an idea can inform many activities without being used up. Creating it may be costly while applying it repeatedly can be relatively cheap. Knowledge accumulation can therefore support increasing returns at the economy’s level, even where an individual physical input still has diminishing marginal returns.
+The slide’s statement that knowledge and technology are products of increasing returns compresses the argument. A clearer sequence is that purposeful activity produces ideas; the properties and accumulation of ideas can generate increasing returns and sustained growth. This does not mean every firm or research project succeeds. Innovation is brought into the explanation rather than left as an external assumption.
+Illustrative application: Hypothetical example: a research team develops a production method. Several firms can learn it without the knowledge disappearing from the first firm. Discovery still required resources, and secrecy or legal rights may restrict access.
+Source qualification / correction:
+Interpret the slide’s compressed wording through the mechanism of knowledge creation, reusable ideas and spillovers. Increasing returns do not automatically produce every innovation.
+Sources: S5 slides, PDF p.9,10; Paul Romer, Increasing Returns and Long-Run Growth (1986) <https://paulromer.net/speeding-up-and-missed-opportunities-evidence/IncreasingReturns.pdf>
+
+Slide 10: Knowledge diffusion and public institutions
+Connection: The knowledge mechanism leads to the places and institutions that enable it.
+The contrast between a resource-based and a knowledge-based economy highlights different mechanisms, not completely separate historical worlds. Adding a physical input while other inputs remain fixed can produce diminishing marginal returns. Knowledge can be reused, combined with other ideas and diffused between people and firms, making increasing returns possible.
+Paul Romer’s perspective gives institutions an economic role. Universities educate workers, conduct research and help knowledge circulate. Public infrastructure, reliable administration and a workable legal environment can also make private activity more productive. The question is what institutions do, rather than assuming that either more state spending or less state spending always causes growth.
+Space matters because firms, capabilities and institutions are not evenly distributed. Proximity can ease communication, recruitment and cooperation, so knowledge spreads more effectively in some places than others. This helps explain concentrations of innovative activity. It also complicates a simple antistate account: markets can reward innovation while public institutions provide conditions that make innovation possible. Creating an institution is not by itself a guarantee of successful development.
+Illustrative application: Hypothetical example: a region links an engineering university to local firms. Graduates and research contacts help firms adopt methods. This is a possible channel, not proof that building any university creates a successful cluster.
+Sources: S5 slides, PDF p.9,10; Paul Romer, Increasing Returns and Long-Run Growth (1986) <https://paulromer.net/speeding-up-and-missed-opportunities-evidence/IncreasingReturns.pdf>
+
+Slide 11: Myrdal, Krugman and Porter: regional concentration
+Connection: Uneven diffusion becomes an explanation of persistent regional concentration.
+Gunnar Myrdal challenges automatic regional catch-up. A successful centre can attract skills, investment and business from surrounding areas. Losing resources can weaken a poorer region’s employment, tax base and capacity to improve, reinforcing its disadvantage. Myrdal calls adverse effects on other regions backwash effects. Spread effects are countervailing benefits transmitted outward, such as greater demand for a neighbouring region’s products.
+Paul Krugman’s new economic geography explains how increasing returns, transport costs and market size can make concentration self-reinforcing. Firms gain from proximity to customers and suppliers; concentration enlarges the market further. Michael Porter’s related cluster and competitiveness approach focuses on geographically connected industries and supporting institutions. It should not be treated as identical to Krugman’s formal framework.
+Path dependence means earlier developments shape later opportunities. An established cluster continues attracting activity because useful networks and capabilities already exist there. This supplies a mechanism beyond Ricardo’s comparative advantage, without proving that opportunity costs or resource endowments never matter. Market integration can therefore create growth and persistent spatial inequality together.
+Illustrative application: Hypothetical example: graduates leave a small town for an established technology centre. Their loss is a backwash effect on the town. If the centre buys components from town businesses, that outward demand benefit is a spread effect.
+Source qualification / correction:
+Explicit correction: the slide mislabels centres attracting capital and labour as spread effects. Adverse draining effects are backwash; spread denotes outward benefits.
+Krugman and Porter share an interest in geographic concentration but have distinct frameworks.
+Sources: S5 slides, PDF p.11; Gunnar Myrdal, Economic Theory and Under-developed Regions <https://duncankennedy.net/wp-content/uploads/2024/01/g.-myrdal-economic-theory-and-underdeveloped-regions.pdf>; Paul Krugman, Increasing Returns and Economic Geography <https://www.nber.org/papers/w3275>; Michael Porter, The Competitive Advantage of Nations (1990) <https://economie.ens.psl.eu/IMG/pdf/porter_1990_-_the_competitive_advantage_of_nations.pdf>
+
+Slide 12: Centre-periphery: missing factors or unequal relations?
+Connection: Regional concentration opens a wider debate about the source of inequality.
+Centre-periphery debates ask why some places accumulate advantages while others remain subordinate or grow slowly. One explanation focuses on missing internal factors: investment, skills, infrastructure or capable institutions. In a catch-up view, reducing these deficiencies can help a peripheral economy increase productivity.
+Dependency theory and world-systems theory instead emphasise relationships between centres and peripheries. They ask whether peripheral economies supply resources, labour or other advantages on terms that support accumulation in the centre while constraining their own development. Centre and periphery may therefore be connected positions rather than independent stages on one ladder.
+The contrast affects policy. An internal-deficiency account emphasises local capabilities; dependency approaches also ask who controls production, finance and trade and captures the gains. These are broad families of explanation, not complete descriptions of every country. Weak institutions and unequal external relationships can operate together. The word backward reports a classification in these debates and should not become a neutral judgement about the people of a region.
+Sources: S5 slides, PDF p.12
+
+FOUR COMPREHENSION QUESTIONS
+1. [S5-B3-C1] How does Paul Romer change the treatment of innovation compared with the basic Solow framework?
+2. [S5-B3-C2] Why can universities and public institutions matter in a knowledge economy?
+3. [S5-B3-C3] Correctly distinguish Gunnar Myrdal’s backwash and spread effects.
+4. [S5-B3-C4] How does a dependency explanation differ from a missing-growth-factors explanation of peripheral poverty?
+
+Block S5-B4: slides 13-16
+
+Slide 13: Bretton Woods and the postwar international order
+Connection: Development policy is placed inside its international monetary framework.
+The postwar order combined domestic choices with international institutions. The World Bank’s reconstruction role developed into longer-term development financing. The International Monetary Fund addressed balance-of-payments difficulties and monetary cooperation. External payment problems differ from a government budget deficit, although the two can interact.
+The arrangements designed at Bretton Woods in 1944 linked currencies to the US dollar through adjustable parities. The dollar was convertible into gold for foreign official holders at the official parity. This anchor aimed to support monetary stability and trade. Distinguish conference design from legal establishment and the later start of lending operations.
+President Richard Nixon suspended official dollar-gold convertibility in August 1971. The transition did not finish in one day: attempted revised parities followed, and major currencies moved to floating in 1973. Floating allowed exchange values to vary rather than being maintained at old dollar parities. It did not mean the dollar ceased to be an important reserve or payments currency. This changing framework affected the room available for national economic policy.
+Figure: Course files: 5-Week/Sitzung5_Neoliberalism.pdf, PDF p.13
+Building photographs identify the financial institutions; they contain no data on lending outcomes.
+The meeting photograph illustrates the institutional setting; do not infer an economic result from those pictured.
+Source qualification / correction:
+The slide’s 1944 Bank date refers to the founding conference/design; legal establishment and operations are separate.
+Dollar-gold convertibility was an official international commitment, not universal domestic gold convertibility.
+The dollar retained major international roles after fixed parities ended.
+Sources: S5 slides, PDF p.13; S5 assigned reading: Neoliberalism, PDF p.13,14; Federal Reserve History, Closing the Gold Window <https://www.federalreservehistory.org/essays/gold-convertibility-ends>; World Bank Group Archives, institutional history <https://www.worldbank.org/en/archive/history>; IMF institutional history: conference, legal establishment and operations <https://www.elibrary.imf.org/display/book/9781589066250/C1.xml>
+
+Slide 14: The monetary-policy trilemma
+Connection: The exchange arrangement raises the question of which policy freedoms can coexist.
+The trilemma concerns fixed exchange rates, unrestricted international capital movements and independent monetary policy. In the standard framework a country cannot fully maintain all three together. Funds can move between currencies when interest rates or expected returns differ. Defending a fixed rate can therefore force a central bank to align policy with external conditions.
+Fixed rates plus free capital movement constrain monetary autonomy. Free capital movement plus monetary autonomy require exchange-rate flexibility. Fixed rates plus some autonomy require capital controls. These are choices between combinations, not proof that any one objective is intrinsically bad.
+This helps explain the limits of national demand management in an open economy. A central bank may want to respond to domestic unemployment, but exchange commitments and capital flows restrict its room to act. Bretton Woods did not remove the trilemma: restrictions on capital movement helped make adjustable fixed rates compatible with some domestic autonomy. Growing pressure on the arrangement made these choices harder to sustain. The framework identifies a constraint; it does not by itself explain every event in the system’s breakdown.
+Illustrative application: Hypothetical example: a country fixes its currency and allows unrestricted capital flows. Lowering interest rates independently may encourage funds to move abroad. Defending the fixed rate then limits how long that policy can continue.
+Sources: S5 slides, PDF p.14; Ben Bernanke, Globalization and Monetary Policy (2004) <https://www.federalreserve.gov/boarddocs/speeches/2004/20041014/default.htm>
+
+Slide 15: Stagflation and the challenge to demand management
+Connection: International constraints meet a domestic crisis that challenged familiar expectations.
+Stagflation combines weak activity and high unemployment with inflation. It challenged a simple expectation that expansion would reduce unemployment and restraint would reduce inflation. When the problem includes higher production costs, stimulus may support employment without removing those costs. Restraining spending may reduce price pressure while worsening unemployment.
+Milton Friedman argued that monetary policy cannot permanently hold unemployment below the level consistent with real economic conditions merely by generating inflation. Expectations and adjustment matter. This concerns the limits of a lasting inflation-employment trade-off, not a denial that monetary disturbances affect employment in the short run. His monetarism also should not be reduced to a promise that the interest-rate instrument controls prices directly and precisely.
+Friedrich Hayek gained influence by questioning officials’ ability to coordinate the economy and stressing price information. Neoliberal advocates concluded that market competition should have greater scope and state and union influence should be reduced. Peet and Hartwick treat this as a political interpretation, not the only possible deduction from the crisis. The difficulty of the shock does not make every Keynesian measure useless.
+Source qualification / correction:
+The claim that Keynesian theory cannot accommodate simultaneous inflation and unemployment is too broad; the reading calls policy difficult, not impossible.
+Friedman’s limitation concerns sustained real effects and a permanent trade-off, not the absence of all short-run real effects.
+The call to free markets from state and union interference is the policy conclusion under study, not an uncontested fact.
+Sources: S5 slides, PDF p.15; S5 assigned reading: Neoliberalism, PDF p.3,4,6,8,9; Milton Friedman, The Role of Monetary Policy (1968) <https://fraser.stlouisfed.org/files/docs/publications/aer/aer_1968_friedman_role_monetary_policy.pdf>
+
+Slide 16: Cost-push inflation and a mixed policy problem
+Connection: The policy crisis is unpacked into the mechanisms behind prices and activity.
+Stagnation plus inflation describes a different setting from the stylised depression on slide 6. Insufficient spending can explain idle resources, but does not by itself explain prices rising simultaneously. A sharp increase in energy costs supplies a mechanism: firms face higher costs, raise some prices and reduce marginal production or employment, while households lose purchasing power.
+The question mark beside demand-gap unemployment signals that diagnosis matters. Unemployment cannot automatically be assigned to one uniform lack of aggregate demand. Cost shocks, industrial changes and demand responses can interact. Higher fuel bills can also reduce households’ spending on other products, so an initial supply disturbance can subsequently weaken demand.
+The result is a policy dilemma, not proof that all state action fails. Expansion can cushion employment but add to price pressure; contraction can restrain demand while aggravating production losses. A useful model must include the relevant shock and constraints before its policy conclusion is transferred to a different period. Oil explains an important channel rather than every aspect of 1970s performance.
+Illustrative application: Hypothetical example: imported fuel doubles in price. A transport firm raises fares and cuts marginal services; passengers have less money for other purchases. Price pressure and weaker activity coexist. These are illustrative numbers, not historical estimates.
+Sources: S5 slides, PDF p.16; S5 assigned reading: Neoliberalism, PDF p.3,4
+
+FOUR COMPREHENSION QUESTIONS
+1. [S5-B4-C1] What were the distinct IMF and World Bank roles in the postwar order?
+2. [S5-B4-C2] Why can fixed exchange rates, free capital flows and independent monetary policy not fully coexist?
+3. [S5-B4-C3] Why did stagflation challenge a simple demand-management response?
+4. [S5-B4-C4] What is the safe interpretation of Milton Friedman’s claim about monetary policy and employment?
+
+Block S5-B5: slides 17-20
+
+Slide 17: Suez, producer power and the formation of OPEC
+Connection: The cost shock is traced to changing power over a crucial input.
+The oil shock had an institutional history. European imperial influence and multinational concessions had given outside companies considerable power over Middle Eastern oil. Producer states increasingly contested prices and revenues set within that system. Iran, Iraq, Kuwait, Saudi Arabia and Venezuela founded OPEC in 1960 to coordinate petroleum-exporter interests.
+The 1956 Suez crisis illustrates weakening European imperial power but needs careful description. Egyptian president Gamal Abdel Nasser nationalised the canal company. Israel, Britain and France attacked Egypt. US and Soviet pressure, together with action through the United Nations, contributed to ending the intervention and securing withdrawal. The superpowers did not jointly take ownership or operational control of the canal.
+The link to later stagflation is a shift in bargaining power, not a sequence in which Suez automatically caused the oil shock. The canal was a strategic transport route; OPEC represented oil exporters. The slide links them to show that energy supplies and prices are embedded in international power relations rather than determined in a politically empty market.
+Figure: Course files: 5-Week/Sitzung5_Neoliberalism.pdf, PDF p.17
+Map: Suez Canal zone, Sinai, Egypt and neighbouring territory. Blue arrows show Israeli troop movements; the legend distinguishes British, French and Israeli paratroops.
+It illustrates the 1956 conflict, not the 1973 embargo or an oil-price series.
+Troop symbols do not demonstrate US-Soviet ownership or joint operation of the canal.
+Source qualification / correction:
+Explicit correction: superpower pressure helped end the intervention; took control is misleading as a claim of joint ownership or operation.
+OPEC is not exclusively Arab: its founders included Iran and Venezuela.
+Sources: S5 slides, PDF p.17; US Department of State, Suez Crisis, 1956 <https://history.state.gov/milestones/1953-1960/suez>; OPEC, 60th Anniversary Book <https://www.opec.org/opec_web/static_files_project/media/downloads/publications/60thAnniversaryBook_LOWResolution72dpi.pdf>
+
+Slide 18: The embargo and the imported energy-cost shock
+Connection: The development of producer power is connected to a specific supply-shock mechanism.
+The Seven Sisters were seven multinational oil companies dominant in the earlier international industry. Five were US-based; the other two were BP and Royal Dutch/Shell. They were not all Standard Oil descendants, as the slide claims. Some had that origin and others did not. The economic point is corporate concentration and the producer states’ challenge to it.
+Coordination can influence prices when restricted supply makes an essential input more expensive. OPEC pursued control over prices and revenues. The specific 1973 embargo, however, was imposed by Arab exporters associated with OAPEC in the context of war and US support for Israel. It should not be attributed indiscriminately to every OPEC member. Production restrictions, price decisions and embargo measures were related but distinct.
+For importers, expensive oil raised production and transport costs while transferring purchasing power to exporters. Prices could rise while activity and employment weakened. This contributed to stagflation and the end of the postwar boom, with different national effects. Later OPEC quota arrangements should not be projected backwards as a fully developed uniform system at its founding.
+Figure: Course files: 5-Week/Sitzung5_Neoliberalism.pdf, PDF p.18
+Upper photograph: first OPEC conference, Baghdad, 1960. Lower photograph: later headquarters event, Vienna, 2010.
+The 2010 picture provides institutional context, not evidence of decisions in 1973.
+Source qualification / correction:
+Not all Seven Sisters descended from Standard Oil.
+The Arab exporter/OAPEC embargo is distinct from all OPEC membership.
+Oil contributed to stagflation without completely explaining every national outcome.
+Sources: S5 slides, PDF p.18; S5 assigned reading: Neoliberalism, PDF p.3,15; OPEC, 60th Anniversary Book <https://www.opec.org/opec_web/static_files_project/media/downloads/publications/60thAnniversaryBook_LOWResolution72dpi.pdf>; US Department of State, Foreign Relations of the United States, Energy Crisis 1969-1974 <https://history.state.gov/historicaldocuments/frus1969-76v25/preface>
+
+Slide 19: Political leverage and governments’ responses
+Connection: The shock becomes a problem of political bargaining and policy response.
+The magazine cover presents a contemporary European framing of the crisis: oil-exporting rulers appeared able to pressure industrialised countries. The image documents political representation, not a neutral analysis of all causes. The leverage depended on importers’ need for an essential input that could not be replaced quickly.
+The slide reports increased public spending in many European countries to cushion the shock. This could support demand and incomes, but did not itself produce cheaper oil or reverse the loss of purchasing power to exporters. Persistent inflation made the balance between employment support and price stability more difficult.
+Britain illustrates severe problems, not an identical experience everywhere. Peet and Hartwick distinguish crisis conditions from their political interpretation. Confidence in social Keynesianism declined while market-oriented critics identified state intervention and unions as obstacles. The policy argument therefore combined a diagnosis of economic constraints with a political judgement about responsibility. The next graph checks the temptation to turn this broad story into one uniform national outcome.
+Figure: Course files: 5-Week/Sitzung5_Neoliberalism.pdf, PDF p.19
+Der Spiegel cover dated 12 November 1973 frames oil exporters as confronting Europe. Treat the words and imagery as contemporary framing.
+The cover is not a statistical comparison or a direct measure of political success.
+Source qualification / correction:
+Influence over energy prices does not establish that exporters achieved every political objective.
+The slide identifies especially severe problems in some countries, not identical failure everywhere.
+Sources: S5 slides, PDF p.19; S5 assigned reading: Neoliberalism, PDF p.3,4
+
+Slide 20: Cross-country stagflation outcomes
+Connection: The crisis account is checked against evidence of different national outcomes.
+The Scharpf figure puts inflation on the vertical axis and unemployment on the horizontal axis for OECD countries over 1973-1983. Farther right means more unemployment; higher up means more inflation. Each point summarises a country during the period. It is not a time path showing that country before and after the oil shock.
+Variation is the central finding. Great Britain has high inflation and substantial unemployment. The United States has lower inflation than Britain but considerable unemployment. Austria and Germany have comparatively low inflation; Austria also has lower unemployment than Germany. Switzerland lies near the lower left; Ireland lies high and far right. These relative comparisons do not require invented precise coordinates from the reproduction.
+The graph complicates a claim of identical policy failure or one unavoidable common trade-off. The printed R = 0.33 indicates a positive cross-country association, not a causal mechanism. Explaining national differences requires further evidence about policies, institutions and exposure to shocks. That need for comparative explanation is a bridge to the next session.
+Figure: Course files: 5-Week/Sitzung5_Neoliberalism.pdf, PDF p.20
+Vertical: inflation 1973-83; horizontal: unemployment 1973-83, rates in percentage terms. The underlying series and complete averaging conventions are not supplied.
+Each point is a country summary, not a year. GB: Great Britain; CH: Switzerland; NL: Netherlands; NZ: New Zealand; IRE: Ireland; AUS’LIA: Australia, distinct from AUSTRIA.
+Circles around GB and USA are emphasis annotations, not confidence intervals.
+Austria and Germany have comparatively low inflation; Britain and Ireland are higher. Avoid fabricated exact values.
+R: 0.33 is a correlation, not proof that inflation causes unemployment or one policy caused both.
+The caption says OECD and includes non-European countries despite the reproduced article heading mentioning Western Europe.
+Source qualification / correction:
+The figure cannot identify causes or rank complete policy regimes.
+Period summaries are not exact endpoints of a ten-year trajectory.
+Sources: S5 slides, PDF p.20
+
+FOUR COMPREHENSION QUESTIONS
+1. [S5-B5-C1] How did changing oil-producer power contribute to stagflation?
+2. [S5-B5-C2] Why must OPEC and the 1973 Arab oil embargo be distinguished?
+3. [S5-B5-C3] What can public spending cushion after an imported energy-price shock, and what can it not immediately reverse?
+4. [S5-B5-C4] What is the main lesson and limitation of the Scharpf graph?
+
+Block S5-B6: slides 21-22
+
+Slide 21: The neoliberal turn as a political package
+Connection: The crisis discussion leads to the programme that gained political influence.
+The slide connects the change of ideas to Margaret Thatcher and Ronald Reagan and quotes George Monbiot’s critical account. Policies include tax reductions, weakening unions, deregulation, privatisation, outsourcing and competition in public services. Their common direction is a larger role for markets and private enterprise.
+The proposed mechanism is that incentives and competition improve efficiency and investment while reducing restrictions attributed to government and labour organisations. The critical question is whose opportunities expand and whose bargaining power or security diminishes. Peet and Hartwick argue that markets require institutions and prices can omit social and environmental costs. This challenges a broad policy inference without denying that prices convey useful information.
+Monbiot’s claim about imposition without democratic consent is an attributed interpretation. Lending conditions can constrain choices, but domestic support and institutional arrangements differ between cases. Neoliberalism is both an economic argument and a political project with contested consequences. The turn also did not abolish all public spending: the reading’s military-Keynesianism discussion illustrates how actual policies can combine elements from different traditions.
+Figure: Course files: 5-Week/Sitzung5_Neoliberalism.pdf, PDF p.21
+The photograph shows Reagan and Thatcher, political figures associated with the neoliberal turn.
+The Monbiot passage is a critical interpretation from 2016, not a statistical evaluation of every policy listed.
+Source qualification / correction:
+Retain attribution for evaluative claims; do not describe every country as having identical consent or outcomes.
+Sources: S5 slides, PDF p.21; S5 assigned reading: Neoliberalism, PDF p.2,3,4,8,9,10,12,25,26,27
+
+Slide 22: The Washington Consensus: measures and qualifications
+Connection: The political package becomes a concrete international agenda linked to debt and lending.
+The Washington Consensus names a reform agenda associated with Washington institutions and Latin America’s debt problems. John Williamson coined the term in 1989 and published the influential account in 1990. The slide emphasises fiscal discipline, tax and interest-rate reform, trade and investment openness, privatisation, deregulation and secure property rights. The intended mechanism is that stabilisation and incentives restore confidence, investment and growth.
+Two corrections are essential. The original ten measures include competitive exchange rates, omitted here. Expenditure reorientation means changing priorities towards areas such as primary health, education and infrastructure, not indiscriminately cutting all spending. The interest-rate discussion concerns market determination and positive real rates, not a single theoretically natural rate. The assigned reading’s table at PDF page 19 gives the ten categories.
+Peet and Hartwick connect reform demands to international loan conditionality. They criticise tensions between reduced public capacity or labour protection and poverty reduction or democratic choice. Distinguish Williamson’s original formulation from the broader later neoliberal agenda. Evaluation requires specifying the reform, institutional conditions, distributional consequences and growth effects; the policy label cannot settle those questions.
+Source qualification / correction:
+The slide lists nine measures; competitive exchange rates are missing.
+Expenditure reorientation is more precise than blanket expenditure reduction.
+Positive real rates are not synonymous with natural rates.
+The original list is narrower than every later policy labelled neoliberal, including unrestricted capital-account opening.
+Sources: S5 slides, PDF p.22; S5 assigned reading: Neoliberalism, PDF p.10,11,12,15,16,17,18,19,24; John Williamson, What Washington Means by Policy Reform <https://www.piie.com/commentary/speeches-papers/what-washington-means-policy-reform>; John Williamson, clarification of the Washington Consensus <https://www.piie.com/commentary/speeches-papers/what-should-world-bank-think-about-washington-consensus>
+
+FOUR COMPREHENSION QUESTIONS
+1. [S5-B6-C1] What common direction links privatisation, deregulation and weakening unions in the neoliberal turn?
+2. [S5-B6-C2] How can loan conditionality transmit an international policy agenda?
+3. [S5-B6-C3] What needs correcting in the slide’s Washington Consensus summary?
+4. [S5-B6-C4] How do Peet and Hartwick challenge the inference from price coordination to general state withdrawal?
+
+SOURCES AND SCOPE
+Supplementary notes 20-10: Course files: 5-Week/20-10.rtf. Page references in this guide are PDF page positions.
+S5 assigned reading: Growth Models Time: Course files: 5-Week/Session 5 Growth Models Time.pdf. Page references in this guide are PDF page positions.
+S5 assigned reading: Neoliberalism: Course files: 5-Week/Session 5 Neoliberalism.pdf. Page references in this guide are PDF page positions.
+S5 slides: Course files: 5-Week/Sitzung5_Neoliberalism.pdf. Page references in this guide are PDF page positions.
+Supplementary notes 27-10: Course files: 6-Week/27-10.rtf. Page references in this guide are PDF page positions.
+Unresolved source limitation: No supplied transcript establishes the contents of slide 5’s video; unseen content is not reconstructed or tested.
+Unresolved source limitation: The Scharpf reproduction lacks its underlying dataset and complete averaging conventions; interpret relative positions without fabricated exact values.
+
+VOCABULARY
+Time-sensitivity of economic models ((Ulrich Glassmann’s course framing; John Kenneth Galbraith as reading context))
+The dependence of a model’s explanatory and policy usefulness on how its assumptions and mechanisms fit the historical conditions in which it is applied.
+Sources: S5 slides, PDF p.2,3,4
+
+Conventional wisdom ((John Kenneth Galbraith; assigned-reading context))
+Ideas retaining acceptance partly through familiarity and audience approval, potentially resisting revision until events expose their limitations.
+Sources: S5 slides, PDF p.3,4; S5 assigned reading: Growth Models Time, PDF p.7,8,9,10,11,12
+
+Supply-side policy ((Course comparison associated with Friedrich Hayek; broad policy category))
+Policy directed towards productive capacity, incentives or production conditions. In the course comparison, capacity expansion shifts aggregate supply right.
+Sources: S5 slides, PDF p.7
+
+Productive capacity ((AD-AS framework used in the Keynes-Hayek comparison))
+The output an economy can produce with its available resources, technology and organisation under specified conditions. More demand is distinct from more capacity.
+Sources: S5 slides, PDF p.6,7
+
+Social democracy ((Historical political tradition; Beveridge as welfare-state context))
+A political tradition combining market activity with collective provision and social protection. The course associates it with Keynesianism without treating the two as identical.
+Sources: S5 slides, PDF p.8
+
+Beveridge Report ((William Beveridge, 1942))
+A report on social security associated with welfare-state development and protection against social insecurity. It is distinct from military Keynesianism.
+Sources: S5 slides, PDF p.8
+
+Military Keynesianism ((Political-economy term; Keynesian demand mechanism discussed by Peet and Hartwick))
+Military expenditure sustaining demand, production and employment. The spending mechanism does not establish that military purposes are socially preferable to civilian alternatives.
+Sources: S5 slides, PDF p.8,21; S5 assigned reading: Neoliberalism, PDF p.3,4
+
+Solow growth model ((Robert Solow))
+A neoclassical framework in which capital accumulation faces diminishing returns and sustained growth in output per worker depends on technological progress treated as exogenous in the basic model.
+Sources: S5 slides, PDF p.8,9
+
+Exogenous technological progress ((Robert Solow’s basic growth framework))
+Technological improvement whose causes are given outside the model’s explanation. Exogenous refers to the explanation’s boundary, not the geographical origin of technology.
+Sources: S5 slides, PDF p.8,9
+
+Steady state ((Growth theory; Robert Solow’s framework))
+A stable configuration in which key variables follow consistent relationships or growth rates. Aggregate output may still grow; the term does not universally mean zero GDP growth.
+Sources: S5 slides, PDF p.8
+
+New growth theory / endogenous growth ((Paul Romer; wider research tradition))
+Growth theory explaining technological progress or knowledge accumulation through economic activity within the model, including research and incentives, rather than leaving its source unexplained.
+Sources: S5 slides, PDF p.9,10; Paul Romer, Increasing Returns and Long-Run Growth (1986) <https://paulromer.net/speeding-up-and-missed-opportunities-evidence/IncreasingReturns.pdf>
+
+Non-rival knowledge ((Paul Romer’s endogenous-growth mechanism))
+Knowledge that is not used up when one person applies it, allowing others to use the idea too. Discovery can still be costly and access may be restricted.
+Sources: S5 slides, PDF p.9,10; Paul Romer, Increasing Returns and Long-Run Growth (1986) <https://paulromer.net/speeding-up-and-missed-opportunities-evidence/IncreasingReturns.pdf>
+
+Increasing returns ((Paul Romer’s knowledge-based growth; regional growth analysis))
+A proportional increase in relevant inputs or economic scale producing a more than proportional increase in output. Reusable knowledge can support this, without guaranteeing success for every project.
+Sources: S5 slides, PDF p.9,10,11
+
+Knowledge diffusion ((Knowledge-based growth and regional-development frameworks))
+The transmission and productive application of knowledge across people, firms and places. Institutions and networks can help knowledge created in one activity become useful elsewhere.
+Sources: S5 slides, PDF p.10,11
+
+Public institutions and growth ((Knowledge-based and regional growth frameworks))
+Public organisations and rules shaping the creation, diffusion and productive use of knowledge or resources. Quality depends on their functions and effectiveness, not just spending volume.
+Sources: S5 slides, PDF p.10
+
+Cumulative regional development ((Gunnar Myrdal))
+A self-reinforcing process in which initial advantages or disadvantages affect migration, investment and subsequent growth, potentially reinforcing regional inequality.
+Sources: S5 slides, PDF p.11
+
+Backwash effects ((Gunnar Myrdal))
+Adverse effects on other regions from growth in a centre, including the loss of skilled workers or investment. The slide’s spread-effects label needs correction.
+Sources: S5 slides, PDF p.11; Gunnar Myrdal, Economic Theory and Under-developed Regions <https://duncankennedy.net/wp-content/uploads/2024/01/g.-myrdal-economic-theory-and-underdeveloped-regions.pdf>
+
+Spread effects ((Gunnar Myrdal))
+Benefits transmitted outward from a growing centre to other regions. This differs from the centre draining other regions’ resources.
+Sources: S5 slides, PDF p.11; Gunnar Myrdal, Economic Theory and Under-developed Regions <https://duncankennedy.net/wp-content/uploads/2024/01/g.-myrdal-economic-theory-and-underdeveloped-regions.pdf>
+
+New economic geography ((Paul Krugman; wider research field))
+An approach explaining geographic concentration through interactions among increasing returns, transport costs and market size that can make clustering self-reinforcing.
+Sources: S5 slides, PDF p.11
+
+Industrial cluster ((Michael Porter’s approach; related but distinct Krugman mechanisms))
+A geographic concentration of interconnected firms, suppliers, skills and supporting institutions. Proximity and links can support productivity; no single thinker invented every form of clustering.
+Sources: S5 slides, PDF p.11
+
+Path dependence ((Regional growth analysis; Krugman and Porter context))
+The influence of earlier developments on later possibilities. Established skills and networks can reinforce specialisation rather than it reflecting initial resource advantages alone.
+Sources: S5 slides, PDF p.11
+
+Centre-periphery relation ((Development economics; dependency and world-systems debates))
+A relation between relatively dominant centres and less powerful peripheral areas. Rival explanations emphasise internal shortages, unequal external relationships or their interaction.
+Sources: S5 slides, PDF p.11,12
+
+Human capital ((Growth and development economics; no single inventor assigned))
+Productive capabilities embodied in people, including relevant knowledge, education and skills. Its shortage is one constraint in catch-up explanations of development.
+Sources: S5 slides, PDF p.12
+
+Dependency theory ((Development-theory tradition; multiple authors))
+Approaches explaining peripheral underdevelopment partly through unequal relations with centres that capture benefits or constrain peripheral productive development, challenging exclusively internal-deficiency accounts.
+Sources: S5 slides, PDF p.12
+
+World-systems theory ((Immanuel Wallerstein and wider historical-sociological tradition))
+An approach examining a historically connected world economy structured by unequal core, peripheral and intermediate positions. The course uses it to explain development relationally.
+Sources: S5 slides, PDF p.12
+
+Bretton Woods system ((International monetary arrangements designed in 1944))
+An adjustable-parity system centred on the dollar, with official dollar-gold convertibility. Convertibility was suspended in 1971 and major currencies floated in 1973.
+Sources: S5 slides, PDF p.13,14
+
+World Bank ((Bretton Woods institutions; IBRD and later development role))
+An international development-finance institution originating in reconstruction arrangements. Its longer-term role contrasts with the IMF’s external-payments role.
+Sources: S5 slides, PDF p.13,22
+
+International Monetary Fund ((Bretton Woods institutions))
+An international institution concerned with monetary cooperation and countries’ balance-of-payments difficulties. Lending conditions can influence domestic policy choices.
+Sources: S5 slides, PDF p.13,22
+
+Balance-of-payments difficulty ((International monetary economics; IMF context))
+A problem meeting or financing external payment obligations. It concerns transactions and financing with the rest of the world, not simply a government budget deficit.
+Sources: S5 slides, PDF p.13
+
+Fixed exchange rate ((International monetary economics; Bretton Woods and trilemma))
+An arrangement maintaining a currency at an announced parity or within a band against a reference. Defending it constrains other policy choices.
+Sources: S5 slides, PDF p.13,14
+
+Floating exchange rate ((International monetary economics; post-Bretton Woods context))
+An arrangement allowing a currency’s exchange value to change rather than maintaining a fixed parity. It can help combine monetary autonomy with capital mobility.
+Sources: S5 slides, PDF p.13,14
+
+Monetary-policy trilemma ((International macroeconomics; associated with Mundell-Fleming analysis))
+The incompatibility of fully combining fixed exchange rates, unrestricted capital mobility and independent monetary policy. At least one objective must be limited.
+Sources: S5 slides, PDF p.14
+
+Capital controls ((International monetary policy; trilemma))
+Restrictions on cross-border capital transactions. They can help preserve some monetary autonomy alongside a fixed exchange-rate arrangement.
+Sources: S5 slides, PDF p.14
+
+Stagflation ((1970s macroeconomic crisis; competing interpretations))
+Inflation coexisting with stagnation or weak growth and high unemployment. It challenges a simple expectation that inflation and unemployment must always move in opposite directions.
+Sources: S5 slides, PDF p.15,16,18,19,20
+
+Cost-push inflation ((Macroeconomic supply-shock analysis))
+Price pressure arising from higher production costs, such as energy. An adverse cost shock can raise prices while reducing output and employment.
+Sources: S5 slides, PDF p.16,18
+
+Monetarism ((Milton Friedman and wider monetary-economics tradition))
+An approach stressing money and monetary conditions in nominal instability and inflation. Friedman also rejected a permanent exploitable inflation-employment trade-off, without denying short-run real effects.
+Sources: S5 slides, PDF p.15; Milton Friedman, The Role of Monetary Policy (1968) <https://fraser.stlouisfed.org/files/docs/publications/aer/aer_1968_friedman_role_monetary_policy.pdf>
+
+OPEC ((Organisation of the Petroleum Exporting Countries; producer states, 1960))
+An organisation coordinating petroleum-exporter policies and interests. It includes non-Arab exporters and is distinct from OAPEC and the specific 1973 Arab embargo.
+Sources: S5 slides, PDF p.17,18,19
+
+OAPEC and the 1973 Arab oil embargo ((Arab oil-exporting governments; OAPEC context))
+Restrictions on supplies to targeted countries during the 1973 war-related crisis. Distinguish this Arab exporter action from all OPEC members and related price decisions.
+Sources: S5 slides, PDF p.18
+
+Seven Sisters ((Historical international petroleum industry))
+Seven dominant multinational oil companies, including five US-based firms, BP and Royal Dutch/Shell. They did not all descend from Standard Oil.
+Sources: S5 slides, PDF p.17,18
+
+Cartel / coordinated supply restriction ((Industrial organisation; course oil example))
+Supplier coordination intended to influence market conditions, for example by restricting output to support prices. Its effectiveness depends on market conditions and compliance.
+Sources: S5 slides, PDF p.18
+
+Neoliberalism ((Political-economic tradition associated here with Hayek, Friedman and later policymakers))
+Market-oriented ideas and projects favouring greater scope for competition and private enterprise and limits on particular forms of state direction. The label does not replace assessment of specific reforms.
+Sources: S5 slides, PDF p.4,15,21,22
+
+Privatisation ((Neoliberal policy and Washington Consensus))
+Transferring an enterprise or asset from public to private ownership, distinct from contracting out a service while retaining public ownership.
+Sources: S5 slides, PDF p.21,22
+
+Deregulation ((Neoliberal policy and Washington Consensus))
+Removing or relaxing selected controls to expand entry, competition or private discretion. It does not literally abolish every rule needed for markets.
+Sources: S5 slides, PDF p.21,22
+
+Outsourcing ((Public-service and business organisation; neoliberal-turn context))
+Contracting an activity to an external provider rather than performing it internally. This need not transfer ownership of public assets.
+Sources: S5 slides, PDF p.21
+
+Washington Consensus ((John Williamson, coined 1989 and published 1990))
+Ten reform areas combining macroeconomic discipline, outward orientation and market-oriented policies in the Latin American context. The original includes expenditure reorientation and competitive exchange rates.
+Sources: S5 slides, PDF p.22; S5 assigned reading: Neoliberalism, PDF p.11,12,19; John Williamson, What Washington Means by Policy Reform <https://www.piie.com/commentary/speeches-papers/what-washington-means-policy-reform>
+
+Fiscal discipline ((John Williamson’s Washington Consensus))
+Keeping government deficits and financing sustainable. It is not equivalent to an annually balanced budget requirement under every economic condition.
+Sources: S5 slides, PDF p.22
+
+Reorientation of public expenditure ((John Williamson’s original Washington Consensus))
+Changing expenditure priorities towards areas such as primary health, education and infrastructure, rather than indiscriminately reducing every category.
+Sources: S5 slides, PDF p.22; S5 assigned reading: Neoliberalism, PDF p.11,12,19; John Williamson, What Washington Means by Policy Reform <https://www.piie.com/commentary/speeches-papers/what-washington-means-policy-reform>
+
+Positive real interest rate ((John Williamson’s Washington Consensus; finance))
+An interest rate remaining positive after inflation adjustment. Real is not synonymous with a theoretically natural interest rate.
+Sources: S5 slides, PDF p.22; S5 assigned reading: Neoliberalism, PDF p.11,12,19; John Williamson, What Washington Means by Policy Reform <https://www.piie.com/commentary/speeches-papers/what-washington-means-policy-reform>
+
+Competitive exchange rate ((John Williamson’s original Washington Consensus))
+An exchange-rate level intended to support viable tradable production and export competitiveness. This original item is missing from the slide’s shortened list.
+Sources: S5 slides, PDF p.22; S5 assigned reading: Neoliberalism, PDF p.11,12,19; John Williamson, What Washington Means by Policy Reform <https://www.piie.com/commentary/speeches-papers/what-washington-means-policy-reform>
+
+Foreign direct investment ((International investment; Washington Consensus))
+Cross-border investment giving a lasting ownership interest or influence in a foreign enterprise, distinct from an ordinary sovereign loan or short-term security purchase.
+Sources: S5 slides, PDF p.22
+
+Loan conditionality / structural adjustment ((IMF and World Bank policy in Peet and Hartwick’s account))
+Linking finance, debt rescheduling or relief to reform commitments. Structural adjustment changes economic organisation and incentives, raising questions about effectiveness, social effects and autonomy.
+Sources: S5 slides, PDF p.21,22
+
+Secure property rights ((Institutional economics and Williamson’s Washington Consensus))
+Clearly defined and enforceable rights over assets and their use. They facilitate exchange and investment and depend on institutions and enforcement.
+Sources: S5 slides, PDF p.10,22
+
+Aggregate demand ((John Maynard Keynes; macroeconomic analysis))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_previously_supplied_redo_17_20 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.6,7,16
+
+Demand management ((John Maynard Keynes; Keynesian policy))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_previously_supplied_session_4_slides_16_19 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.6,15,16
+
+Aggregate supply ((AD-AS framework; Hayek comparison))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_previously_supplied_session_4_slides_12_15 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.6,7
+
+Real gross domestic product ((Macroeconomic measure in the Keynes-Hayek comparison))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_previously_supplied_session_4_slides_12_15 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.6,7
+
+Sticky prices and wages ((John Maynard Keynes; demand-management illustration))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_supplied_graph_repair_2026_11_24 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.6
+
+Deficit spending ((John Maynard Keynes; Keynesian policy))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_previously_supplied_session_4_slides_12_15 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.6,8,15
+
+Diminishing marginal returns / diminishing marginal productivity ((Neoclassical production analysis))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_previously_supplied_session_3_slides_5_12 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.8,10
+
+Knowledge spillovers ((Alfred Marshall’s external economies; later growth applications))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_previously_supplied_session_3_slides_5_12 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.9,10,11
+
+Comparative advantage ((David Ricardo))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_explicitly_entered_by_user in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.11
+
+Price signalling ((Market coordination; Friedrich Hayek’s later application))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_previously_supplied_session_3_slides_5_12 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.7,15,21
+
+Central planning ((Friedrich Hayek’s critique))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_previously_supplied_session_4_slides_16_19 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.7,15
+
+Social construction of markets ((Karl Polanyi))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_explicitly_entered_by_user in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.21,22
+
+Fiscal policy ((John Maynard Keynes’s policy framework))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_previously_supplied_session_4_slides_16_19 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.15,19,22
+
+Monetary policy ((Central banking; Keynes and Friedman))
+Existing card reference only: retain the previously supplied definition recorded under vocabulary_previously_supplied_session_4_slides_16_19 in work/economy-study-progress-2026-11-21.json. This entry does not replace or silently revise that card.
+Sources: S5 slides, PDF p.13,14,15
+

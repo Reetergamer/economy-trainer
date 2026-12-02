@@ -1,0 +1,530 @@
+WEB EDITION: explanations and figure-reading notes. Original figures are available in your course slide decks.
+
+Session 6: Varieties of Capitalism
+OFFLINE STUDY GUIDE
+Complete slide coverage, with the slides as the primary source and assigned readings used to explain mechanisms.
+Work through each consecutive four-slide block, answer its four comprehension questions, then check the separate answer book. The vocabulary list is at the end.
+Diagram images and source PDFs are included for offline use. Hypothetical examples are teaching applications, not additional historical observations.
+Sharing edition: no previous scores, personal study checkpoint or written responses are included. Track your own progress in the offline trainer.
+This pack accounts for all 25 pages of the Session 6 slide deck in order. Setup, repeated signposts and media pages are explicitly identified; they do not create extra theories to memorise.
+The slide deck determines the learning scope. Peter A. Hall and David Soskice’s assigned introduction supplies mechanisms and qualifications, rather than a separate list of obscure reading-only facts. PDF page positions are used in all source references.
+The historical German model, the 1960s-1990s performance comparisons, the 1980-1995 inequality illustration and the 2000-2010/2008 institutional plot are historical evidence. None is presented as a report of conditions in 2026.
+The supplementary 27-10 notes were read. They mainly concern the preceding Keynesianism/neoliberalism material and only briefly introduce Varieties of Capitalism. They are not used as independent authority for this theory.
+Every substantive figure has offline reading guidance. Slide 18 and slide 19 contain scatterplots, not tables; slide 24 contains book covers. Missing units, transformations and provenance are disclosed rather than reconstructed as facts.
+
+
+Block S6-B01: slides 1-4
+
+Slide 1: Economy: Session 6 cover
+Connection: The cover identifies the course before the outline locates Session 6.
+This is the cover of Ulrich Glassmann’s Economy lecture. It identifies the course and lecturer; the architecture photograph is decorative. It adds no economic claim and requires no memorisation of the image.
+The substantive topic of this pack is why capitalist economies can organise production differently and nevertheless remain capitalist. The framework is associated with Peter A. Hall and David Soskice, whose assigned introduction explains how firms depend on institutions when arranging finance, skills and cooperation.
+Sources: S6 slides, PDF p.1; S6 assigned reading: Varieties of Capitalism, PDF p.1,6
+
+Slide 2: Where Session 6 fits
+Connection: The outline follows the course cover and establishes the boundaries of the present topic.
+The outline places Varieties of Capitalism before Regionalism and Mediterranean Economies and before the demand-side growth-model session. These are related questions at different levels: national institutions can shape production; regions can diverge within a country; patterns of demand can shape growth.
+Only the Session 6 deck is taught here. The later titles help explain why this session ends by questioning national averages and rigid national categories. They are signposts, not permission to add the contents of the later sessions to this study pack.
+Sources: S6 slides, PDF p.2
+
+Slide 3: Outline emphasis and the move to comparison
+Connection: The repeated outline moves the presentation from its timetable to the Session 6 research question.
+This page repeats the outline with visual emphasis changing. It contains no additional proposition about capitalism. Treat it as a transition into the comparative question rather than a new list of facts.
+The useful preparation is to keep two questions separate. One asks what arrangements firms use to coordinate their activities. The other asks what those arrangements help explain: innovation, economic performance and distribution. The next two pages make that distinction explicit.
+Sources: S6 slides, PDF p.3
+
+Slide 4: How capitalist economies differ
+Connection: The course outline now becomes an analytical question about diversity within capitalism.
+The starting question is how capitalist economies differ and what follows from those differences. Capitalism is not treated as one uniform institutional package. Private firms, markets and profit seeking can coexist with very different systems of finance, training, labour representation and business cooperation. A comparison therefore needs to look inside the category of a market economy rather than simply ask whether a country has markets.
+Hall and Soskice place firms at the centre of this comparison because companies must coordinate with investors, workers, suppliers and other businesses to produce successfully. They accept that firms pursue their interests, but argue that the opportunities available to them depend on the institutions surrounding them. A firm cannot simply invent a national apprenticeship system or a network of credible business associations on its own. Institutional differences can therefore make different strategies attractive in different countries.
+The question concerns mechanisms and consequences, not a competition to declare a single national model universally best. It will be answered first through innovation patterns, then through performance and distribution, and finally tested against criticism.
+Sources: S6 slides, PDF p.4; S6 assigned reading: Varieties of Capitalism, PDF p.1,6,7,8,15
+
+FOUR COMPREHENSION QUESTIONS
+1. [S6-B01-C01] Why is “capitalist versus non-capitalist” too broad to answer the research question about capitalist economies?
+2. [S6-B01-C02] Why do Hall and Soskice put firms near the centre of the comparison?
+3. [S6-B01-C03] Give a hypothetical reason why a firm cannot freely choose every institutional arrangement it would like.
+4. [S6-B01-C04] Does comparing institutional varieties require assuming that one country’s model is best for every activity? Explain.
+
+Block S6-B02: slides 5-8
+
+Slide 5: The three outcomes to explain
+Connection: The broad comparative question is divided into three outcomes that the following slides address separately.
+The book cover names Peter A. Hall and David Soskice and locates the argument in Varieties of Capitalism: The Institutional Foundations of Comparative Advantage. The lecture’s research question has three parts. Innovation patterns concern the kinds of new products and improvements that firms develop. Economic performance concerns outcomes such as output growth, income per person and unemployment. Distributional outcomes concern how income and employment opportunities are spread across people.
+These outcomes must be distinguished. An economy can support major technological breakthroughs while distributing income unequally. Another can support steady improvement of established products while achieving competitive overall performance. Neither the amount of innovation nor GDP growth alone tells us how widely the benefits are shared. Hall and Soskice ask whether different institutional arrangements give firms different capacities and whether those capacities help explain the observed patterns.
+The causal sequence to learn is institutions, coordination, firm strategy and outcomes. It is a proposed explanation to assess with evidence, not an inference that a country’s observed success proves every one of its institutions is efficient.
+Figure: Course files: 6-Week/Sitzung6_Varieties of Capitalism.pdf, PDF p.5
+The cover identifies Hall and Soskice as editors. It is attribution and context, not an empirical chart.
+Sources: S6 slides, PDF p.5; S6 assigned reading: Varieties of Capitalism, PDF p.1,6,8,21,37,38
+
+Slide 6: Reading the patent-specialisation comparison
+Connection: The first outcome, innovation, is introduced through evidence before the proposed institutional explanation.
+The paired charts compare patent specialisation in the United States and Germany across technology fields, using observations for 1983-1984 and 1993-1994. The vertical list contains technology classes; the horizontal direction and length show a specialisation index. A positive bar means relatively strong concentration in that field compared with the reference patent distribution. A negative bar means relative under-specialisation, not negative numbers of patents or an absence of innovation.
+The broad contrast is the lesson. The US shows relative strengths in fields such as information technology, semiconductors and biotechnology, whereas Germany shows relative strengths in transport, engines and mechanical fields. Hall and Soskice connect the former group to settings where radical innovation is especially important and the latter to established products improved incrementally. The second period helps assess whether the pattern persists rather than relying on one snapshot.
+This is suggestive evidence about specialisation, not a direct measure of every innovation or a causal experiment on institutions. Patenting practices differ by industry, the fields contain diverse activities, and the chart does not show current conditions. Do not interpret a larger index as proof that a country invents more in absolute terms.
+Figure: Course files: 6-Week/Sitzung6_Varieties of Capitalism.pdf, PDF p.6
+Left panel: USA. Right panel: Germany, labelled FRG in the legend. Grey bars represent 1993-1994; black bars represent 1983-1984.
+Both are horizontal bar charts with zero as the dividing point. Technology categories run vertically. The displayed horizontal ranges differ: approximately -0.6 to 1 for the US and -0.8 to 0.8 for Germany. Compare signs and patterns carefully rather than assuming identical panel scales.
+The reading identifies European Patent Office data and 30 technology classes. PDF page 41, note 29 explains relative specialisation by comparing a country’s patent share in a field with the global share. The slide does not label a physical unit; this is an index, not counts, money or a growth rate.
+Information technology is visibly positive for the US and negative for Germany; transport and engines show the opposite broad pattern. Both countries still patent across fields. Do not infer zero capability from a negative bar.
+The original reading’s German chart contains an apparent US legend carry-over; the lecture image explicitly identifies the German series as FRG. Use the lecture panel title and visible FRG legend.
+The evidence supports a historical association with different specialisations. It does not isolate institutional causes, classify every patent as radical/incremental, or establish timeless national abilities.
+Source qualification / correction:
+Do not memorise exact bar heights: the mechanism and correct interpretation of relative specialisation matter.
+Sources: S6 slides, PDF p.6; S6 assigned reading: Varieties of Capitalism, PDF p.38,39,40,41,42,43,44
+
+Slide 7: Radical and incremental innovation
+Connection: The patent patterns are given a theoretical interpretation that the next slide must explain institutionally.
+Radical innovation involves substantial shifts: new product lines, entirely new goods or major changes in production. Incremental innovation involves continuing small improvements to established products and processes. Hall and Soskice expect liberal market economies to have institutional advantages for radical innovation and coordinated market economies to have advantages for incremental innovation.
+The mechanism is a difference in what firms can reorganise and what relationships they can sustain. Mobile labour, transferable skills, equity finance and concentrated managerial authority can help an enterprise assemble a new team and change direction quickly. Patient finance, skilled long-serving workers, employee voice and collaboration with suppliers can support repeated refinements of quality and production. Each arrangement solves some coordination problems especially well while making other strategies harder.
+These are tendencies about comparative institutional advantage. They are not laws that prohibit breakthroughs in Germany or incremental improvements in the United States. Nor does radical mean economically superior: an established machine producer can compete through reliability and continuous refinement. A sector can contain both kinds of innovation, and what began as radical can become an established activity over time.
+Illustrative application: Hypothetical example: a firm developing an entirely new medical device may need to recruit unfamiliar specialists and change its business model rapidly. A producer refining the precision of an existing machine may depend more on experienced technicians and repeated supplier feedback. These examples illustrate innovation strategies, not guaranteed country outcomes.
+Sources: S6 slides, PDF p.7; S6 assigned reading: Varieties of Capitalism, PDF p.38,39,40,41,44
+
+Slide 8: Five institutional arenas and complementarity
+Connection: The proposed innovation contrast now receives an explanation through five connected areas of firm coordination.
+The five arenas organise the theory. Corporate governance concerns finance, control and the demands placed on management: the lecture contrasts capital-market financing and shareholder value with bank-linked financing and stakeholder value. Training concerns whether workers acquire general, transferable skills or more industry-specific skills through apprenticeships. Industrial relations concern employment protection, bargaining and workers’ participation in decisions. Inter-firm relations concern competitive transactions versus sustained cooperation. Work organisation concerns relatively autonomous top management versus collective decision-making.
+Complementarity means that one institution increases the returns to, or effectiveness of, another. Long-term finance can make it feasible to retain employees through a downturn. More secure employment can then encourage investment in skills whose value depends on a particular industry or firm. Skilled employees and stable suppliers can make continuous improvement more effective. The point is the reinforcement between arrangements, not simply that five institutions happen to coexist.
+The liberal pattern has complementarities too. Readily reallocated finance, flexible hiring, transferable skills and managerial freedom can reinforce rapid changes of strategy. Coordinated market economies remain market economies, and liberal market economies still have institutions. The difference concerns the relative importance of market and non-market coordination.
+Source qualification / correction:
+Participation in this institutional contrast means employee voice or involvement, not the percentage of the working-age population employed.
+Bank finance is the lecture’s shorthand for the historical German pattern; the reading’s broader distinction concerns monitoring and access to patient capital, not a rule that every bank loan is stakeholder finance.
+Sources: S6 slides, PDF p.8; S6 assigned reading: Varieties of Capitalism, PDF p.6,7,8,9,17,18,27,30,32,33
+
+FOUR COMPREHENSION QUESTIONS
+1. [S6-B02-C01] Name the three outcomes and explain why one of them cannot stand in for all three.
+2. [S6-B02-C02] How can patient finance and secure employment reinforce incremental innovation?
+3. [S6-B02-C03] What does a negative patent-specialisation index mean, and what does it not mean?
+4. [S6-B02-C04] Explain complementarity using two of the five institutional arenas.
+
+Block S6-B03: slides 9-12
+
+Slide 9: How the historical German model fitted together
+Connection: The five arenas are brought together in a concrete historical case to show the mechanism rather than memorise disconnected country traits.
+The slide explicitly describes how the German model worked in the past. Close relationships between banks and industry, including Hausbank relationships and cross-shareholding, helped financiers assess firms through continuing information rather than only current market results. This could provide patient capital: funding that allows projects to develop and skilled staff to be retained even when immediate returns weaken.
+The dual apprenticeship system combined a private training relationship with vocational schooling. Training was reinforced by employment security, collective bargaining and codetermination. Workers had more reason to invest in specific skills when they expected employment to last; employers had more reason to train when workers were likely to remain and when shared arrangements limited free-riding. Employee voice could also make workers less fearful that sharing ideas would simply remove their jobs. Cooperative relations among firms supported standards, information exchange and gradual product improvement.
+The complementarity is the chain connecting these elements. Stable finance supports employment commitments; those commitments support skill investment; skills and cooperation support incremental innovation; productive firms help sustain the system. The reading qualifies any timeless picture: it already describes declining commercial-bank shareholdings and changes in finance. The slide’s youth-unemployment and tertiary-education observations are historical characterisations, not current rates.
+Illustrative application: Hypothetical example: a machinery producer can keep trained technicians during a temporary fall in orders because its relationship lender understands its longer-term project. The technicians retain their specialised knowledge and help improve the next production run. Finance and skill retention reinforce one another.
+Source qualification / correction:
+Union membership, bargaining coverage and codetermination are different measures. The reading describes German union density as moderately high while stressing encompassing employer associations and broad bargaining effects.
+Cross-shareholding means ownership links across companies; it is not the same thing as a bank loan.
+Sources: S6 slides, PDF p.9; S6 assigned reading: Varieties of Capitalism, PDF p.22,23,24,25,26,27,28,60,61,62
+
+Slide 10: Returning to the innovation explanation
+Connection: The German case is tied back to the first research outcome before the presentation changes focus.
+This signpost highlights innovation patterns within the three-outcome agenda. Its purpose is to consolidate the causal argument: different forms of coordination make some innovation strategies easier to sustain than others.
+To explain the connection, name a relationship rather than only a label. Stable work relations and specialised skills can support repeated product improvements; mobile skills and authority to reorganise can support major changes of direction. The claim is comparative and conditional. The next signpost shifts the question from the kind of innovation to overall economic performance.
+Sources: S6 slides, PDF p.10; S6 assigned reading: Varieties of Capitalism, PDF p.38,39,40,41
+
+Slide 11: From innovation to economic performance
+Connection: After explaining why innovation can differ, the lecture asks whether those differences create a universal ranking in performance.
+This repeated agenda page now highlights economic performance. Different specialisations need not imply that one type of capitalism produces more prosperity on every measure. A theory of varieties allows distinct institutional arrangements to sustain successful firms through different strategies.
+The comparison therefore needs several indicators and periods. GDP growth measures the change in output; GDP per capita is a level of output per person; unemployment measures a labour-market outcome. A high growth rate is not the same as a high income level, and one country’s success in one period is not an adequate test of an entire institutional family.
+Sources: S6 slides, PDF p.11; S6 assigned reading: Varieties of Capitalism, PDF p.20,21,27
+
+Slide 12: Reading historical economic performance
+Connection: The performance question is examined with a table that separates indicators and historical periods.
+The table compares liberal and coordinated market economies over several historical periods. It separates GDP growth, GDP per capita at purchasing power parity and unemployment. The principal teaching point is that both types can support substantial economic performance, with differences across periods and indicators. It is not a table in which the liberal group wins every comparison.
+The averages make this clear. For GDP growth the LME and CME figures are 4.3 and 5.1 in 1961-1973, 2.5 and 2.4 in 1974-1984, and 3.2 and 2.3 in 1985-1998. Thus the relative growth ranking changes. The reported CME unemployment averages are lower in all three displayed periods. The GDP-per-capita averages are also somewhat higher for the CME group in the displayed periods. These patterns challenge a simple claim that liberal institutions necessarily deliver the best outcome on every dimension.
+The inference must remain limited. Group averages conceal large differences among countries, the periods are not identical across all columns, and the comparison does not isolate institutional causes from economic history or other influences. Different success patterns support the possibility of more than one viable institutional arrangement; they do not prove equal results in every year.
+Figure: Course files: 6-Week/Sitzung6_Varieties of Capitalism.pdf, PDF p.12
+This is a table rather than a graph: country rows are grouped into LMEs and CMEs; columns are grouped by indicator and time period. The boxed rows emphasise group averages.
+Growth columns cover 1961-1973, 1974-1984 and 1985-1998. They report average annual GDP growth, in percent. LME averages: 4.3, 2.5, 3.2. CME averages: 5.1, 2.4, 2.3.
+GDP-per-capita columns cover 1974-1984 and 1985-1997. The reading identifies purchasing-power-parity GDP per capita. LME averages: 7,939 and 16,890; CME averages: 8,174 and 17,902. Neither the slide nor the nearby table note provides a currency/base-year label sufficient for a modern purchasing-power conversion.
+Unemployment columns cover 1960-1973, 1974-1984 and 1985-1998, with rates in percent. LME averages: 3.2, 6.7, 8.9. CME averages: 1.3, 3.6, 6.1. The first unemployment period begins a year earlier than the first growth period.
+The original table in reading PDF page 20 supplies the notes omitted from the slide crop: growth is averaged across the periods, GDP per capita is at PPP, and unemployment data come from the historical series. Austria and the Netherlands have later starts for their early unemployment series.
+Compare within the same indicator and period. A growth rate is not an income level. These historical group averages do not prove causality or describe 2026.
+Sources: S6 slides, PDF p.12; S6 assigned reading: Varieties of Capitalism, PDF p.20,21
+
+FOUR COMPREHENSION QUESTIONS
+1. [S6-B03-C01] Reconstruct one chain linking Hausbanken, cross-shareholding, skill retention and innovation in the historical German model.
+2. [S6-B03-C02] Why are low employment protection and low worker participation associated with the liberal ideal type?
+3. [S6-B03-C03] What does the performance table show about the claim that liberal economies always grow faster?
+4. [S6-B03-C04] Why is a high GDP growth rate different from high GDP per capita?
+
+Block S6-B04: slides 13-16
+
+Slide 13: From performance to distribution
+Connection: After comparing economic totals and unemployment, the lecture asks how gains are shared.
+The third agenda emphasis is distributional outcomes. Even if two arrangements can both sustain successful production, they may distribute the resulting income differently. Similar prosperity in aggregate does not imply similar living conditions across households.
+Institutions can affect distribution through several routes. Collective bargaining can compress wage differences; social protection and taxes can alter disposable income; training and employment arrangements can affect access to secure work. These links connect firm-centred institutional analysis with social outcomes. The following graph provides a historical illustration of differing inequality patterns, not an account of every individual’s income.
+Sources: S6 slides, PDF p.13; S6 assigned reading: Varieties of Capitalism, PDF p.21,22,50,51
+
+Slide 14: Reading historical income inequality
+Connection: The distribution question is illustrated through trends that are distinct from GDP growth.
+The graph compares income inequality in liberal and coordinated market economies between 1980 and 1995. The solid LME line is above the dashed CME line throughout the displayed period. It rises steadily, while the CME line first falls and then rises toward roughly its initial level. The gap is wider at the end than at the beginning. The supported inference is a historical difference in the level and evolution of inequality between the displayed groups.
+The vertical axis is labelled a Gini index for income inequality: higher values indicate greater inequality. The displayed scale runs in values around 230-340, so it must not be read as percentages of people or income. The slide does not explain the scaling or provide a source for this particular series. The assigned reading has a different distributional figure using a Gini measure of post-tax, post-transfer income; that does not establish the precise definition of this slide’s series.
+The theoretical connection is that coordinated wage-setting, specific-skill systems and social protection may influence distribution. However, the graph alone cannot establish which institution caused the gap or rule out other influences. Nor does lower inequality automatically mean identical income or zero inequality. These observations are historical and should not be turned into present-day country rankings.
+Figure: Course files: 6-Week/Sitzung6_Varieties of Capitalism.pdf, PDF p.14
+Horizontal axis: years 1980, 1985, 1990 and 1995. Vertical axis: Gini index for income inequality, with displayed ticks around 240 to 340 and a lower baseline near 230; larger values mean more inequality.
+Legend: solid line = LMEs; dashed line = CMEs. The solid line rises from roughly 284 to 321. The dashed line is roughly 246, 234, 244 and 247. These are approximate readings of the printed chart, not newly recovered data.
+The LME line stays higher, and the gap widens. The CME line does not decline continuously: it falls initially and rises after 1985.
+The vertical axis is truncated; the visual separation is not a share of total income. The slide does not specify its unusual scaling, group weighting, exact country set or pre/post-tax income definition. Do not silently divide by 10 or 1,000 and present the result as established.
+The assigned reading’s PDF pages 21-22 support a broader historical discussion of distribution but contain a different figure. They are not a verified source for the exact 1980-1995 line series.
+Association between institutional groups and inequality does not isolate causation and does not describe every member country or the present.
+Source qualification / correction:
+Precise series provenance, normalisation and income definition remain unresolved; questions test trends and interpretation rather than exact values.
+Sources: S6 slides, PDF p.14; S6 assigned reading: Varieties of Capitalism, PDF p.21,22,50,51
+
+Slide 15: Gapminder as a lesson in visualisation
+Connection: After an inequality time series, the lecture broadens the exercise to careful reading of economic data displays.
+The slide invites students to explore data visualisation through Gapminder. For offline study, the screenshot itself is enough to practise reading a multivariable display. Its horizontal axis is income per person measured as inflation-adjusted GDP per capita at purchasing power parity; its vertical axis is life expectancy in years. Bubble size represents population and colour represents world region, as shown by the controls.
+The visible year is 2018. The upward pattern suggests that richer countries in this snapshot tend to have longer life expectancy, but it does not establish the direction of causality or identify each bubble without labels. The income axis uses increasing multiplicative steps rather than equal money increments. Although the slide mentions inequality as an example of data that can be visualised, this screenshot does not directly plot the Gini index or classify LMEs and CMEs.
+Figure: Course files: 6-Week/Sitzung6_Varieties of Capitalism.pdf, PDF p.15
+X: income per person, GDP/capita at inflation-adjusted PPP dollars. Tick labels approximately double: 500, 1,000, 2,000, 4,000, 8,000, 16k, 32k, 64k. Equal horizontal distances indicate ratios rather than equal dollar additions.
+Y: life expectancy, in years. Colour: world regions, with the map as a colour key. Size: population. Large bubbles therefore do not mean larger Gini coefficients.
+The large 2018 watermark identifies the displayed snapshot. The countries are not individually labelled; do not invent their identities from bubble size and position.
+This is a visualisation demonstration, not additional evidence that an LME/CME classification caused the income-life-expectancy pattern. No website is required to use this explanation offline.
+Sources: S6 slides, PDF p.15
+
+Slide 16: Why there can be more than one equilibrium
+Connection: The historical comparisons raise the theoretical question of how different institutional arrangements can remain viable.
+The lecture links Varieties of Capitalism to a rational-choice version of institutionalism. Actors pursue their interests while taking others’ expected behaviour into account. Institutions can stabilise patterns of interaction by making commitments more credible and reducing uncertainty. Complementarities then help explain why changing just one arrangement may be unattractive when its benefits depend on the rest of the system.
+Multiple equilibria mean that more than one pattern can be self-sustaining. This supports the possibility that both liberal and coordinated arrangements can work, instead of all economies converging automatically on one best liberal model. The lecture contrasts this efficiency-centred account with historical institutionalism, which highlights sequences, earlier choices and path dependence. Both can help explain persistence, but they emphasise different processes: present incentives and coordination versus the effects of a historically formed path.
+The slide’s phrase about equally successful equilibria is an interpretation of the comparative capitalism argument, not a mathematical implication of having multiple equilibria. Equilibria can deliver different payoffs, different distributions and different performance. Stability also does not prove fairness or optimality. The reading itself acknowledges history, shared understandings, political conflict and institutional change; its position is richer than a claim that efficiency automatically creates every institution.
+Illustrative application: Hypothetical example: firms may be willing to fund specialised training when they expect other firms to train too and workers expect durable jobs. A different system can remain viable when workers instead expect mobility and choose transferable skills. The example shows how expectations and incentives can support different patterns.
+Source qualification / correction:
+Path dependence is persistence shaped by earlier choices and sequences; it is not a guarantee that an LME can never change.
+Multiple equilibria alone do not establish equal welfare or Pareto efficiency.
+Sources: S6 slides, PDF p.16; S6 assigned reading: Varieties of Capitalism, PDF p.5,6,10,11,12,13,15,17,18,21,62,63,64,65
+
+FOUR COMPREHENSION QUESTIONS
+1. [S6-B04-C01] Describe the inequality graph’s two trends without inventing its missing normalisation.
+2. [S6-B04-C02] In the Gapminder screenshot, how do you distinguish income, life expectancy, population and region?
+3. [S6-B04-C03] How does a multiple-equilibrium argument challenge a single best-model claim?
+4. [S6-B04-C04] Distinguish the lecture’s rational-choice and historical-institutionalist emphases.
+
+Block S6-B05: slides 17-20
+
+Slide 17: The two-player game and Nash equilibrium
+Connection: The abstract claim of multiple equilibria becomes a concrete check of incentives and distribution.
+The game illustrates a shared interest in reaching an agreed outcome alongside disagreement about which outcome each player prefers. The story is of two people who prefer spending time together, with different secondary preferences for football and opera. It models a coordination problem with a distributive element: agreement can benefit both, but the two successful outcomes favour different players.
+Read the actual matrix rather than assuming that matching action labels identify the equilibria. Actor 1 chooses columns and Actor 2 chooses rows. Taking the upper-right number as Actor 1’s payoff and the lower-left number as Actor 2’s, the two marked off-diagonal outcomes have payoffs (4,3) and (3,4). At either, changing one’s own action while holding the other player fixed reduces the deviator’s own payoff. That is the Nash condition: no player can raise their own payoff by deviating alone.
+The diagonal cells, with (1,1) and (2,2), are not Nash equilibria in this displayed matrix because a unilateral switch can improve the switcher’s payoff. The two pure equilibria have different individual distributions even though the totals match. Do not confuse Nash equilibrium with an outcome in which nobody can be made better off by any collective change. The latter concerns Pareto comparisons, a different test.
+Figure: Course files: 6-Week/Sitzung6_Varieties of Capitalism.pdf, PDF p.17
+Columns belong to Actor 1: co-operation and defection. Rows belong to Actor 2: co-operation and defection. The diagonal header separates the actors.
+In each cell the upper-right payoff is read for Actor 1 and the lower-left payoff for Actor 2. With that ordering: row co-operation/column co-operation = (1,1); row co-operation/column defection = (4,3); row defection/column co-operation = (3,4); row defection/column defection = (2,2).
+The slide marks Nash in the two off-diagonal cells. At row co-operation/column defection, Actor 1 would fall from 4 to 1 by switching; Actor 2 would fall from 3 to 2. At the other marked cell, Actor 1 would fall from 3 to 2, while Actor 2 would fall from 4 to 1.
+The labels co-operation/defection are abstract action labels here. Do not assume co-operation/co-operation means both attending the same event; the mapping of actions to football/opera is not specified. Trust the displayed payoffs and labels rather than replacing the game with a familiar diagonal version.
+The example establishes two pure-strategy Nash equilibria in the displayed table. It does not claim these are the only equilibria of every formal version of this game, and a mixed-strategy calculation is outside the taught scope.
+Nash asks whether a player benefits from changing their own action alone. It is not a test of whether another person’s payoff changes, of equality, of fairness or of general social optimality.
+Source qualification / correction:
+The course wording “does not improve anyone’s pay-off” should be read precisely as no player can improve their own payoff through unilateral deviation.
+The shared-interest story and abstract action labels are not fully mapped to one another on the slide. The payoff reasoning can still be checked directly.
+Sources: S6 slides, PDF p.17; S6 assigned reading: Varieties of Capitalism, PDF p.10,11,12,13; John F. Nash Jr. (1950), Equilibrium points in n-person games, PNAS 36(1), 48-49 <https://doi.org/10.1073/pnas.36.1.48>
+
+Slide 18: Institutional clustering in the original comparison
+Connection: After showing how stable patterns can exist, the lecture asks whether institutions in different arenas cluster empirically.
+The scatterplot moves from a stylised game back to institutional evidence. Its horizontal axis measures stock-market capitalisation and its vertical axis measures employment protection. The original reading defines the former as the market value of listed domestic companies relative to GDP and the latter as a composite protection index. The drawn ellipses highlight a broad clustering: relatively market-based finance appears with lower employment protection, while less reliance on stock markets appears with stronger protection.
+This pattern is consistent with complementarity across institutional arenas. A firm under pressure to maintain current financial results can adjust labour more easily in a flexible labour market. A firm expected to retain specialised workers needs financial arrangements that can accommodate temporary fluctuations. Thus finance and industrial relations should not be analysed independently.
+The plot demonstrates association rather than the full causal chain. Countries differ within the ellipses, and only two dimensions of the five-arena framework are shown. France and Italy appear alongside several coordinated cases on these dimensions, yet their overall classification remains ambiguous in the reading and mixed in the lecture. A location in one cluster is not sufficient to classify every part of a national economy.
+Figure: Course files: 6-Week/Sitzung6_Varieties of Capitalism.pdf, PDF p.18
+X: stock-market capitalisation. The source note in assigned reading PDF page 19 defines it as listed domestic firms’ market value as a percentage of GDP. The endpoints shown are 0.04 and 209.72; intermediate labels are absent in the lecture image.
+Y: employment protection, shown as an index between 0 and 1. Higher means greater protection, not a higher employment rate or greater worker labour-force participation.
+Country abbreviations label observations. The upper-left ellipse includes Germany (GER), Austria (AUT), Netherlands (NTH), Japan (JAP) and others. The lower-right ellipse includes the US, UK, Canada (CAN) and Australia (AUS).
+The ellipses are visual grouping aids, not estimated confidence intervals or causal arrows. The figure is historical; the local source supplies no exact observation year, so none is invented.
+Use the broad negative association and the variation within groups. The graph does not rank economic performance, establish causality or measure all five institutional arenas.
+Source qualification / correction:
+Two plotted institutional indicators do not uniquely establish a country’s overall type.
+Sources: S6 slides, PDF p.18; S6 assigned reading: Varieties of Capitalism, PDF p.17,18,19,21
+
+Slide 19: A later institutional comparison
+Connection: The original pattern is compared with later evidence, preparing the discussion of mixed cases and typological limits.
+This later scatterplot, credited on the slide to Glassmann (2016), uses stock-market capitalisation averaged over 2000-2010 and employment protection in 2008. The broad association remains visible: the United States and United Kingdom are toward the lower-right area, while several countries with less stock-market capitalisation have greater employment protection. It offers a later view of the relationship between finance and labour institutions.
+The differences from the previous plot matter. The axes use different numerical scales, the points are spread rather than enclosed in two large ellipses, and countries such as Spain, France and Turkey make a simple two-cluster story less tidy. This allows the lecture to introduce economies that do not fit the two ideal types neatly. A later dataset can support the broad question while also showing why classification requires more than a binary label.
+Treat the visible labels carefully. The slide does not define the units or transformation of the capitalisation measure, so the values around 2-14 must not be silently presented as GDP percentages. Likewise, employment protection is an index, not unemployment. With different periods and scales, movement between the two plots cannot be read as an exact measured reform effect for each country.
+Figure: Course files: 6-Week/Sitzung6_Varieties of Capitalism.pdf, PDF p.19
+X: stock-market capitalisation, mean 2000-2010; visible range approximately 2.0-14.0. The specific unit/normalisation is not defined on the slide. Do not substitute the percentage-of-GDP scale of the previous figure.
+Y: employment protection in 2008, visible range 0-4.0. This is a protection score; higher does not mean more people employed.
+The visible points broadly slope downward. The US is near high capitalisation/low protection; the UK is also toward that end. Turkey lies near low capitalisation/high protection. Spain and France have higher protection than many countries with similar capitalisation.
+The slide attribution is Glassmann (2016). The deck does not provide the full bibliographic entry, raw observations or scaling documentation for this specific figure.
+The two axes refer to different time windows. The chart is neither current data nor an experiment. Compare broad associations, not exact country movements from slide 18, since the measures/scales are not established as identical.
+Source qualification / correction:
+Capitalisation units/transformation and the exact protection-index definition remain unverified; practice avoids testing invented units or exact country coordinates.
+Sources: S6 slides, PDF p.19
+
+Slide 20: Mixed market economies and regional diversity
+Connection: The less tidy country pattern leads to the lecture’s third category and to a warning about national averages.
+The lecture calls Spain, Portugal, Greece, Italy, Turkey and France mixed market economies. The term describes combinations that do not neatly fit either the liberal or coordinated ideal type. In the lecture’s account, a hybrid mix can lack the reinforcing relationships associated with more coherent institutional arrangements and can therefore help explain poor national performance. The approximate unemployment observation on the slide belongs to that historical argument, not a current statistical claim.
+The assigned reading is more cautious about these countries. It leaves them in ambiguous positions and suggests they may share some Mediterranean features rather than presenting a universally settled third category. This is especially important for France and Turkey: learn their placement in this lecture’s typology while recognising that classifications depend on the framework and historical period.
+The slide also supplies a limit to its own national explanation. Wealthy areas such as Northern Italy and Catalonia coexist with weaker national outcomes. A national average can conceal productive regional institutions, specialised industries and uneven development. The sensible inference is to investigate how institutions work at several levels, rather than assume every region of a mixed economy shares the same institutional weakness or that every hybrid arrangement must fail.
+Illustrative application: Hypothetical example: a country with weak national growth could contain a highly productive manufacturing region whose firms share training and supplier networks. The national average would not tell us whether those local arrangements are effective.
+Source qualification / correction:
+The slide’s “10% since the mid-1980s” is an approximate historical group characterisation with no endpoint/weighting stated; it is not a rate for each country, region or year.
+The hybrid-inefficiency explanation is a theoretical claim to assess, not a causal conclusion established by the scatterplot.
+The six-country list is the lecture’s classification, not a claim of universal scholarly agreement.
+Sources: S6 slides, PDF p.20; S6 assigned reading: Varieties of Capitalism, PDF p.19,21,33,35,36
+
+FOUR COMPREHENSION QUESTIONS
+1. [S6-B05-C01] What makes the (4,3) and (3,4) cells Nash equilibria in the displayed game?
+2. [S6-B05-C02] Why can two stable game outcomes still involve a distributive disagreement?
+3. [S6-B05-C03] What do the institutional scatterplots support, and what do they fail to establish?
+4. [S6-B05-C04] How does regional diversity qualify the lecture’s mixed-market-economy argument?
+
+Block S6-B06: slides 21-24
+
+Slide 21: Colin Crouch and the move to criticism
+Connection: After mixed and regional cases expose limits to a simple classification, the lecture explicitly introduces a critical voice.
+The lecture introduces Colin Crouch as an influential critic concerned with governance, post-industrial societies and democratic capitalism. His photograph and book covers identify the critical perspective; they do not add a new empirical result or require memorising book-cover details.
+The transition changes the task from explaining the framework to evaluating its reach. The following criticisms ask whether national categories are too static, whether institutions determine behaviour too strongly, whether the innovation distinction changes over time, and whether efficiency is an adequate explanation of institutional origins. The useful attribution is Crouch’s place in the lecture’s criticism of Varieties of Capitalism. It is unnecessary to infer the detailed contents of the pictured books from their titles.
+Figure: Course files: 6-Week/Sitzung6_Varieties of Capitalism.pdf, PDF p.21
+A portrait and three book covers provide attribution and a transition to criticism. There are no axes, data series or quantitative claims.
+Sources: S6 slides, PDF p.21
+
+Slide 22: Static types, institutional determinism and innovation over time
+Connection: The critical section begins with the risks of freezing institutions, firms and technologies into fixed categories.
+The first criticism is that the typology can be too static. The slide uses the word “statism,” but its explanation concerns change in production models through deregulation of capital and labour markets. The issue is whether stable country labels obscure institutional transformation, not whether the theory favours too much state intervention. A country may retain some coordinated arrangements while its financing, labour market or production strategies change.
+The second criticism is institutional over-determinism: a strong national package can make firm behaviour appear more fixed than it is. Managers, employees and governments can interpret, combine and change arrangements, and firms within the same country may pursue different strategies. Hall and Soskice themselves say that institutions condition strategy rather than fully determine it; the criticism warns against turning their broad tendencies into rigid predictions.
+The third criticism concerns the time dimension of innovation. The car was once a radical innovation; software can become an established field with routines of continuous improvement. Radical and incremental should therefore describe particular changes and strategies, not permanent natural properties of entire sectors. This matters for the patent argument: a historical association between sectors and institutional types cannot by itself establish an unchanging national capacity.
+Illustrative application: Hypothetical example: a software firm makes frequent small reliability improvements to a mature product, while an established vehicle maker develops a radically new propulsion system. Sector names alone would misclassify the innovation process.
+Source qualification / correction:
+Crouch is the critic introduced by the lecture; do not claim these brief bullets reproduce a specific named book passage.
+The assigned introduction explicitly anticipates change and rejects complete determination of strategy, so distinguish the critique of overly rigid uses from what the authors actually state.
+Sources: S6 slides, PDF p.22; S6 assigned reading: Varieties of Capitalism, PDF p.15,33,38,39,40,41,54,60,61,62,63,64,65
+
+Slide 23: Power, functionalism and real versus ideal types
+Connection: Questions about change and agency lead to deeper questions about institutional origins and the relationship between models and reality.
+The lecture’s next criticism challenges functionalism: explaining institutions primarily by the beneficial role they perform for an economic system can neglect the struggles that produced them. Labour rights, ownership rules and bargaining institutions can emerge from conflict among groups with unequal power. Their current usefulness does not establish that efficiency caused their creation or that they benefit everyone equally. An explanation should ask who fought for a rule, who resisted it and how its effects are distributed.
+The other criticism concerns confusion between ideal types and real economies. An ideal type is an analytical simplification that highlights a pattern. A real economy contains additional mechanisms and contradictions. The United States may be a paradigmatic liberal market economy while also containing the military state capitalism identified by the lecture: significant public support, direction and demand in military-related activities.
+This does not require abandoning comparison or relabelling the entire US economy as centrally planned. It means that a liberal label cannot make state-backed sectors disappear. The critical task is to test where the model explains coordination well and where other processes matter. Hall and Soskice already call their two categories ideal types and recognise political motives beyond efficiency; the criticism keeps those qualifications central.
+Illustrative application: Hypothetical example: a country can have competitive financial markets and mobile labour while public procurement finances an expensive military technology. The market classification and the state-supported sector can coexist.
+Source qualification / correction:
+“Ideal” means analytically simplified, not morally desirable.
+The military state-capitalism example is presented as the lecture’s criticism; no claim is made that every US industry operates this way.
+An institution can have efficient effects and a conflictual origin. These are different explanatory questions.
+Sources: S6 slides, PDF p.23; S6 assigned reading: Varieties of Capitalism, PDF p.8,9,15,18,33,35,36
+
+Slide 24: A continuing debate, not a closed doctrine
+Connection: The criticisms are situated within an ongoing research debate before the lecture draws its qualified conclusion.
+The visual shows the covers of Beyond Varieties of Capitalism and Debating Varieties of Capitalism. The first is edited by Bob Hancké, Martin Rhodes and Mark Thatcher; the second is edited by Bob Hancké. These visible names establish that the framework generated an extended debate. Mark Thatcher here is the academic editor, not Margaret Thatcher.
+The instructional connection is to treat the model as a starting point that can be challenged and extended. The covers do not display an additional chart, a new national classification or evidence that every author rejects the original approach. They also do not supply enough content to assign a particular argument to every editor. The substantive criticisms to learn remain those actually stated and explained on the preceding pages.
+Figure: Course files: 6-Week/Sitzung6_Varieties of Capitalism.pdf, PDF p.24
+This is a bibliographic visual, not a quantitative figure. There are no axes, legend or numeric values to interpret.
+Beyond Varieties of Capitalism visibly names Bob Hancké, Martin Rhodes and Mark Thatcher as editors. Debating Varieties of Capitalism names Bob Hancké. Do not invent additional editor names or book arguments.
+Sources: S6 slides, PDF p.24
+
+FOUR COMPREHENSION QUESTIONS
+1. [S6-B06-C01] What does the static-typology criticism mean, and why is “statism” potentially misleading here?
+2. [S6-B06-C02] Why do cars and software complicate the radical/incremental distinction?
+3. [S6-B06-C03] How does the historical-power-struggle criticism differ from a claim that institutions have no economic effects?
+4. [S6-B06-C04] How can the US be a liberal ideal-type example and contain military state capitalism?
+
+Block S6-B07: slides 25-25
+
+Slide 25: What the framework explains and what remains debatable
+Connection: The final slide combines the framework’s explanatory contribution with the criticisms developed in the final section.
+The conclusion retains Varieties of Capitalism as a useful starting point. It connects institutions to the ways firms coordinate finance, skills, employment and collaboration, then links those capacities to innovation, performance and distribution. Complementarity explains why changing one institution can affect the value of arrangements elsewhere, and why successful strategies may differ across economies.
+The multiple-equilibrium idea helps challenge the presumption that every country must adopt a superior liberal model. Different institutional configurations can be viable and can support different specialisations. That is a claim about possibilities and mechanisms, not a proof that all equilibria deliver identical payoffs, equally fair distributions or the same results in every period.
+The critical qualifications remain part of the lesson. Institutions change, firms retain agency, innovation changes over time, political conflict shapes institutional origins and real economies combine features that ideal types simplify. National averages can also conceal regional differences. A strong answer should therefore explain a specific chain of reinforcement and then identify the evidence and limits of the claim. Avoid both treating country labels as immutable facts and discarding the whole framework because a country contains exceptions.
+Source qualification / correction:
+The slide again uses “statism” in the sense of a static account; the issue is stability versus change.
+Beneficial complementarity does not itself prove that institutions originally evolved because they were efficient.
+Sources: S6 slides, PDF p.25; S6 assigned reading: Varieties of Capitalism, PDF p.6,7,8,15,17,18,21,33,36,38,39,40,41,62,63,64,65
+
+FOUR COMPREHENSION QUESTIONS
+1. [S6-B07-C01] State the strongest useful contribution of Varieties of Capitalism in one causal chain.
+2. [S6-B07-C02] Why is institutional complementarity a reason to examine a proposed reform beyond its immediate target?
+3. [S6-B07-C03] What should a careful answer retain from the multiple-equilibrium argument while rejecting an overstatement?
+4. [S6-B07-C04] Name two critical checks to add after giving an institutional explanation.
+
+SOURCES AND SCOPE
+S6 assigned reading: Varieties of Capitalism: Course files: 6-Week/Session 6 Varieties of Capitalism.pdf. Page references in this guide are PDF page positions.
+S6 slides: Course files: 6-Week/Sitzung6_Varieties of Capitalism.pdf. Page references in this guide are PDF page positions.
+ACCURACY NOTES
+Slide 6: Relative specialisation is not patent counts. The visual comparison and assigned reading identify historical patent-specialisation indices for technology classes in 1983-1984 and 1993-1994. Positive and negative values indicate relative concentration rather than a count or absence of innovation. Panel scales differ; exact causal effects cannot be obtained from the chart.
+S6 slides, PDF p.6; S6 assigned reading: Varieties of Capitalism, PDF p.41,42,43,44
+Slide 6: German legend and a carry-over in the reading graphic. The lecture’s right panel visibly identifies Germany/FRG. The assigned reading’s German graphic appears to carry over a US legend; its title and discussion clearly identify Germany. The pack uses the lecture’s explicit FRG legend and does not turn that graphic error into a claim about US series.
+S6 slides, PDF p.6; S6 assigned reading: Varieties of Capitalism, PDF p.41,42,43,44
+Slide 7: Innovation contrast is a comparative tendency. The reading presents broad institutional advantages, not prohibitions. It allows firm variation and acknowledges that radical innovation can occur in CMEs and incremental innovation in LMEs. A sector or country label does not determine the nature of every project.
+S6 slides, PDF p.7; S6 assigned reading: Varieties of Capitalism, PDF p.15,38,39,40,41
+Slide 8: Participation and protection are distinct from employment outcomes. In this institutional contrast, participation means employee voice and involvement, whereas protection concerns employment rules. Neither is the adult employment rate. The LME side is low participation and low protection; the CME comparison stresses more voice and protection.
+S6 slides, PDF p.8; S6 assigned reading: Varieties of Capitalism, PDF p.7,24,25,29,30,33
+Slide 8: Bank-versus-market finance is lecture shorthand. The reading’s deeper distinction concerns access to information, monitoring, takeover pressure and whether finance is tightly dependent on current profitability. Both economies have banks and markets, and long-term projects can be funded in LMEs. Do not equate every bank loan with stakeholder value.
+S6 slides, PDF p.8; S6 assigned reading: Varieties of Capitalism, PDF p.22,23,28,29
+Slide 9: Historical German model. The slide is explicitly historical. The reading itself describes declining commercial-bank shareholdings and changing financial pressures. Patient finance, bank relationships and cross-shareholding are explained as mechanisms without claiming that all German firms or present institutions match this historical pattern.
+S6 slides, PDF p.9; S6 assigned reading: Varieties of Capitalism, PDF p.23,60,61,62
+Slide 9: Union density and bargaining coverage. The reading distinguishes moderately high German union density from encompassing employer associations and extensive influence of industry agreements. Membership, coverage and codetermination are not interchangeable. The pack preserves the historical comparison without inventing current rates.
+S6 slides, PDF p.9; S6 assigned reading: Varieties of Capitalism, PDF p.24,25
+Slide 12: No universal performance winner. Reading Table 1.1 separates GDP growth, PPP GDP per capita and unemployment with different historical windows. Growth leadership changes across periods; CME unemployment averages are lower in each displayed period. The comparison supports viability of both types, not exact equality, causality or current performance.
+S6 slides, PDF p.12; S6 assigned reading: Varieties of Capitalism, PDF p.20,21
+Slide 14: Gini normalisation and series provenance. The visible lines show higher and rising LME inequality and a lower CME series that first falls and then rises. The slide supplies no source or normalisation note for its values around 230-340. The reading’s Figure 1.2 is a different figure. No conversion, exact income definition or country weighting is silently inferred.
+S6 slides, PDF p.14; S6 assigned reading: Varieties of Capitalism, PDF p.21,22
+Slide 15: Screenshot does not plot inequality. The screenshot itself plots income per person against life expectancy for 2018. Bubble size is population and colour is region. The general invitation to explore inequality does not make these bubbles a Gini chart. Its multiplicative income ticks require ratio-based reading.
+S6 slides, PDF p.15
+Slide 16: Multiple equilibria do not entail equal outcomes. The lecture uses multiple equilibria to argue that a liberal arrangement need not be uniquely superior. Multiple equilibria in general do not imply equal payoffs or identical economic performance. This is a qualification of the inference, not a rejection of institutional diversity.
+S6 slides, PDF p.16; S6 assigned reading: Varieties of Capitalism, PDF p.11,21; John F. Nash Jr. (1950), Equilibrium points in n-person games, PNAS 36(1), 48-49 <https://doi.org/10.1073/pnas.36.1.48>
+Slide 17: Nash definition concerns the deviator’s own payoff. Precisely: hold other players’ strategies fixed and ask whether any player can improve their own payoff by changing their strategy alone. Nash’s original definition is in best-response terms. Stability does not itself establish equality or Pareto optimality.
+S6 slides, PDF p.17; S6 assigned reading: Varieties of Capitalism, PDF p.11; John F. Nash Jr. (1950), Equilibrium points in n-person games, PNAS 36(1), 48-49 <https://doi.org/10.1073/pnas.36.1.48>
+Slide 17: Off-diagonal cells are the marked pure equilibria. Visual inspection confirms Actor 1 chooses columns and Actor 2 rows. Upper-right/lower-left cell values give (1,1), (4,3), (3,4), (2,2), ordered by Actor 1 then Actor 2. The two off-diagonal cells are marked Nash and pass the unilateral-deviation test. The lecture does not map its abstract action labels explicitly onto the football/opera options.
+S6 slides, PDF p.17; S6 assigned reading: Varieties of Capitalism, PDF p.11
+Slide 18: Original institutional graph is a historical association. The source note defines stock-market capitalisation as listed domestic firms’ market value relative to GDP and employment protection as a composite index. The figure shows institutional clustering, not a causal estimate, performance score or complete classification. The exact observation year is not supplied here.
+S6 slides, PDF p.18; S6 assigned reading: Varieties of Capitalism, PDF p.18,19,21
+Slide 19: Later institutional plot uses different periods and scales. The visible labels establish those historical windows. Capitalisation values around 2-14 have no stated units/transformation on the slide, and the protection-index definition is not given. Exact inter-figure country-change calculations would therefore be unjustified. The attribution is Glassmann (2016), with full figure provenance unresolved.
+S6 slides, PDF p.19
+Slide 20: Mixed-economy classification and causal status. These are the lecture’s MME examples. The reading places the six countries in ambiguous positions and suggests possible Mediterranean clustering. The historical unemployment generalisation and hybrid-inefficiency claim must not be converted into current rates or a rule that every mixed institution or region fails.
+S6 slides, PDF p.20; S6 assigned reading: Varieties of Capitalism, PDF p.21,33,35,36
+Slide 22: Statism refers to stasis here. The accompanying explanation concerns deregulation and change over time. Read the criticism as a static-typology objection, not a statement about state intervention. The reading itself discusses institutional dynamics and rejects complete determination of firm strategy.
+S6 slides, PDF p.22; S6 assigned reading: Varieties of Capitalism, PDF p.15,54,60,61,62,63,64,65
+Slide 23: Institutional origins and effects are different questions. The critique warns against inferring origins from a useful function. The assigned introduction already recognises political coalitions and motives beyond efficiency. An institution can influence coordination while having emerged through conflict; usefulness does not prove a universally beneficial or efficient origin.
+S6 slides, PDF p.23; S6 assigned reading: Varieties of Capitalism, PDF p.15,18
+Slide 23: Ideal-type categories need not exhaust real economies. The example challenges an excessively pure national picture. It allows liberal-market institutions and state-supported military activities to coexist. The original reading explicitly describes its poles as ideal types and recognises non-market relationships in LMEs; the whole US economy is not thereby claimed to be centrally planned.
+S6 slides, PDF p.23; S6 assigned reading: Varieties of Capitalism, PDF p.8,9,33,36
+Slide 24: Book-cover visual and visible editors. The first visible cover names Bob Hancké, Martin Rhodes and Mark Thatcher; the second names Bob Hancké. The figure is bibliographic context, not a quantitative result or an assignment of specific positions to every editor. Mark Thatcher must not be confused with Margaret Thatcher.
+S6 slides, PDF p.24
+Slide 5: Supplementary note scope. The note mainly addresses prior-session Keynesianism, neoliberalism, regional growth and post-war institutions. Its brief mention of innovation patterns supplies no additional detailed VoC theory. The assigned introduction and slides are used for the substantive explanations.
+Supplementary notes 27-10, PDF p.1
+Unresolved source limitation: The precise data source, weighting, income definition and numerical normalisation of the 1980-1995 Gini line chart are not supplied on slide 14. The pack teaches its visible trends without asserting a conversion.
+Unresolved source limitation: The capitalisation transformation/units and exact protection-index specification in slide 19 remain unspecified in the supplied figure. Its dates and broad association are readable; exact comparisons with slide 18 are not established.
+Unresolved source limitation: The exact observation year for slide 18 is not stated in the reproduced figure/source note. It is kept as historical evidence from the original assigned introduction without an invented year.
+Unresolved source limitation: The slide 17 story is not explicitly mapped to the abstract co-operation/defection action labels. The displayed matrix and two marked off-diagonal pure equilibria are explained directly; no unverified event-to-action mapping is added.
+Unresolved source limitation: The approximate MME unemployment statement has no explicit endpoint, country weights or raw series in the slide. It remains a qualified historical lecture characterisation and is not used for exact-value assessment.
+
+VOCABULARY
+Varieties of Capitalism (Peter A. Hall and David Soskice)
+A framework comparing capitalist economies by the institutions that support firms’ coordination with investors, workers and other firms, and linking those arrangements to strategies, innovation and economic outcomes.
+Sources: S6 slides, PDF p.4,5,8,25; S6 assigned reading: Varieties of Capitalism, PDF p.6,7,8
+
+Liberal market economy (LME) (Peter A. Hall and David Soskice)
+An ideal type in which firms coordinate primarily through competitive markets and managerial hierarchies, supported by relatively mobile labour and assets, market-based finance and transferable skills.
+Sources: S6 slides, PDF p.7,8,12,16,25; S6 assigned reading: Varieties of Capitalism, PDF p.8,27,28,29,30,31,32,33
+
+Coordinated market economy (CME) (Peter A. Hall and David Soskice)
+An ideal type in which firms rely more heavily on non-market relationships, negotiated commitments and networks to coordinate finance, employment, skills and collaboration, alongside markets and hierarchies.
+Sources: S6 slides, PDF p.7,8,9,12,25; S6 assigned reading: Varieties of Capitalism, PDF p.8,22,23,24,25,26,27
+
+Institution (Comparative institutional analysis; Hall and Soskice use Douglass North’s definition)
+A formal or informal rule generally followed by actors. Rules shape expectations and behaviour; an organisation such as a firm, union or bank is an actor whose rules can form part of the institutional setting.
+Sources: S6 slides, PDF p.4,8,16; S6 assigned reading: Varieties of Capitalism, PDF p.9
+
+Institutional complementarity (Hall and Soskice, developing institutional-complementarity reasoning associated with Masahiko Aoki)
+A relationship in which the presence or effectiveness of one institution raises the returns to, or effectiveness of, another. Patient finance and employment commitments can reinforce the value of specialised training.
+Sources: S6 slides, PDF p.8,9,16,18,25; S6 assigned reading: Varieties of Capitalism, PDF p.17,18,27
+
+Corporate governance (Comparative corporate-governance analysis; used by Hall and Soskice)
+The arrangements through which firms secure finance, investors monitor and influence their use of funds, and authority and accountability over company decisions are organised.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.7,22,23,28,29
+
+Shareholder value (Corporate-governance principle used in the LME comparison)
+An orientation that places returns to shareholders and company market valuation at the centre of management’s objectives. It is associated with market-based corporate control, but does not mean every investment must pay immediately.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.28,29
+
+Stakeholder value (Corporate-governance principle used in the historical German/CME comparison)
+An orientation that recognises durable interests of parties beyond shareholders, including employees and long-term financial or business partners. Institutions supporting those relationships can make longer investment horizons and patient capital more feasible.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.22,23,24,27
+
+Patient capital (Hall and Soskice’s CME financing analysis)
+Finance whose availability is less tightly dependent on immediate profitability or publicly reported short-term results, allowing firms to retain capabilities and pursue projects with later returns. It still requires monitoring and an expectation of eventual returns.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.22,23,27
+
+Hausbank relationship (Historical German corporate-finance arrangement)
+A durable relationship between a company and its principal bank, allowing continuing lending and information exchange. In the historical German model such relationships helped support financing beyond anonymous capital-market assessments.
+Sources: S6 slides, PDF p.9; S6 assigned reading: Varieties of Capitalism, PDF p.22,23,62
+
+Cross-shareholding (Corporate ownership arrangement in the historical German model)
+Ownership links in which companies hold stakes across a network of firms, sometimes reciprocally. Such ties can support information exchange and stable relationships and reduce exposure to hostile takeover. Ownership stakes are distinct from bank loans.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.10,23,24,61
+
+General skills (Hall and Soskice’s skill-formation comparison)
+Capabilities that retain value across many employers and activities. Their transferability makes them attractive to workers expecting job mobility and complements fluid labour markets.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.17,30
+
+Industry-specific skills (Hall and Soskice’s skill-formation comparison)
+Skills whose value is concentrated within a particular industry. Workers’ willingness to acquire them depends partly on the prospect of suitable employment and protection against losing the return on their training.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.25,26,30,51
+
+Firm-specific skills (Hall and Soskice’s skill-formation comparison)
+Skills whose value depends especially on employment within a particular firm. Stable employment and credible commitments can make investment in these skills less risky for workers and employers.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.17,25
+
+Dual apprenticeship system (Historical German vocational-training arrangement)
+Training combining practical learning through an employment or training contract with vocational schooling. Coordinated standards and employer participation can help produce recognised skills while limiting free-riding on other firms’ training.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.25,26
+
+Industrial relations (Comparative political economy; used by Hall and Soskice)
+The relationships and institutions governing wages, employment conditions, collective bargaining and the interaction of employers with employees and their representatives.
+Sources: S6 slides, PDF p.8,9,18,19; S6 assigned reading: Varieties of Capitalism, PDF p.7,24,25,29,30
+
+Employee participation (Workplace-governance concept in the LME/CME comparison)
+Workers’ involvement or representation in decisions affecting the enterprise and employment. It concerns voice and influence, not the proportion of the population employed or looking for work.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.24,25,29,33
+
+Codetermination (Historical German employee-representation arrangement)
+Institutionalised employee participation in company decisions, including representation and procedures that constrain unilateral managerial action. Such arrangements can support credible employment commitments and information sharing.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.24,25,33,40
+
+Inter-firm relations (Hall and Soskice’s five-sphere framework)
+Relationships between companies, including suppliers, clients and collaborators, through which they obtain inputs, demand, knowledge and technology. These can rely on market contracting, ownership and hierarchy, or sustained cooperative arrangements.
+Sources: S6 slides, PDF p.8,9; S6 assigned reading: Varieties of Capitalism, PDF p.7,26,30,31
+
+Vertical integration (General theory of firm organisation; used in the lecture’s institutional comparison)
+Bringing activities at different stages of production or supply under the ownership and authority of one firm. It resolves some transactions through hierarchy rather than cooperation between independently owned enterprises.
+Sources: S6 slides, PDF p.8; S6 assigned reading: Varieties of Capitalism, PDF p.8,14
+
+Credible commitment (Strategic institutional analysis; used by Hall and Soskice)
+A promise others have reason to believe will be honoured because incentives, monitoring, reputation or enforceable rules support it. Credible commitments can make long-term training and collaboration less risky.
+Sources: S6 slides, PDF p.8,9,16; S6 assigned reading: Varieties of Capitalism, PDF p.10,11,12,13
+
+Comparative institutional advantage (Peter A. Hall and David Soskice)
+An advantage in particular activities that firms obtain from the institutional support available in a political economy. Different institutional arrangements can favour different production or innovation strategies without making one system best at everything.
+Sources: S6 slides, PDF p.5,7,8,25; S6 assigned reading: Varieties of Capitalism, PDF p.36,37,38,39,40,41,44
+
+Radical innovation (Hall and Soskice’s innovation distinction)
+Innovation involving substantial changes in product lines, entirely new goods or major changes in production. Flexible access to labour, technologies and finance can support rapid reorganisation for such projects.
+Sources: S6 slides, PDF p.6,7,22; S6 assigned reading: Varieties of Capitalism, PDF p.38,39,40,41
+
+Incremental innovation (Hall and Soskice’s innovation distinction)
+Continuous, relatively small improvements to established products and production processes. Experienced workers, specialised skills and durable cooperation can support this cumulative improvement.
+Sources: S6 slides, PDF p.6,7,9,22; S6 assigned reading: Varieties of Capitalism, PDF p.39,40,41
+
+Multiple equilibria (Game theory applied to institutional diversity by Hall and Soskice)
+A situation with more than one self-sustaining pattern of strategic choices. Different equilibria may distribute gains differently; their existence alone does not imply equal performance, fairness or social efficiency.
+Sources: S6 slides, PDF p.16,17,25; S6 assigned reading: Varieties of Capitalism, PDF p.11,12,13
+
+Nash equilibrium (John F. Nash Jr.)
+A combination of strategies in which no player can obtain a higher payoff by changing only their own strategy while the other players’ strategies stay fixed. It tests unilateral incentives, not equality or general social desirability.
+Sources: S6 slides, PDF p.16,17; S6 assigned reading: Varieties of Capitalism, PDF p.11; John F. Nash Jr. (1950), Equilibrium points in n-person games, PNAS 36(1), 48-49 <https://doi.org/10.1073/pnas.36.1.48>
+
+Pareto improvement (General welfare-economics criterion; distinguished from Nash stability)
+A change that makes at least one person better off without making anyone worse off. It compares outcomes and differs from the Nash test of incentives to deviate alone.
+Sources: S6 slides, PDF p.17; S6 assigned reading: Varieties of Capitalism, PDF p.45
+
+Rational-choice institutionalism (Institutionalist approach identified in the lecture’s Varieties of Capitalism account)
+An approach explaining how rules and organisations shape strategic incentives and allow interest-seeking actors to coordinate. The emphasis is on the interaction of choices, expectations and institutional support.
+Sources: S6 slides, PDF p.16; S6 assigned reading: Varieties of Capitalism, PDF p.5,6,10,11
+
+Historical institutionalism and path dependence (Historical-institutionalist approach contrasted in the lecture)
+An approach highlighting how sequences and earlier institutional choices shape later opportunities and constraints. Path dependence means that the route taken affects what follows; it does not make change impossible.
+Sources: S6 slides, PDF p.16,22; S6 assigned reading: Varieties of Capitalism, PDF p.12,13,62,63,64,65
+
+Mixed market economy (MME) (Lecture typology; Hall and Soskice discuss ambiguous Mediterranean cases)
+A category for economies combining arrangements that do not fit neatly into the liberal or coordinated ideal type. The lecture places Spain, Portugal, Greece, Italy, Turkey and France here and discusses possible institutional mismatches alongside regional diversity.
+Sources: S6 slides, PDF p.19,20; S6 assigned reading: Varieties of Capitalism, PDF p.21,33,35,36
+
+Gini index (General inequality measure used in the distributional comparison)
+A summary measure of inequality in a distribution, with higher values indicating greater inequality. Its scale and income concept must be checked before comparing numerical values across sources.
+Sources: S6 slides, PDF p.13,14; S6 assigned reading: Varieties of Capitalism, PDF p.21,22
+
+Static-typology criticism (Crouch-related criticism introduced in Glassmann’s lecture)
+The objection that fixed national categories can conceal changes in institutions and production. It questions an overly unchanging account of capitalist varieties; it is distinct from criticism of state intervention.
+Sources: S6 slides, PDF p.21,22,25; S6 assigned reading: Varieties of Capitalism, PDF p.54,60,61,62,63,64,65
+
+Institutional over-determinism (Crouch-related criticism introduced in Glassmann’s lecture)
+Treating institutions as if they completely fix firms’ behaviour and economic outcomes, leaving too little room for agency, variation and change. Institutional influence does not entail complete determination.
+Sources: S6 slides, PDF p.22; S6 assigned reading: Varieties of Capitalism, PDF p.15,33
+
+Functionalist explanation (Institutional explanation criticised in the lecture)
+Explaining an arrangement’s existence or persistence mainly through its useful function for the system. A beneficial current effect does not by itself establish an efficient origin; historical power struggles may also explain how institutions arose.
+Sources: S6 slides, PDF p.23,25; S6 assigned reading: Varieties of Capitalism, PDF p.15,18
+
+Ideal type and real economy (Comparative social-science distinction used in the lecture’s criticism)
+An ideal type is an analytical simplification emphasising a coherent pattern; a real economy is the observed combination of institutions, sectors and practices. Ideal does not mean morally best, and real economies need not match a type completely.
+Sources: S6 slides, PDF p.23; S6 assigned reading: Varieties of Capitalism, PDF p.8,9,33,35,36
+
+Military state capitalism (Concept used in the lecture’s critique of a pure US liberal-market picture)
+State-supported and state-directed capitalist activities associated with military demand, funding or production. Such activities can coexist with a wider economy whose dominant institutions are described as liberal-market.
+Sources: S6 slides, PDF p.23
+
+Industrial district (Existing vocabulary from the earlier industrial-district material)
+Reference to the previously supplied Industrial district card recorded in study progress; no replacement definition is introduced. It is relevant when considering productive regional organisation within a national economy.
+Sources: S6 slides, PDF p.20; S6 assigned reading: Varieties of Capitalism, PDF p.4,37
+

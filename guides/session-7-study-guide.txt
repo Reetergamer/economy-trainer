@@ -1,0 +1,407 @@
+WEB EDITION: explanations and figure-reading notes. Original figures are available in your course slide decks.
+
+Session 7: Regionalism and Mediterranean Economies
+OFFLINE STUDY GUIDE
+Complete slide coverage, with the slides as the primary source and assigned readings used to explain mechanisms.
+Work through each consecutive four-slide block, answer its four comprehension questions, then check the separate answer book. The vocabulary list is at the end.
+Diagram images and source PDFs are included for offline use. Hypothetical examples are teaching applications, not additional historical observations.
+Sharing edition: no previous scores, personal study checkpoint or written responses are included. Track your own progress in the offline trainer.
+Slides determine the scope. The assigned Glassmann article supplies mechanisms, operationalisations and qualifications.
+Every slide is included; repeated agenda pages are navigation, not additional examination facts.
+The Banfield interview count and the defamilialisation wording are explicitly qualified.
+Historical tables and maps describe their stated samples and periods; they are not current 2026st atistics.
+Use the model answers after an independent attempt. Preparing this guide does not mark the session studied.
+
+
+Block S7-B1: slides 1-4
+
+Slide 1: From national institutions to regional family strategies
+Connection: Session 6 supplied national ideal types; this session asks what those averages conceal.
+Ulrich Glassmann examines regional differences within Mediterranean economies. The question is how employment rights, welfare provision and family decisions combine, rather than whether one national culture has a fixed moral character.
+Keep three explanatory levels separate: national institutional arrangements; regional employment and production structures; and household responses to the opportunities and risks they face. The title page introduces the session, not another theory to memorise.
+Sources: S7 slides, PDF p.1
+
+Slide 2: Course structure: the regional extension
+Connection: The course moves from Varieties of Capitalism to variation inside national cases.
+Session 6 compared liberal and coordinated market economies and introduced mixed cases. Session 7 uses differences between regions to question whether a national classification is sufficient. Session 8 will examine demand and growth drivers.
+A national average can coexist with successful and struggling regions. This motivates a regional investigation; it does not establish that national institutions have no influence.
+Sources: S7 slides, PDF p.2
+
+Slide 3: Repeated course structure
+Connection: This repeats the navigation rather than adding a new economic proposition.
+The regional perspective retains the institutional question from Hall and Soskice: which arrangements support particular strategies? Glassmann extends the analysis by making the family an explicit link between social rights and economic behaviour.
+The later growth-model session will ask which demand sources sustain output. Regional family strategies and national growth drivers are related questions, but they are not interchangeable typologies.
+Sources: S7 slides, PDF p.3
+
+Slide 4: The central question: family and economy
+Connection: The navigation becomes a research question.
+The session asks how the important role of the family in Mediterranean societies influences their economies. A family can provide care, informal labour, money and protection against unemployment. Those contributions affect education, formal employment and firm development.
+The analytical issue is which incentives lead families towards different strategies. Strong family ties can support individual careers and entrepreneurial networks or organise survival around a protected breadwinner and informal help. The subsequent slides explain why these outcomes should not be collapsed into one judgement about family values.
+Sources: S7 slides, PDF p.4; S7 assigned reading / notes, PDF p.3,6,11
+
+FOUR COMPREHENSION QUESTIONS
+1. [S7-B1-C1] Why can a national institutional type be insufficient for explaining regional performance?
+2. [S7-B1-C2] What role does the family play between institutions and economic outcomes in Glassmann's question?
+3. [S7-B1-C3] Does a strong role for the family imply one economic strategy? Explain.
+4. [S7-B1-C4] What new explanatory focus distinguishes Session 7 from Session 6?
+
+Block S7-B2: slides 5-8
+
+Slide 5: Mediterranean development and small-firm structures
+Connection: Historical development provides the setting for the family question.
+The lecture describes late industrialisation, interrupted modernisation during the 1970s, and early movement towards services such as tourism. Early tertiarisation means that services expanded before a broad, durable industrial structure had developed; it does not mean services are inherently unproductive.
+Small firms, regionalism and persistent family/religious traditions are features of this account. Small firms can provide flexibility and specialised production, but may also face restricted finance, training capacity and market access. These possibilities require regional evidence rather than an assumption that small size equals failure.
+Treat these as historical characteristics of the selected cases. Neither the slide nor the reading establishes that every Mediterranean region followed the same path.
+Sources: S7 slides, PDF p.5; S7 assigned reading / notes, PDF p.3,7,9,13
+
+Slide 6: State-led modernisation and mixed market economies
+Connection: The development history is connected to the national institutional framework.
+The slide emphasises late democratisation in Portugal, Spain and Greece and a large state role in industrial development. Public ownership, subsidies and protection of large enterprises were intended to support modernisation. The lecture connects subsequent changes with European market integration.
+France, Italy, Spain, Portugal, Greece and Turkey are the mixed/Mediterranean cases used in Glassmann's comparison. Mixed means that the institutional spheres do not fit the pure LME or CME coordination pattern in the same way; it does not mean an absence of markets or one identical system in all six countries.
+The reading asks how privileges associated with large firms and public-service jobs affected households. Calling the countries underachievers is a hypothesis about selected historical performance indicators, not a timeless ranking of their people.
+Sources: S7 slides, PDF p.6; S7 assigned reading / notes, PDF p.3,7,8,9
+
+Slide 7: Edward C. Banfield and Montegrano
+Connection: A cultural explanation of regional poverty is introduced before its critics.
+Edward C. Banfield studied the southern Italian village called Montegrano in his book, a pseudonym for Chiaromonte. The lecture introduces interviews and observation as the basis for his question about collective organisation and economic development.
+His proposed explanation concerns behaviour beyond the immediate family. When people expect others to pursue only their own household's material advantage, cooperation for shared projects becomes difficult. This is a claim about a causal mechanism, not a definition of all Italian families.
+Sources: S7 slides, PDF p.7
+
+Slide 8: Amoral familism: Banfield's proposed mechanism
+Connection: The case is turned into a theory of collective-action failure.
+Banfield's amoral familism describes giving priority to the immediate material advantage of the nuclear family while expecting others to do the same. The lecture links this to a prisoner's-dilemma logic: a shared project could help everyone, but mistrust and fear of exploitation discourage contributions.
+For example, several households could benefit from maintaining a shared facility, yet each withholds effort because it expects the others to free-ride. This hypothetical example illustrates the collective-action problem; it is not another observation from Montegrano.
+The predicted consequences are limited long-term collective planning, weak trust beyond the family and reluctance to risk a familiar order for uncertain reform. Amoral refers to the boundary of public obligation in Banfield's explanation, not a claim that affection or responsibility within the family is absent.
+Sources: S7 slides, PDF p.8
+
+FOUR COMPREHENSION QUESTIONS
+1. [S7-B2-C1] Why does small-firm predominance not itself establish economic failure?
+2. [S7-B2-C2] Explain Banfield's amoral-familism mechanism without treating it as a statement about every Italian family.
+3. [S7-B2-C3] How can a collectively beneficial project fail under the prisoner's-dilemma logic used here?
+4. [S7-B2-C4] How does state-led modernisation connect to the later family-model argument?
+
+Block S7-B3: slides 9-12
+
+Slide 9: Fatalism, hierarchy and the limits of the case evidence
+Connection: The proposed cultural mechanism is confronted with the material reported about the village.
+The slide reports fatalistic life accounts and restricted social mobility in a hierarchy of landed owners and day labourers. Fatalism means expecting that one's efforts have little capacity to alter the conditions of life. Such evidence also raises the question whether insecurity and hierarchical dependency helped produce the attitudes being described.
+Accuracy qualification: the slide reports 320 biographical interviews with only three exceptions. Banfield's own introduction instead describes approximately 70 interviewees alongside other materials. The supplied evidence does not reconcile those counts. Learn the method and the theoretical issue; do not treat 320 or 317 as verified general facts.
+Source qualification / correction:
+The precise interview/fatalism counts are disputed or unreconciled; they are excluded from the practice bank.
+Sources: S7 slides, PDF p.9
+
+Slide 10: Pizzorno: institutional context versus a cultural deficit
+Connection: Criticism asks whether the observed behaviour has been correctly interpreted.
+The lecture attributes to Alessandro Pizzorno a criticism of comparing willingness to approach officials across the United States and continental Europe. If officials are bound by administrative law and cannot negotiate particular cases, low personal lobbying need not reveal a uniquely deficient civic culture.
+The logical challenge is to the inference from observed non-participation to an amoral ethos. Different legal opportunities can generate different behaviour even without different willingness to cooperate. The slide also introduces centre-periphery relations as an alternative explanation of southern underdevelopment.
+This does not prove that culture never matters. It identifies an institutional and historical explanation that must be considered before attributing the outcome to values alone.
+Sources: S7 slides, PDF p.10
+
+Slide 11: Rossi-Doria: agrarian history, dependency and competition
+Connection: The criticism specifies an alternative mechanism rather than merely naming an omitted factor.
+The lecture presents Manlio Rossi-Doria's argument that postwar land reform and cultivation changes did not deliver viable independence for many southern farmers. Insecure day labour and competition for scarce land could replace older patronal dependencies without removing poverty.
+Under that account, mistrust is partly an outcome of agrarian organisation and insecurity. Farmers competing for scarce resources have reasons to protect household survival and distrust one another. Banfield's causal direction is therefore challenged: the social structure may generate the behaviour interpreted as its cause.
+Keep this criticism distinct from Pizzorno's. Pizzorno challenges a comparison through legal institutions; Rossi-Doria emphasises land, work and historical dependency.
+Sources: S7 slides, PDF p.11
+
+Slide 12: Colombi and Glassmann: survival strategies and institutional incentives
+Connection: The debate leads from moral classification to a new institutional investigation.
+The slide attributes to Colombi the objection that behaviour directed at escaping poverty should not simply be labelled egoism. A descriptive label is not yet an explanation of why households face particular constraints or why their choices differ between regions.
+Glassmann states his own alternative: examine family behaviour as a response to formal and informal institutional incentives. Job security, access to benefits, care arrangements and the availability of independent careers change the risks and rewards facing household members.
+The quotation about theories confirming basic assumptions is a methodological warning associated with Thompson and cited via Ferragina. It does not itself prove Banfield wrong. The substantive task is to compare mechanisms and evidence.
+Sources: S7 slides, PDF p.12; S7 assigned reading / notes, PDF p.3,6,7,11
+
+FOUR COMPREHENSION QUESTIONS
+1. [S7-B3-C1] What does Pizzorno's legal-culture criticism challenge in Banfield's inference?
+2. [S7-B3-C2] How does Rossi-Doria change the proposed causal direction?
+3. [S7-B3-C3] What is the difference between describing household survival behaviour and explaining it?
+4. [S7-B3-C4] What does Glassmann investigate instead of treating a fixed moral character as the explanation?
+
+Block S7-B4: slides 13-16
+
+Slide 13: Glassmann's regional research question
+Connection: The alternative becomes a comparison within and across six national cases.
+Ulrich Glassmann asks what explains divergent regional economic performance in France, Italy, Spain, Portugal, Greece and Turkey. These are the Mediterranean/MME cases selected in relation to the Varieties of Capitalism debate.
+National underperformance and regional diversity are different propositions. The first requires comparing national indicators; the second requires evidence within countries. If national averages alone were sufficient, the large regional contrasts would remain unexplained.
+The proposed link is between institutional incentives, family behaviour and regional performance. A regional pattern consistent with this account supports investigation of the mechanism, but observational comparison is not a randomised experiment.
+Sources: S7 slides, PDF p.13; S7 assigned reading / notes, PDF p.3,4,11
+
+Slide 14: Testing the underachiever hypothesis
+Connection: Historical averages assess the national premise before explaining regional differences.
+The table compares average unemployment rates and their standard deviations across LME, CME and Mediterranean groups in several periods. In 1985-1998th e displayed Mediterranean average is 10.7%; in 1999-2012 it is 10.3%. This is the basis for the slide's roughly 10% description.
+A group mean is not every country's value, and the standard deviation measures dispersion rather than another unemployment rate. Country coverage differs across periods, as the source footnotes explain. These are historical comparisons, not current unemployment figures.
+The reading finds that MED growth rates are not uniformly inferior in every period, while GDP per capita and unemployment reveal important disadvantages. Underachievement must therefore specify its indicator and period rather than become a claim of lower performance on everything.
+Figure: Course files: 7-Week/Sitzung7_Regionalism and MED Economies.pdf, PDF p.14
+Columns distinguish historical periods; each group has an average and an SD.
+The highlighted MED values are unemployment rates 10.7 and 10.3, not growth rates.
+Read the footnotes about excluded countries before treating the samples as identical.
+Sources: S7 slides, PDF p.14; S7 assigned reading / notes, PDF p.4,5
+
+Slide 15: Regional dispersion is not the same as a low national average
+Connection: The analysis turns from national levels to variation within countries.
+The table reports variation coefficients of regional employment rates and a separate national shadow-economy estimate. A larger regional variation coefficient means greater dispersion relative to the mean; it is not the percentage of women employed.
+Turkey and Italy display particularly large differences in regional female employment in this comparison. The ranking is evidence of substantial territorial divides, while non-Mediterranean exceptions prevent treating regionalism as exclusive to the Mediterranean.
+The shadow-economy column uses a different measure and period. Do not compare its numerical values directly with the employment variation coefficients or infer one common unit from their placement in the same table.
+Figure: Course files: 7-Week/Sitzung7_Regionalism and MED Economies.pdf, PDF p.15
+Employment variation:2008, regional NUTS-2 rates for ages 15-64.
+Shadow-economy estimates: national averages 1999-2006, percentage of GDP.
+The rank order concerns regional female-employment dispersion, not the national level of female employment.
+Sources: S7 slides, PDF p.15; S7 assigned reading / notes, PDF p.4,5
+
+Slide 16: Mapping regional GDP per capita
+Connection: Spatial evidence makes the within-country differences visible.
+The map depicts GDP per capita in Western Europe including Mediterranean countries, using NUTS-2 regions and 2008 data. Darker shading represents higher levels in the source. National borders do not separate uniformly prosperous countries from uniformly poor ones.
+Examples in the reading include differences between northern/central and southern Italian regions, and between leading urban or industrial regions and lagging regions elsewhere. These illustrate the need for regional analysis; memorising every province is not the explanatory argument.
+GDP per capita is output per resident, not household disposable income, an employment rate or a complete measure of welfare. A map shows a geographical distribution without by itself identifying the cause.
+Figure: Course files: 7-Week/Sitzung7_Regionalism and MED Economies.pdf, PDF p.16
+Figure 2: regional GDP per capita, NUTS-2, 2008.
+Read the legend: darker means higher GDP per capita; no-data shading is a separate category.
+The underlying comparison uses purchasing-power-adjusted values as explained in the reading; do not treat every shading step as the same absolute difference.
+Sources: S7 slides, PDF p.16; S7 assigned reading / notes, PDF p.13,14
+
+FOUR COMPREHENSION QUESTIONS
+1. [S7-B4-C1] What does the unemployment table support, and what does it not establish?
+2. [S7-B4-C2] How does a high regional variation coefficient differ from a high national employment rate?
+3. [S7-B4-C3] What does the regional GDP map add to national averages?
+4. [S7-B4-C4] Why can the map not establish that family attitudes caused GDP differences?
+
+Block S7-B5: slides 17-20
+
+Slide 17: Two dimensions and four models
+Connection: Glassmann connects regional family strategies with institutional conditions.
+Defamilialisation measures the extent to which care and support are available outside the family through public or market provision. Market exposure concerns how strongly employment and livelihoods face market pressures; employment protection and patient finance can reduce this exposure.
+The table combines the dimensions: high defamilialisation/high exposure gives the LME business model; high defamilialisation/low exposure gives the CME business model. Under low defamilialisation, high exposure corresponds to thefamily business model and low exposure to thefamily welfare model.
+Both Mediterranean family models rely heavily on family networks. Their difference is how families respond to market exposure and social rights. Family business does not simply mean owning a family firm, and family welfare does not mean a universally generous welfare state.
+Figure: Course files: 7-Week/Sitzung7_Regionalism and MED Economies.pdf, PDF p.17
+Columns: degree of defamilialisation. Rows: market exposure.
+LOW defamilialisation is the right-hand column containing both MED models.
+Keep the two axes separate; exposure is not identical to the amount of family care.
+Sources: S7 slides, PDF p.17; S7 assigned reading / notes, PDF p.6,7
+
+Slide 18: The family welfare model
+Connection: The low-defamilialisation/low-exposure combination is unpacked.
+In Glassmann's account, generous entitlements tied to a protected male breadwinner's large-firm or public-service employment help organise welfare around the family. Other members contribute through care, informal work and help in family businesses rather than independent formal careers.
+The expected empirical combination is relatively low female formal participation, more early leaving from education/training, and more helping family members in family enterprises. Early informal work can support present household income while reducing investment in future skills and independent employment.
+These are mechanisms and regional tendencies in the argument, not claims that every woman is outside paid work or that every benefit causes educational withdrawal. Universal services that relieve family care constraints are analytically different from protecting one privileged employment contract.
+Sources: S7 slides, PDF p.18; S7 assigned reading / notes, PDF p.6,10,11,12
+
+Slide 19: The family business model
+Connection: The alternative strategy retains family support while orienting members towards independent careers.
+Here the breadwinner accepts more volatile, less protected employment, often associated with small-firm production. The family cannot rely on the same package of protected-job entitlements, so members have stronger incentives to gain qualifications and formal labour-market incomes.
+The predicted combination is higher female participation, fewer early leavers and less informal family help than in the family welfare model. The family supports members' individual careers instead of substituting informal help for formal employment and education.
+The label is easy to misread: a business owned by relatives can still display the family welfare strategy if members leave education and work informally to sustain it. Classification depends on the behaviour and incentives, not ownership alone.
+Sources: S7 slides, PDF p.19; S7 assigned reading / notes, PDF p.6,11,13
+
+Slide 20: From theory to observable indicators
+Connection: The two models generate testable expectations.
+The table treats family behaviour as the explanatory variable and regional GDP per capita as the outcome. Female employment is expected to covary positively with the family business model; early leaving and informal family help are expected to covary positively with the family welfare model.
+The plus and minus signs indicate theoretical directions, not positive and negative numbers of people. The reading operationalises early leavers as 18-24-year-olds with at most lower-secondary education who are not in further education/training.
+Female participation/employment terminology varies in the materials. Employment rates and labour-force participation rates are not identical standard measures; interpret the particular indicator as operationalised by the source rather than silently treating them as interchangeable in every context.
+Figure: Course files: 7-Week/Sitzung7_Regionalism and MED Economies.pdf, PDF p.20
+Independent variable: family behaviour, observed through three indicators.
+Dependent variable: regional GDP per capita.
+FBM/FWM signs are predicted co-variation, not estimated causal effect sizes.
+Sources: S7 slides, PDF p.20; S7 assigned reading / notes, PDF p.7,11
+
+FOUR COMPREHENSION QUESTIONS
+1. [S7-B5-C1] Place the family business and family welfare models on the two institutional dimensions.
+2. [S7-B5-C2] Explain why family business does not simply mean a firm owned by relatives.
+3. [S7-B5-C3] Which three indicator directions distinguish family welfare from family business?
+4. [S7-B5-C4] What do the plus and minus signs in the indicator table mean?
+
+Block S7-B6: slides 21-24
+
+Slide 21: Small firms, large firms and social rights
+Connection: Employment structures help explain why family incentives diverge.
+The table compares employees in firms with 1-9 employees and those in firms with 250 or more, as percentages of total employment in 2007. Several Mediterranean cases rely strongly on the smallest firms, but France differs considerably and small firms are also important outside this group.
+The reading's institutional puzzle is that large-firm and public-service entitlements could be particularly protected even where much employment was in small firms. Family strategies therefore depend on which rights a job offers, not simply on national firm-size averages.
+The displayed sum covers the two size classes only; it need not equal 100 because intermediate firm sizes are omitted. Small-firm employment is not the same as self-employment or unpaid family help. Productive industrial districts can be based on small enterprises.
+Figure: Course files: 7-Week/Sitzung7_Regionalism and MED Economies.pdf, PDF p.21
+Columns show 1-9 and 250+ employee classes, not all firm sizes.
+A percentage concerns employment in a size class, not that class's share of GDP.
+A dash for Canada is missing data, not verified zero employment.
+Sources: S7 slides, PDF p.21; S7 assigned reading / notes, PDF p.9,10,13
+
+Slide 22: Correlations: signs, strength and sample size
+Connection: The predicted indicator pattern is compared with data.
+The correlation matrix shows regional GDP per capita positively associated with female participation and negatively associated with early leaving, informal family help and the shadow economy. Early leaving and family help are positively associated with one another. These signs fit Glassmann's proposed configurations.
+Pearson's correlation ranges from-1 to+1; its sign indicates direction. For example, the GDP/female-participation correlation is 0.789 and the GDP/early-leavers correlation is-0.791. Neither means a 78.9% or 79.1% change in GDP caused by one variable.
+Most indicators have 107 regional observations; shadow-economy correlations use 76 because data are missing for some regions. Stars refer to statistical significance under the source's thresholds. A printed 0.000 is rounding, and significance does not establish causation or explain the mechanism by itself.
+Figure: Course files: 7-Week/Sitzung7_Regionalism and MED Economies.pdf, PDF p.22
+Read a row-column intersection for the two variables of interest.
+N differs:107 for the main indicators, 76 with the shadow-economy measure.
+Negative correlation means opposite movement across observations, not a negative number of workers or negative GDP.
+Sources: S7 slides, PDF p.22; S7 assigned reading / notes, PDF p.11,12
+
+Slide 23: Regression: comparing conditional associations
+Connection: The analysis adds controls rather than relying only on pairwise correlations.
+Three OLS models use regional GDP per capita as the outcome and, separately, female participation, early leavers or family help as the principal family-behaviour indicator. They also include employment-pattern and population controls. The main signs are positive for female participation and negative for the other two indicators.
+The early-leavers model has R-squared 0.77 in this sample, compared with 0.70 and 0.66. This means the fitted model, including its controls, accounts for about 77% of the sample variation in the dependent variable under that specification. It does not mean schooling alone causes 77% of GDP.
+Observational OLS does not settle reverse causation or omitted-variable concerns. Wealthier regions may also enable education and employment. Avoid converting small coefficients into precise policy effects without resolving their scaling and the reading's specification. Learn the direction, model structure and limits of inference.
+Figure: Course files: 7-Week/Sitzung7_Regionalism and MED Economies.pdf, PDF p.23
+N=107 in each model; the principal family indicator changes between models.
+Controls are distinct from the principal explanatory indicator.
+Read the source's significance legend; stars and R-squared measure different things.
+Sources: S7 slides, PDF p.23; S7 assigned reading / notes, PDF p.11,12,13
+
+Slide 24: Mapping female participation
+Connection: The quantitative relationships are placed back in geographical context.
+The map presents the source's female labour participation indicator in NUTS-2 regions for 2007. Compare regional patterns with GDP per capita without assuming that every boundary or shading interval is identical across the maps.
+The reading illustrates differences between regions such as Campania and Lombardia and connects higher participation with the family business configuration. The central point is territorial variation within countries, not an exhaustive map-memory exercise.
+A darker region has a higher value for this indicator according to the legend. Its colour does not directly report early leaving, a family's private attitudes or the causal effect of a single institution.
+Figure: Course files: 7-Week/Sitzung7_Regionalism and MED Economies.pdf, PDF p.24
+Figure 4: female labour participation, NUTS-2, 2007.
+Use this map's own legend; GDP and participation are different units and reference years.
+Regional association should not be turned into a diagnosis of every household living there.
+Sources: S7 slides, PDF p.24; S7 assigned reading / notes, PDF p.14,15
+
+FOUR COMPREHENSION QUESTIONS
+1. [S7-B6-C1] Why do the two firm-size columns not sum to 100%?
+2. [S7-B6-C2] Interpret the negative correlation between early leaving and regional GDP per capita.
+3. [S7-B6-C3] Why does R-squared 0.77 not mean schooling alone causes 77% of GDP?
+4. [S7-B6-C4] Why do the shadow-economy correlations use fewer observations?
+
+Block S7-B7: slides 25-25
+
+Slide 25: Conclusion: institutional incentives and regional outcomes
+Connection: The cultural debate, typology and empirical evidence are brought together.
+The mechanism is institutional incentives → household strategies → education and formal employment patterns → regional performance. Family support can underpin independent careers in the family business model or preserve household income through a protected breadwinner and informal help in the family welfare model.
+Explicit correction: the slide says high defamilialisation alongside low public-service provision. In the typology and assigned reading, the Mediterranean models have LOW defamilialisation: families remain responsible for much care and support. This is not equivalent to saying that every welfare benefit is harmful.
+Glassmann's evidence links the family welfare pattern with lower female employment and higher early leaving, and situates this pattern in regional institutional arrangements. It challenges one national stereotype and adds a household mechanism to the Varieties of Capitalism analysis. The observational evidence supports this account without experimentally proving every causal step.
+Source qualification / correction:
+Read LOW defamilialisation/high reliance on family here; the slide's wording reverses the intended dimension.
+Sources: S7 slides, PDF p.25; S7 assigned reading / notes, PDF p.6,11,12,13,15
+
+FOUR COMPREHENSION QUESTIONS
+1. [S7-B7-C1] Correct the defamilialisation statement in the conclusion.
+2. [S7-B7-C2] How does Glassmann's explanation differ from a fixed cultural-backwardness account?
+3. [S7-B7-C3] Give a hypothetical policy implication while distinguishing it from a proven policy effect.
+4. [S7-B7-C4] What must a careful interpretation retain about welfare and small firms?
+
+SOURCES AND SCOPE
+S7 assigned reading / notes: Course files: 7-Week/Session 7 Regional Varieties of Capitalism.pdf. Page references in this guide are PDF page positions.
+S7 slides: Course files: 7-Week/Sitzung7_Regionalism and MED Economies.pdf. Page references in this guide are PDF page positions.
+ACCURACY NOTES
+Slide 9: The slide's 320 interview count does not match theapproximately 70 interviewees described in Banfield's introduction. The counts are unreconciled, so no quiz asks for them. The method and limits of generalisation are the learning targets.
+Edward C. Banfield, The Moral Basis of a Backward Society (1958), introduction, printed10-11 <https://edwardcbanfield.org/wp-content/uploads/2023/02/edward-c-banfield-moral-basis-of-a-backward-society.pdf>
+Slide 25: High defamilialisation is inconsistent with the earlier table and the low-service/family-dependence explanation. Read low defamilialisation; compare slide 17 and assigned reading PDF 6.
+S7 slides, PDF p.17,25; S7 assigned reading / notes, PDF p.6
+Unresolved source limitation: The slides cite criticism via Ferragina but no separate Ferragina text is supplied; those arguments are attributed as presented in the slides, without inventing additional details.
+
+VOCABULARY
+Amoral familism (Edward C. Banfield)
+Priority to the immediate material advantage of the nuclear family, combined with the expectation that others do the same; in Banfield's explanation this weakens cooperation beyond the family.
+Sources: S7 slides, PDF p.7,8; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Nuclear family (Banfield's household-level explanation)
+The immediate family unit of parents and children, distinguished from wider kin and the community whose interests may not receive the same priority.
+Sources: S7 slides, PDF p.8; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Fatalism (Banfield case discussion and its critics)
+The expectation that personal efforts have little ability to change life conditions; its causes may include material insecurity and hierarchical dependence.
+Sources: S7 slides, PDF p.9; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Institutional incentives (Ulrich Glassmann)
+The risks, rewards and opportunities created by rules and arrangements that shape family members' choices about education, care, work and income.
+Sources: S7 slides, PDF p.12,17; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Early tertiarisation (Mediterranean development account)
+Expansion towards service-sector employment before a broad, durable industrial base has developed; an explanation of a development path, not a judgement that services cannot be productive.
+Sources: S7 slides, PDF p.5; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Regional varieties of capitalism (Ulrich Glassmann)
+An institutional analysis of different economic arrangements and performance within national economies, making family behaviour and social rights part of the explanation.
+Sources: S7 slides, PDF p.13,17,25; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Defamilialisation (Gøsta Esping-Andersen; Ulrich Glassmann's application)
+The extent to which care and support can be obtained outside the family through state or market provision, reducing compulsory dependence on relatives.
+Sources: S7 slides, PDF p.17,25; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Familialisation / welfare familialism (Welfare-regime analysis; Ulrich Glassmann)
+Reliance on family members to provide care, support and economic security where arrangements outside the family are limited.
+Sources: S7 slides, PDF p.17,25; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Market exposure (Ulrich Glassmann's regional typology)
+The degree to which livelihoods and employment face market pressures and volatility, shaped by job protection, finance and welfare arrangements.
+Sources: S7 slides, PDF p.17; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Family welfare model (Ulrich Glassmann)
+A regional configuration of low defamilialisation and lower market exposure in which protected breadwinner entitlements support family income, with relatively low female formal participation, high early leaving and informal family help.
+Sources: S7 slides, PDF p.17,18,25; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Family business model (Ulrich Glassmann)
+A regional configuration of low defamilialisation and higher market exposure in which families support individual qualifications and formal careers, with relatively high female participation and less early leaving or informal family help.
+Sources: S7 slides, PDF p.17,19; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Male breadwinner model (Welfare-regime analysis; Glassmann's application)
+A household arrangement centred on a male principal earner and family-based caring roles, often with welfare entitlements derived from the principal earner's employment.
+Sources: S7 slides, PDF p.18; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Helping family members (Ulrich Glassmann's empirical indicators)
+Informal assistance by relatives in family businesses; the study measures helping family members relative to self-employment, separately from formal employment in small firms.
+Sources: S7 slides, PDF p.18,20,22; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Early leavers from education and training (Glassmann; source statistical indicator)
+In the study, 18-24-year-olds with at most lower-secondary education who are not participating in further education or vocational training.
+Sources: S7 slides, PDF p.18,20; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Employment rate and labour-force participation rate (Labour statistics; Glassmann's indicators)
+An employment rate counts employed people relative to its reference population. A participation rate counts the labour force, including unemployed people meeting its criteria. Follow the source's operationalisation and age group.
+Sources: S7 slides, PDF p.15,20,24; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Shadow economy (Glassmann's regional analysis)
+Economic activity not fully captured by formal reporting and regulation; the study uses an estimated regional indicator and distinguishes it from formal small-firm employment.
+Sources: S7 slides, PDF p.15,22; S7 assigned reading / notes, PDF p.6,7,11,12
+
+NUTS-2 region (European regional statistics; Glassmann)
+A territorial statistical unit used for comparing regional economies; a regional observation is distinct from a national average or an individual household.
+Sources: S7 slides, PDF p.16,20; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Regional GDP per capita (Glassmann's performance indicator)
+Regional gross domestic product divided by its population, used as a measure of output per resident; it is not a direct measure of each household's income.
+Sources: S7 slides, PDF p.16,20; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Coefficient of variation (Regional employment comparison)
+A measure of dispersion relative to a variable's mean, conventionally the standard deviation divided by the mean; it is not the average employment rate.
+Sources: S7 slides, PDF p.15; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Correlation coefficient (Glassmann's empirical analysis; Pearson correlation)
+A measure between-1 and+1 of linear association: the sign gives direction and magnitude indicates strength; correlation alone does not identify a causal effect.
+Sources: S7 slides, PDF p.22; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Ordinary least squares regression (Glassmann's empirical analysis)
+A method estimating relationships by minimising squared prediction errors; the study relates regional performance to family indicators and controls, without thereby creating an experimental causal identification.
+Sources: S7 slides, PDF p.23; S7 assigned reading / notes, PDF p.6,7,11,12
+
+R-squared (Regression interpretation)
+The proportion of variation in the dependent variable accounted for by a fitted model in the data used, not the percentage of an outcome caused by one factor.
+Sources: S7 slides, PDF p.23; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Statistical significance (Glassmann's empirical tables)
+An assessment of compatibility with a specified statistical null under model assumptions; significance is distinct from effect size, practical importance and proof of causation.
+Sources: S7 slides, PDF p.22,23; S7 assigned reading / notes, PDF p.6,7,11,12
+
+Varieties of Capitalism (Peter Hall and David Soskice)
+Existing card: retain its established definition. The application in this session is explained alongside the relevant slides.
+Sources: S7 slides, PDF p.2,6
+
+Mixed market economy (Hall/Soskice debate; Glassmann's selected cases)
+Existing card: retain its established definition. The application in this session is explained alongside the relevant slides.
+Sources: S7 slides, PDF p.6,13
+
+Institutional complementarity (Hall and Soskice)
+Existing card: retain its established definition. The application in this session is explained alongside the relevant slides.
+Sources: S7 slides, PDF p.6,13
+
+Industrial district (Alfred Marshall; regional application)
+Existing card: retain its established definition. The application in this session is explained alongside the relevant slides.
+Sources: S7 slides, PDF p.5,21
+
+Centre-periphery relation (Regional-development debate)
+Existing card: retain its established definition. The application in this session is explained alongside the relevant slides.
+Sources: S7 slides, PDF p.10,13
+
+Human capital (Growth theory and Glassmann's application)
+Existing card: retain its established definition. The application in this session is explained alongside the relevant slides.
+Sources: S7 slides, PDF p.20,23
+

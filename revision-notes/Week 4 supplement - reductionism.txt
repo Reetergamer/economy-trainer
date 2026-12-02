@@ -1,0 +1,22 @@
+WEEK4PARTII — REDUCTIONISM AND MICROFOUNDATIONS
+Source:4-Week/Sitzung4_Neoclassical Economics and Its Critics PartII.pdf, PDF7–8.
+This additional deck was outside the earlier19-slide Keynesian question bank. Its economic reductionism content is now explicitly included. No unsupported video details or prize-winner trivia is tested.
+
+Methodological reductionism (Kevin Hoover discussion; biological example): explaining a higher-level phenomenon through lower-level processes, such as analysing biological phenomena through molecular processes.
+Economic microfoundations (Kevin Hoover discussion): grounding macroeconomic explanation in the decisions and day-to-day interactions of individual economic actors. Macroeconomic analysis concerns a level above ordinary market interaction rather than a molecular level below human behaviour.
+First thesis (Hoover, as reproduced): individual behaviour affects or conditions the behaviour of aggregates.
+Second thesis (Hoover, as reproduced): aggregates are nothing beyond summary statistics reflecting individual behaviour. This is stronger than merely saying individuals influence aggregates.
+
+FOUR COMPREHENSION CHECKS
+1.What is the explanatory aim of microfoundations?
+2.How does the first thesis differ from the second?
+3.How do the biological and economic examples locate their lower-level explanation?
+4.Why does accepting individual influence on aggregates not by itself establish the stronger reduction claim?
+
+MODEL ANSWERS
+1.Ground macroeconomic causal explanations in individual decisions and interactions.
+2.The first says individual behaviour affects aggregates; the second claims aggregates are nothing more than summaries of individual behaviour.
+3.The biological example studies biochemical/molecular processes; economic microfoundations study ordinary individual market interaction below the macroeconomic level.
+4.An influence relationship does not establish that the higher-level account is exhausted by the proposed lower-level description.
+
+Attribution and limits:the theses are reproduced in the supplied lecture using Hoover references. The accompanying Eric Kandel video is not reconstructed from an unavailable transcript. The rest of the supplement largely revisits the neoclassical market model and its critics, already tested through Session3.

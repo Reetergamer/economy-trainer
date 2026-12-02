@@ -1,0 +1,76 @@
+HAYEK AND KEYNES — REVISION
+24 November 2026
+
+Three separate objects
+1. Friedrich Hayek’s early investment-cycle explanation of a boom and downturn.
+2. John Maynard Keynes’s explanation of deficient spending, output and employment.
+3. The course’s stylised aggregate-supply/aggregate-demand comparison associated with the two economists.
+The vertical aggregate-supply graph is not Hayek’s complete business-cycle theory.
+
+HAYEK’S EARLY INVESTMENT-CYCLE ARGUMENT
+Expanded credit encourages investment, particularly in capital-goods production. The resulting investment pattern may not be sustainable given the underlying saving, consumption and real-resource conditions. Additional finance does not itself create all the labour, materials and productive resources needed to make every investment plan compatible.
+Some projects consequently prove unsuccessful. The course describes rising wage incomes and consumer demand alongside the earlier expansion of investment-goods production, and losses on over-investment.
+The early policy emphasis is to accept losses and allow unsuccessful projects to contract or close so that resources can move. The slide calls this liquidationism.
+The focus is the structure and sustainability of investment. Do not generalise it into a claim that all investment or all credit is harmful.
+Source: Session4 Keynesian slides9; the credit mechanism is also checked against Hayek’s own UCLA interview, Rosten section, passage on excessive capital-goods development and credit expansion.
+
+KEYNES’S DEMAND ARGUMENT
+A firm hires workers and orders machinery when it expects sufficient sales and worthwhile returns. If sales prospects are weak, it can rationally cut production or postpone investment even when workers want jobs and machines stand idle.
+When many firms make those cuts, employment and incomes fall. Households then spend less, weakening other firms’ sales and reinforcing the contraction.
+Weak spending -> weak sales -> production and job cuts -> lower incomes -> further weak spending.
+The problem can persist without workers voluntarily choosing unemployment or physical productive capacity disappearing.
+Source: Session4 slides12–14 and assigned Keynesian reading PDF3–5, printed56–58.
+
+INTEREST RATES, INVESTMENT AND RECOVERY
+Cheaper borrowing may encourage investment, but expected profits also matter. A low-cost loan need not persuade a firm to expand if it expects too few customers.
+Public investment can create orders and incomes when private spending is insufficient. Recipients spend part of their additional incomes, supporting further activity: the multiplier effect.
+If growing orders lead businesses to expand productive capacity, further investment can follow: the accelerator effect. Restored confidence can support this, but confidence alone is not the definition of the accelerator.
+Deficit spending means government expenditure exceeds government revenue over a period. It is not a synonym for printing money.
+These mechanisms are conditional. Available unused resources matter to whether additional demand expands real output rather than mainly raising prices.
+
+READING THE TWO GRAPHS
+Both graphs use the general price level on the vertical axis and real GDP on the horizontal axis. They concern the economy’s total output, not one commodity’s price and quantity.
+
+Supply-side illustration associated with Hayek, slide15:
+- Aggregate supply is vertical: output is fixed at the given productive-capacity level for this comparison.
+- Hold supply fixed and shift demand right: the intersection rises vertically. The price level rises; real GDP is unchanged.
+- Hold demand fixed and shift the vertical supply curve right: real GDP increases and the price level falls.
+- Do not infer that Hayek denied unemployment or assumed full employment in every part of his work.
+
+Depressed-economy illustration associated with Keynes, slide16:
+- Aggregate supply is horizontal over the range shown. The illustration assumes relatively fixed prices and available unused resources.
+- Hold supply fixed and shift demand right: the intersection moves right at the same height. Real GDP rises; the price level is unchanged.
+- The slide’s no-inflation label belongs to those assumptions. It is not a guarantee that extra spending can never cause inflation.
+
+The different outcomes follow from different assumptions about the response of supply. Drawing either curve does not by itself establish which assumption fits every historical situation.
+
+CAPACITY VERSUS ACTUAL OUTPUT — CLARIFICATION
+Both diagrams can hold productive capacity fixed. In a hypothetical example, both economies have capacity for100 output units. The vertical-AS comparison starts with actual output already100:20 additional units of demand cannot immediately raise output under that assumption, so the price level rises. The Keynesian depressed case starts with actual output60 despite capacity100:20 additional units of demand can raise actual output to80 by employing idle workers and equipment. Capacity stays100. Keynes’s graph does not require building new capacity before existing capacity is used more fully.
+
+DEBT, LIQUIDATION AND THE CONNECTION TO SMITH
+The obligation to repay a loan exists in successful investments too. It is not, by itself, Hayek’s distinctive explanation of the boom’s failure. His explanation concerns the investment pattern encouraged during credit expansion. Falling demand, job cuts and reduced household spending may occur in several accounts; their occurrence does not make the accounts’ explanations of the initial problem identical.
+Adam Smith’s natural-price example explains producers withdrawing from a commodity after its market price falls below its natural-price reference. Hayek’s credit-cycle explanation asks how a boom produces an unsustainable pattern of investment in the first place. Both involve resource reallocation, but they address different mechanisms. Liquidation can involve closing projects and selling assets while accepting losses; it does not guarantee that every asset instantly finds a profitable new use.
+Additional source for this comparison: Session2 Classical Economics slide20.
+
+ONLY NEW VOCABULARY
+Sticky prices and wages (John Maynard Keynes; demand-management illustration): Prices and wages that adjust slowly rather than immediately to changing economic conditions. The simplified depressed-economy graph holds prices relatively fixed while unused resources allow output to respond to demand.
+The earlier eleven vocabulary cards are retained; they do not need to be re-entered for this revision.
+
+FOUR EXPLANATORY COMPREHENSION QUESTIONS
+1. In Friedrich Hayek’s early investment-cycle explanation, why can a credit-financed boom later produce losses and unemployment? Explain the connection to the investment pattern.
+2. In John Maynard Keynes’s account, how can individually reasonable production cuts by firms reinforce unemployment across the economy?
+3. Why might lower interest rates fail to stimulate enough investment in John Maynard Keynes’s account, and how can public investment help?
+4. Why does the same increase in aggregate demand raise prices in the Hayek-associated vertical-supply illustration but raise output in the Keynes-associated horizontal-supply illustration? State the assumptions.
+
+SOURCES
+Main slide file: /Users/home/Documents/Allgemein Schule/Studium/Economy/4-Week/Sitzung4_Keynsian Economics.pdf
+Relevant PDF pages9,12–16.
+Assigned reading: /Users/home/Documents/Allgemein Schule/Studium/Economy/4-Week/Session 4 Keynesian Economics.pdf
+Relevant PDF pages3–5, printed pages56–58.
+Verified additional explanation, Hayek’s own interview:
+https://static.library.ucla.edu/oralhistory/text/masters/21198-zz0008zd21-4-master.html
+Existing technical checks for the multiplier, accelerator and animal spirits remain in the Session4 block12–15 source audit.
+
+SCOPE
+Slide16 is paired with15 here to clarify the requested graph comparison. This does not mark the remaining16–19 teaching block or every Week4 file complete.
+After Session4, the queued work is Session5 Neoliberalism and Session6 Varieties of Capitalism, prepared for local offline use. The self-contained HTML trainer remains a later requested task.

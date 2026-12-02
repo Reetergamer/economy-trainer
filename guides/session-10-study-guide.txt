@@ -1,0 +1,425 @@
+WEB EDITION: explanations and figure-reading notes. Original figures are available in your course slide decks.
+
+Session 10: The Emergence of the Knowledge Economy
+OFFLINE STUDY GUIDE
+Complete slide coverage, with the slides as the primary source and assigned readings used to explain mechanisms.
+Work through each consecutive four-slide block, answer its four comprehension questions, then check the separate answer book. The vocabulary list is at the end.
+Diagram images and source PDFs are included for offline use. Hypothetical examples are teaching applications, not additional historical observations.
+Sharing edition: no previous scores, personal study checkpoint or written responses are included. Track your own progress in the offline trainer.
+Primary material: all 30 lecture slides. The assigned reading is Iversen and Soskice (2019), Democracy and Prosperity, chapter 4. Its filename says Session 9, but it belongs to the supplied 10-Week folder.
+Reading references are PDF positions: PDF 3 contains printed pages 136-137; subsequent two-page spreads continue through PDF 42, printed pages 214-215. The scanned source was OCR-transcribed for navigation; originals remain authoritative.
+No deterministic claim about all graduates, all non-graduates or every voter is intended. Competing interpretations and historical graph qualifications are explicit.
+
+
+Block S10-B1: slides 1-4
+
+Slide 1: From crisis and growth models to the knowledge economy
+Connection: The course now connects changes in production to changes in democratic politics.
+The central authors are Torben Iversen and David Soskice, whose Democracy and Prosperity (2019), chapter 4, is the assigned reading. The question is how the transition from Fordist mass production to knowledge-intensive production changes firms, skills, locations and political coalitions.
+This revisits earlier subjects-clusters, education, finance, competition and macroeconomic management-but gives them a new connection. They form an institutional framework that can support the knowledge economy and attract electoral support while producing winners, losers and geographical divisions.
+Sources: S10 slides, PDF p.1; S10 assigned reading / notes, PDF p.1,2,3,4
+
+Slide 2: Course structure: production, education and integration
+Connection: The agenda situates this session before the education-system and European-integration topics.
+Session 10 concerns the emergence of the knowledge economy. Session 11 concerns vocational training, education systems and inequalities; Session 12 concerns cultural diversity and economic integration. The present session therefore introduces why skills and institutions have become politically central.
+The new argument is not simply that technology raises productivity. It asks which policies allow technology to change production, who benefits from the change, and why democratic governments would support those policies.
+Sources: S10 slides, PDF p.2; S10 assigned reading / notes, PDF p.3,4,6
+
+Slide 3: Repeated agenda: distinguish production change from technological determinism
+Connection: The repeated navigation introduces no separate theory.
+Iversen and Soskice argue that knowledge economies did not emerge automatically when computers became available. Governments made strategic choices about education, competition, financial access, openness and macroeconomic rules. Individuals and firms then made education, career and location decisions within that framework.
+The course therefore connects technological opportunities, politically constructed institutions and decentralized behaviour. It is an explanation of how advanced capitalism was reorganized, not a claim that one technology alone dictated every outcome.
+Sources: S10 slides, PDF p.3; S10 assigned reading / notes, PDF p.3,4,6,13
+
+Slide 4: The main question: production models, capitalism and democracy
+Connection: The lecture asks how changes in production alter economic and political relationships.
+Under Fordist mass production, the lecture places capital-labour bargaining at the centre of conflict and compromise. In knowledge-intensive production, differences in skills and geographical access become an additional major divide: highly educated groups in successful clusters have different opportunities from less-skilled groups in peripheral areas.
+Iversen and Soskice’s central claim is a symbiosis: advanced firms depend on publicly supported skills and institutions, while decisive voters support policies that preserve their own and their children’s access to productive employment. This political support can coexist with inequality and exclusion.
+The claim concerns advanced capitalist democracies and is an argument to understand, not a general law establishing that every capitalist society is democratic or that democracy always compensates everyone who loses.
+Sources: S10 slides, PDF p.4; S10 assigned reading / notes, PDF p.3,4,13,14,42
+
+FOUR COMPREHENSION QUESTIONS
+1. [S10-B1-C1] Who are the central authors and what connection does this session examine?
+2. [S10-B1-C2] Why is the account not technologically deterministic?
+3. [S10-B1-C3] How does this session connect to earlier cluster and growth discussions?
+4. [S10-B1-C4] Does the argument require all losers from economic change to be compensated?
+
+Block S10-B2: slides 5-8
+
+Slide 5: Fordism: capital-labour as the main axis
+Connection: The first production model establishes the comparison.
+The diagram places labour and capital at opposite ends of a horizontal axis under Fordist mass production. Large, vertically integrated firms coordinate standardized production; organized workers bargain over wages and conditions. Their interests conflict over distribution, but a compromise can connect productivity, wages and mass demand.
+The axis is a stylized account of a central political-economic cleavage. It does not imply there were no differences among workers, regions or firms, or that all politics could be reduced to a single income conflict.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.5
+Labour and capital occupy the horizontal axis; the production model is Fordist mass production.
+Use it as the starting configuration for the additional skill division introduced on the next slide.
+Sources: S10 slides, PDF p.5; S10 assigned reading / notes, PDF p.3,4,6
+
+Slide 6: Knowledge production adds a skill and location cleavage
+Connection: The second diagram changes the basis of political alignment.
+Flexible production in skill clusters places highly skilled groups above and low-skilled groups below a vertical axis, alongside the older capital-labour division. In the lecture’s interpretation, this weakens the old social-democratic and Christian-democratic alignments and opens space for cosmopolitan and populist representation.
+The reading explains why highly educated urban workers and knowledge-intensive firms can share an interest in education, openness and competition. Those excluded from the new opportunities may organize against established political representatives. This does not mean every graduate is cosmopolitan or every non-graduate is populist.
+The diagram describes changing cleavages, not the disappearance of distributional conflict. The authors explicitly recognize increasing income and wealth inequality and differences among advanced economies.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.6
+The horizontal capital-labour axis remains but is drawn as less central; the vertical high-/low-skill axis is emphasized.
+Cosmopolitan representation is associated with the higher-skill side and populist representation with the lower-skill side. The diagram is an interpretive model, not an individual-level prediction.
+Sources: S10 slides, PDF p.6; S10 assigned reading / notes, PDF p.3,4,5,6,15,37,38,42
+
+Slide 7: The Fordist social compromise, 1950s-1970s
+Connection: The lecture recalls the institutions supporting the older production model.
+The triangle links corporatism, Keynesianism and the welfare state around a wage driver. Bargaining transmitted productivity gains into earnings, demand management cushioned spending downturns, and welfare provision protected purchasing power when earnings were interrupted.
+This repeats the Session 8 mechanism: wages were both a cost of production and a source of demand for mass-produced goods. The next institutional configuration concerns a different production model; it does not claim that public provision, wages or collective bargaining ceased to exist.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.7
+Corporatism is at the top; Keynesianism and the welfare state are at the base.
+The wage driver connects mass production with mass consumption. Explain what each institution does rather than memorizing the triangle’s shape.
+Sources: S10 slides, PDF p.7
+
+Slide 8: A new institutional framework around skill clusters
+Connection: The lecture begins constructing the replacement configuration.
+The central hexagon represents new growth drivers under flexible production in skill clusters. Subsequent slides add six institutional supports: higher education, financialization, product-market competition, decentralized competition, regulated liberalism and macroeconomic management.
+In Iversen and Soskice’s argument, liberalization does not mean a state that does nothing. Public investment, enforceable rules and politically chosen regulation help create the markets and skills on which knowledge firms depend. The six sides will be explained individually and then put back together.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.8
+This is the initial empty version of the institutional hexagon.
+No additional named theory is hidden in the geometry; the following six components supply its content.
+Sources: S10 slides, PDF p.8; S10 assigned reading / notes, PDF p.6,7,8,9,10,11,12,13
+
+FOUR COMPREHENSION QUESTIONS
+1. [S10-B2-C1] How does the capital-labour diagram change with knowledge production?
+2. [S10-B2-C2] What happens to the older party alignments in the lecture’s interpretation?
+3. [S10-B2-C3] Connect the three institutions in the Fordist social compromise.
+4. [S10-B2-C4] Why can a liberal knowledge-economy framework require an active state?
+
+Block S10-B3: slides 9-12
+
+Slide 9: Skill clusters: locally embedded production in an open economy
+Connection: The central production unit is now explained.
+Skill clusters concentrate sectorally related firms, highly specialized workers, knowledge exchange and facilities such as laboratories in geographical proximity. The lecture uses Silicon Valley as an example. Positive externalities arise because related firms can draw on the same skills, suppliers, networks and knowledge.
+The authors stress that these centres are difficult to move as complete systems. A firm’s productive capacity depends on complementary people, relationships and accumulated local knowledge, not just equipment that can be shipped. Multinational firms therefore seek access to several clusters rather than freely relocating an entire knowledge base.
+This local embeddedness creates demand for mobility across clusters: workers enter specialized labour markets, capital finances opportunities and firms trade differentiated products. The argument connects geographically sticky skill resources with labour-market, capital-market and trade openness; it does not equate openness with geographical uniformity.
+Sources: S10 slides, PDF p.9; S10 assigned reading / notes, PDF p.7,8,9,27,28,29,30,31,33,34
+
+Slide 10: Higher education enters the framework
+Connection: The first support concerns the supply and renewal of relevant skills.
+Education expands the pool of workers capable of analytical, technical and cooperative knowledge work. The diagram places higher-education promotion around flexible production, showing that skills supply is an institutional condition of the production model.
+This is a political connection as well as a production connection: access to education can make families expect to benefit from the knowledge economy. The next slide develops the resulting coalition and the inequalities that remain.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.10
+Higher-education promotion is the first labelled support of the new growth drivers.
+Education complements firms’ demand for advanced skills; its effect depends on opportunities to use those skills.
+Sources: S10 slides, PDF p.10; S10 assigned reading / notes, PDF p.8,13,14
+
+Slide 11: Mass higher education: skills, mobility and aspirational voters
+Connection: The first component links economic requirements to political support.
+Knowledge clusters need a large supply of advanced skills and workers able to reach them. The lecture qualifies its focus on university expansion: established vocational-training systems also provide important advanced skills. Knowledge production does not make all vocational routes redundant.
+The authors see mass university participation as a deliberate political expansion, not simply an inevitable market outcome. Education supplies analytical and relational skills and can connect students to career networks. Highly educated workers tend to concentrate in successful cities and clusters.
+This creates a divide between mobile, highly skilled groups at the centre and more immobile, less-skilled groups in peripheral communities. Yet support can extend beyond current graduates: aspirational families want their children to gain access, and other sectors benefit from the demand generated by advanced firms.
+Mobility is relative. Individuals may move into a cluster, but once relationships, careers and family ties form, shifting the whole cluster remains costly. This resolves the apparent conflict between mobile skilled people and an immobile knowledge base.
+Sources: S10 slides, PDF p.11; S10 assigned reading / notes, PDF p.4,5,8,13,14,23,24,25,30,31,32,33
+
+Slide 12: Expansion of tertiary attainment across generations
+Connection: The education claim is supported by a historical comparison.
+The graph compares the share with tertiary education in ages 25-34 and 55-64 over 1990-2015. Attainment rises in both groups, while the younger cohort remains substantially more educated. The knowledge-economy argument uses this as evidence of broad educational expansion rather than elite-only university participation.
+The political connection is that a larger skilled electorate and families investing in future access can support continued education and knowledge-sector growth. The figure concerns completed tertiary attainment, not a measure of everyone currently enrolled at a university.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.12
+Both cohort trajectories rise, and ages 25-34 remain above ages 55-64.
+The displayed average does not mean that every individual country has exactly the same attainment or that older people personally lost degrees.
+Sources: S10 slides, PDF p.12; S10 assigned reading / notes, PDF p.8
+
+FOUR COMPREHENSION QUESTIONS
+1. [S10-B3-C1] Why can knowledge production remain geographically concentrated despite digital communication?
+2. [S10-B3-C2] Resolve the apparent conflict between mobile skilled workers and immobile skill clusters.
+3. [S10-B3-C3] Why is higher-education expansion a political issue in this theory?
+4. [S10-B3-C4] What does the younger/older attainment comparison contribute?
+
+Block S10-B4: slides 13-16
+
+Slide 13: Financialization joins education
+Connection: The framework adds financing needs to skills supply.
+The institutional diagram now includes financialization. Education and skills alone do not finance moves, retraining, firms’ investment or uneven income over a career. The next slide explains why the authors view a more developed financial system as complementary to flexible production.
+This is a functional argument within their theory, not a denial that finance can create crises. The lecture deliberately presents both that argument and a critical perspective.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.13
+Education and financialization are distinct supports: one develops skills; the other changes access to finance and risk management.
+Sources: S10 slides, PDF p.13; S10 assigned reading / notes, PDF p.9,10
+
+Slide 14: Financialization: a functional argument and a criticism
+Connection: The financing component is defined and contested.
+Financialization means the growing role of financial services in investment and consumption in the real economy. Iversen and Soskice argue that flexible firms and less standardized careers need access to credit, saving, insurance and financial instruments adapted to varying risks and income paths.
+For a skilled worker, credit can finance relocation, retraining or periods between jobs; for firms, finance can support uncertain investment and manage risks in international production. These functions help explain demand for finance beyond a simple story of banks imposing their preferences.
+The slide contrasts this with Mariana Mazzucato’s critical treatment in The Value of Everything, associating financialization with problems of advanced capitalism, including financial crisis. The assigned chapter also recognizes problematic consequences. Do not turn the contrast into “finance always good” versus “finance always useless”; the disagreement concerns its role and consequences.
+Sources: S10 slides, PDF p.14; S10 assigned reading / notes, PDF p.9,10,38,39,40,41
+
+Slide 15: Financial development and finance-sector value added
+Connection: The lecture supplies evidence of finance’s expanding role.
+The chart combines an IMF financial-development index with the finance-and-insurance share of value added. Both increase substantially over much of the period before weakening around or after the financial crisis. The pattern supports the claim that finance became more important in advanced economies.
+In the reading, financial development includes depth, access and efficiency. The finance sector’s output share is a different indicator. Neither series by itself establishes that every financial activity creates equal social value or that expanded finance prevents instability; the chapter’s crisis discussion explicitly says otherwise.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.15
+The circle-marked series uses the left axis for financial development; the triangle-marked series uses the right axis for value-added share.
+Retain the historical expansion and the post-crisis qualification. The economic issue is finance’s role in the production model, not generic dual-axis arithmetic.
+Sources: S10 slides, PDF p.15; S10 assigned reading / notes, PDF p.9,10
+
+Slide 16: Product-market competition enters the framework
+Connection: The next support concerns how firms compete and innovate.
+The hexagon now adds product-market competition. Greater financial access or education does not automatically produce competitive markets: dominant firms can restrict entry and innovation. The framework therefore requires rules and institutions supporting effective competition.
+This is why the lecture can associate liberalization with active regulation. Opening a market and maintaining competition within it are related but distinct tasks.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.16
+Competition is an additional institutional component, not a substitute for education or finance.
+Sources: S10 slides, PDF p.16; S10 assigned reading / notes, PDF p.11,12
+
+FOUR COMPREHENSION QUESTIONS
+1. [S10-B4-C1] What financing needs do Iversen and Soskice associate with flexible careers?
+2. [S10-B4-C2] How does the Mazzucato contrast qualify that functional argument?
+3. [S10-B4-C3] What do the two financialization indicators show substantively?
+4. [S10-B4-C4] Why add product-market competition as a separate support?
+
+Block S10-B5: slides 17-20
+
+Slide 17: Consumer-centred regulation and network externalities
+Connection: The lecture explains why competitive markets may need stronger rules.
+The stated aim is competition through quality and variety, with consumer interests in product markets. Rules can limit dominance and preserve scope for rival firms to introduce better products and services. The argument is about procompetition regulation, not simply increasing every restriction on business.
+Network externalities mean that a product or platform becomes more valuable as more relevant users participate. This can reinforce the position of platforms such as Amazon, Google and Facebook, which organize access to information, customers or purchases. Strong network advantages may make entry difficult even when a market was initially open.
+The reading therefore argues that flexible but effective competition rules remain important. The slide’s examples illustrate a mechanism of platform dominance; they do not establish that all large firms are monopolies or that all network effects harm users.
+Sources: S10 slides, PDF p.17; S10 assigned reading / notes, PDF p.11,12
+
+Slide 18: Convergence toward procompetition product-market rules
+Connection: The policy comparison supports the claim that the framework was politically constructed.
+The figure compares competition-regulation strength in 1998 and 2013. Most countries show stronger procompetition frameworks by the later date, and countries with weaker initial frameworks move closer to the others. This is the convergence emphasized by the lecture.
+The assigned reading uses a recoded competition-strength measure: a higher score means a more procompetition framework. Do not confuse it with the untransformed OECD product-market-restriction index, where a higher value normally means greater restriction. Here “more regulation” means stronger rules supporting competition, not a retreat into protection from competitors.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.18
+Countries initially further behind in competition strength tend to move toward the advanced-country group.
+The result concerns policy convergence toward competition; it is not evidence that the whole LME/CME distinction disappeared.
+Sources: S10 slides, PDF p.18; S10 assigned reading / notes, PDF p.11,12
+
+Slide 19: Decentralized competition enters the framework
+Connection: The next component concerns the organization of production itself.
+The diagram adds decentralized competition in advanced economies. The knowledge economy is presented as production by more autonomous and specialized units, linked through clusters and networks, rather than only standardized decisions sent down one large hierarchy.
+The change connects employee skills, specialized firms and international links. It does not mean there are no large corporations: multinational enterprises can coordinate portfolios of specialized units and subsidiaries.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.19
+The component concerns decentralized productive decisions and linkages among units.
+Distinguish it from the previous competition-policy component, which concerns market rules.
+Sources: S10 slides, PDF p.19; S10 assigned reading / notes, PDF p.7,8,9
+
+Slide 20: From vertical integration to horizontal networks and FDI
+Connection: The organizational component explains why openness and local embeddedness can reinforce each other.
+The lecture contrasts the centralized, vertically integrated Fordist firm with flexible units in specialized skill clusters. Units outsource parts of production and coordinate with other specialized units. In the reading, even large knowledge firms can resemble federations of more autonomous horizontal units.
+Capital-market openness helps clusters attract international investment. Knowledge-intensive multinational enterprises establish or acquire foreign subsidiaries to gain access to skills and technologies complementary to their core activities. Foreign direct investment links clusters across countries instead of making their local resources unnecessary.
+The causal connection is complementary capabilities → investment in the locations where those capabilities exist → coordination across a network. This differs from explaining all international investment as a search for the cheapest labour.
+Sources: S10 slides, PDF p.20; S10 assigned reading / notes, PDF p.7,8,9,31,34
+
+FOUR COMPREHENSION QUESTIONS
+1. [S10-B5-C1] How can network externalities create a competition-policy problem?
+2. [S10-B5-C2] Why can stronger regulation be consistent with liberal markets?
+3. [S10-B5-C3] How does decentralized knowledge production differ from Fordist vertical integration?
+4. [S10-B5-C4] Why might a multinational establish a subsidiary in a foreign skill cluster?
+
+Block S10-B6: slides 21-24
+
+Slide 21: Capital-market openness and expanding direct-investment networks
+Connection: The preceding organizational mechanism is paired with an international comparison.
+The figure shows rising capital-account openness and a large increase in FDI stocks relative to GDP across advanced democracies. In Iversen and Soskice’s interpretation, opening investment access helped knowledge-intensive firms connect to specialized capabilities in foreign clusters.
+The FDI measure in the assigned reading combines inward and outward stocks. It represents accumulated direct-investment positions, not just one year’s inflow. Learn its substantive implication: knowledge production became more internationally networked while remaining geographically specialized.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.21
+Capital openness rises over the long run; FDI stocks expand particularly strongly after about 1990.
+The chapter interprets this as linking geographically embedded capabilities, not dissolving them into a location-free global market.
+Sources: S10 slides, PDF p.21; S10 assigned reading / notes, PDF p.8,9,34
+
+Slide 22: Regulated liberalism enters the framework
+Connection: The networked production model requires rules adapted to greater variety and complexity.
+The fifth labelled component is regulated liberalism. Market opening can be accompanied by re-regulation because differentiated products, uncertain projects and nonstandard careers are difficult to govern with simple uniform contracts.
+Iversen and Soskice call the wider framework embedded knowledge-based liberalism: liberal markets operate within institutions deliberately constructed by national governments. This differs from a description of change as nothing but deregulation or an unavoidable global constraint.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.22
+Regulated liberalism names an institutional framework compatible with decentralized complexity.
+It is not the same label as the earlier Fordist wage compromise.
+Sources: S10 slides, PDF p.22; S10 assigned reading / notes, PDF p.6,7,9,13,14
+
+Slide 23: Regulated liberalism: complexity, contracts and trade agreements
+Connection: The component explains why liberalization and specific rules can grow together.
+Fordism relied heavily on standardized goods, employment relations and contracts. Knowledge production involves more differentiated products, customized services and complex transactions under uncertainty. Rules and contracts must accommodate variety while addressing the problems that variety creates.
+The lecture mentions a criticism: long, complex supply chains can obscure who bears responsibility for actions and outcomes. This is a question of accountability in the production arrangement; greater specialization alone does not settle it.
+Preferential trade agreements reduce barriers among specified partner countries and may contain detailed provisions for particular sectors and transactions. The lecture connects their growth to the rules needed for differentiated international production. They are selective or regional arrangements, not necessarily equal tariff reductions for every country in the world.
+Sources: S10 slides, PDF p.23; S10 assigned reading / notes, PDF p.9,12,13
+
+Slide 24: More and deeper preferential trade agreements
+Connection: The policy mechanism is illustrated through the expansion of international agreements.
+The graph shows a strong long-run increase in the cumulative number of preferential trade agreements, particularly from the 1990s. It also distinguishes depth by the number of provisions. The reading notes that many highly detailed agreements are among advanced economies, especially Europe and North America.
+In the course’s argument, international integration is politically organized through rules. Greater depth concerns how much the agreement covers, not just a larger number of signatories or a lower headline tariff. The historical NAFTA reference identifies the source’s period; it should not be read as a claim about today’s treaty names.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.24
+The line tracks cumulative agreements; bars classify agreements by depth/provisions.
+The content result is the spread of more extensive rules for international production and exchange. No exact annual bar values are required.
+Sources: S10 slides, PDF p.24; S10 assigned reading / notes, PDF p.12,13
+
+FOUR COMPREHENSION QUESTIONS
+1. [S10-B6-C1] What does increasing FDI add to the account of geographically sticky skills?
+2. [S10-B6-C2] Why does production variety create demand for different regulation and contracts?
+3. [S10-B6-C3] What supply-chain criticism is mentioned?
+4. [S10-B6-C4] What is meant by a deeper preferential trade agreement?
+
+Block S10-B7: slides 25-28
+
+Slide 25: Macroeconomic management completes the six-component framework
+Connection: The final support concerns economic stability and monetary institutions.
+The hexagon now contains all six supports: higher-education promotion, financialization, product-market competition, decentralized competition in advanced economies, regulated liberalism and macroeconomic management.
+They are connected. Education and clusters supply capabilities; finance and openness connect resources and projects; competition and regulation shape incentives and rules; macroeconomic management seeks a stable environment for complex investments and contracts. The next slide develops the final component.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.25
+Use this completed version to recall all six components and one function for each.
+The framework is Iversen and Soskice’s interpretation, not a list of policies guaranteed to benefit every group equally.
+Sources: S10 slides, PDF p.25; S10 assigned reading / notes, PDF p.8,9,10,11,12,13
+
+Slide 26: Macroeconomic management and the Great Moderation
+Connection: The final component links monetary institutions to production and wage bargaining.
+The Great Moderation refers to a period of lower macroeconomic volatility beginning in the mid-1980s and usually discussed through the pre-2007 period. The lecture links it to the decline of Fordist production, the rise of decentralized skill sectors and powerful central banks emphasizing low and stable inflation.
+In coordinated industrial-relations systems, a credible anti-inflation central bank can reinforce wage restraint: organized wage setters anticipate that inflationary bargains will provoke tighter policy and employment costs. Coordination can help them take those economy-wide consequences into account. This is the complementarity with monetarist policy emphasized by the slide.
+The reading also treats open capital markets, exchange-rate arrangements, independent central banks and fiscal frameworks as interdependent. It explicitly acknowledges that apparent pre-crisis stability coexisted with a developing financial cycle and that fiscal activism returned around the financial crisis. The framework is not a claim that crises became impossible.
+The graph’s smaller output fluctuations describe an outcome. The lecture’s production-and-policy explanation is an interpretation, not a uniquely established cause inferred from the graph alone.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.26
+The time series marks the onset of a period with smaller fluctuations in growth.
+The historical Great Moderation did not abolish financial instability or all later inflation.
+Sources: S10 slides, PDF p.26; S10 assigned reading / notes, PDF p.10,11,38,39,40,41; Federal Reserve History: Great Moderation, mid-1980s to 2007 <https://www.federalreservehistory.org/time-period/great-moderation>
+
+Slide 27: Long-run disinflation and inflation-targeting institutions
+Connection: The monetary-policy argument receives a country comparison.
+Australia, New Zealand, Sweden and the United States show much lower inflation in later decades than in the high-inflation early 1980s. The lecture uses this to illustrate the stability-oriented shift in macroeconomic management.
+Lower positive inflation means prices rise more slowly; it is not the same as a permanently falling price level. Independent central banks and targets aim to shape inflation expectations and policy credibility, while outcomes still depend on shocks and economic conditions.
+The historical annotations need care: official New Zealand inflation targeting was formalized in 1990 after earlier price-stability initiatives; Australian targeting began in the early 1990s and was formally endorsed in 1996. Do not memorize the reading’s shorthand dates as universally agreed start dates.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.27
+The economic finding is the transition from high early inflation to lower rates later, across the selected countries.
+This is a historical comparison, not proof that all later inflation shocks were eliminated.
+Sources: S10 slides, PDF p.27; S10 assigned reading / notes, PDF p.10,11; Reserve Bank of New Zealand: first formal policy targets agreement in 1990 <https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/history-of-the-remit-and-policy-targets-agreement>; Reserve Bank of Australia: inflation targeting adopted in 1993, formalized in 1996 <https://www.rba.gov.au/speeches/2018/sp-dg-2018-04-12.html>
+
+Slide 28: The 2022 inflation comparison qualifies the stability story
+Connection: A later image prevents the earlier framework from being read as permanent immunity to inflation.
+The slide contains an OECD image comparing December 2021 and June 2022 projections for annual inflation in 2022. The June projections are higher for many countries. Thus the image shows an upward revision of the inflation outlook during a major shock period.
+Retain the connection: a framework emphasizing inflation control did not remove exposure to new disturbances. The image is not a complete explanation of the causes of the inflation surge, and it does not display a continuous series of realized inflation from 2022 to the present.
+This session’s assigned 2019 chapter cannot explain events occurring after publication. Detailed contemporary causes should not be attributed to Iversen and Soskice without another source; the course slide itself adds the later comparison.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.28
+The image is explicitly labelled annual inflation projections for 2022; distinguish forecast vintages from actual outturns.
+Focus on the renewed inflation challenge, not exact forecast rankings or percentages.
+Sources: S10 slides, PDF p.28
+
+FOUR COMPREHENSION QUESTIONS
+1. [S10-B7-C1] Recall all six institutional components and explain two links among them.
+2. [S10-B7-C2] Why can anti-inflation central banks complement coordinated wage bargaining?
+3. [S10-B7-C3] Why did the Great Moderation not establish permanent macroeconomic safety?
+4. [S10-B7-C4] How does the 2022 slide qualify the previous disinflation graph?
+
+Block S10-B8: slides 29-30
+
+Slide 29: The completed institutional framework revisited
+Connection: The recap brings the six supports back to the political question.
+Recall the six supports and explain their links to flexible production in skill clusters. The production resources are locally embedded, but access to workers, finance, technologies and markets often requires international openness and politically maintained institutions.
+This creates interests in continuing the framework among firms, skilled workers, families investing in education and sectors serving their demand. The final slide explains why such support can persist even when inequality grows.
+Figure: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf, PDF p.29
+The six labels repeat the completed diagram from slide 25.
+The final learning task is a connected explanation, not a seventh component.
+Sources: S10 slides, PDF p.29; S10 assigned reading / notes, PDF p.13,14
+
+Slide 30: Aspirational voters and the symbiosis between capitalism and democracy
+Connection: The lecture ends with Iversen and Soskice’s political explanation.
+Iversen and Soskice argue that decisive middle-class voters want to preserve access to a broadly stable share of a growing economy’s productive capacity. Education and social transfers help protect that position. If the economy grows, their absolute opportunities can improve even when the top gains disproportionately.
+Aspirational support extends to families who want future access for their children and to workers whose income depends indirectly on knowledge-sector demand. Political parties seeking election therefore have incentives to provide education, infrastructure and a competitive environment for advanced production.
+This is the proposed symbiotic relationship: democracy supports the institutions advanced capitalism needs, and productive capitalism supplies jobs, income and revenue that sustain electoral support. It is not a claim that the poor’s interests are always represented or that income inequality must fall.
+The reading explicitly leaves room for losers and populist reactions, especially where people feel excluded from opportunities for themselves and their children. Their resentment can target established political representatives without demanding the abolition of capitalism. Keep the authors’ argument distinct from an endorsement that every exclusion is fair.
+Sources: S10 slides, PDF p.30; S10 assigned reading / notes, PDF p.4,5,13,14,15,16,17,18,19,41,42
+
+FOUR COMPREHENSION QUESTIONS
+1. [S10-B8-C1] What is an aspirational voter in Iversen and Soskice’s account?
+2. [S10-B8-C2] Why can middle-class support persist while top incomes gain disproportionately?
+3. [S10-B8-C3] Explain the proposed symbiosis between democracy and advanced capitalism.
+4. [S10-B8-C4] How can this coexist with populism and exclusion?
+
+SOURCES AND SCOPE
+S10 assigned reading / notes: Course files: 10-Week/Session 9 Democracy and Prosperity Chapter 4.pdf. Page references in this guide are PDF page positions.
+S10 slides: Course files: 10-Week/Sitzung10 The Knowledge Economy.pdf. Page references in this guide are PDF page positions.
+ACCURACY NOTES
+Slide 1-30: The reading filename says Session 9 but is supplied in the 10-Week folder. The visible title and chapter identify Iversen and Soskice, Democracy and Prosperity (2019), chapter 4, printed pp.136-215. PDF pages 3-42 contain two printed pages per spread.
+S10 slides, PDF p.1,4; S10 assigned reading / notes, PDF p.1,2,3,42
+Slide 17: Stronger product-market regulation could be mistaken for greater anticompetitive restriction. The chapter and transformed graph refer to a more procompetition framework, including action against market dominance.
+S10 slides, PDF p.17,18; S10 assigned reading / notes, PDF p.11,12
+Slide 27: Historical inflation-targeting start dates are compressed or inconsistent. Distinguish New Zealand’s earlier initiatives from its formal 1990 agreement, and Australian adoption in 1993 from formal endorsement in 1996. No date-trivia questions use the misleading shorthand.
+Reserve Bank of New Zealand: first formal policy targets agreement in 1990 <https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/history-of-the-remit-and-policy-targets-agreement>; Reserve Bank of Australia: inflation targeting adopted in 1993, formalized in 1996 <https://www.rba.gov.au/speeches/2018/sp-dg-2018-04-12.html>
+Slide 28: The headline suggests an ongoing series since 2022. The actual image compares two forecast vintages for annual 2022 inflation. It is not a record of realized inflation through the present.
+S10 slides, PDF p.28
+Slide 30: The concluding political claim can be overread as equality or universal benefit. The authors explicitly allow inequality, uncompensated losers, political exclusion and populism. Their conclusion concerns a decisive or aspirational constituency.
+S10 slides, PDF p.30; S10 assigned reading / notes, PDF p.4,14,15,41,42
+Unresolved source limitation: The lesson does not provide an independent causal decomposition of the 2022 inflation surge. The image is a forecast comparison, and the assigned 2019 chapter predates it.
+Unresolved source limitation: The Mazzucato contrast is limited to the claim made on the supplied slide; a separate full reading of The Value of Everything is not part of this source set.
+
+VOCABULARY
+Knowledge economy (Torben Iversen and David Soskice)
+An economy in which advanced production relies heavily on specialized knowledge and analytical and relational skills, organized through firms and geographically embedded skill clusters. Its development depends on enabling political institutions as well as technology.
+Sources: S10 slides, PDF p.4,6,9,30; S10 assigned reading / notes, PDF p.3,4,6,7,27,28
+
+Skill cluster (Torben Iversen and David Soskice)
+A geographically concentrated environment of specialized firms, skilled people and related institutions whose complementary capabilities, labour markets and knowledge networks support advanced production and are costly to reproduce elsewhere.
+Sources: S10 slides, PDF p.9,11,20; S10 assigned reading / notes, PDF p.7,30,33
+
+Embedded knowledge-based liberalism (Torben Iversen and David Soskice)
+A politically constructed institutional framework combining education, finance, competition, openness, regulation and macroeconomic management to enable knowledge-intensive production. Liberal markets remain embedded in nationally supported institutions.
+Sources: S10 slides, PDF p.8,22,25,29; S10 assigned reading / notes, PDF p.6,7,8,9,10,11,12,13
+
+Financialization (Torben Iversen and David Soskice; critical contrast with Mariana Mazzucato)
+The increasing role of financial services in real-economy investment and consumption. Iversen and Soskice connect credit and risk management to flexible careers and firms; the course also identifies financial instability as a major criticism.
+Sources: S10 slides, PDF p.13,14,15; S10 assigned reading / notes, PDF p.9,10,38,39,40,41
+
+Network externalities (Iversen and Soskice’s competition argument)
+Effects through which the value of a product or platform to a user depends on the participation of other relevant users. They can support useful networks while reinforcing incumbent dominance and creating competition-policy problems.
+Sources: S10 slides, PDF p.17; S10 assigned reading / notes, PDF p.12
+
+Consumer-centred product-market competition (Iversen and Soskice’s institutional framework)
+Competition governed with attention to consumer benefits, quality, variety and entry, including rules addressing dominant firms and network advantages. Strong procompetition regulation is compatible with liberalized markets.
+Sources: S10 slides, PDF p.16,17,18; S10 assigned reading / notes, PDF p.11,12
+
+Decentralized competition in advanced economies (Torben Iversen and David Soskice)
+Production organized through more autonomous, specialized firms or units connected by clusters and networks, rather than exclusively through centralized Fordist hierarchies. Foreign subsidiaries can connect complementary capabilities across skill clusters.
+Sources: S10 slides, PDF p.19,20,21; S10 assigned reading / notes, PDF p.7,8,9,34
+
+Regulated liberalism / regulated liberalization (Iversen and Soskice’s knowledge-economy framework)
+Institutional market opening accompanied by rules adapted to diverse products, complex contracts and uncertain decentralized production. It combines liberalization with regulation rather than implying the elimination of rules.
+Sources: S10 slides, PDF p.22,23; S10 assigned reading / notes, PDF p.6,7,9,12,13
+
+Preferential trade agreement (PTA) (Trade-policy component of Iversen and Soskice’s framework)
+An agreement giving specified trading partners preferential market access and potentially extensive rules for economic exchange. Greater depth means more extensive provisions, not simply more members.
+Sources: S10 slides, PDF p.23,24; S10 assigned reading / notes, PDF p.12,13
+
+Great Moderation (Macroeconomic history discussed by Iversen and Soskice)
+A period of lower macroeconomic volatility beginning in the mid-1980s and conventionally discussed through the pre-2007 period. Reduced fluctuations did not mean the disappearance of financial risks or permanent protection from crises.
+Sources: S10 slides, PDF p.26; S10 assigned reading / notes, PDF p.10,38; Federal Reserve History: Great Moderation, mid-1980s to 2007 <https://www.federalreservehistory.org/time-period/great-moderation>
+
+Inflation targeting (Macroeconomic component of Iversen and Soskice’s framework)
+A monetary-policy framework in which a central bank uses a stated inflation objective to guide decisions and expectations. The knowledge-economy account links credible low-inflation policy to stable conditions and, where bargaining is coordinated, wage restraint.
+Sources: S10 slides, PDF p.26,27; S10 assigned reading / notes, PDF p.10,11; Reserve Bank of New Zealand: first formal policy targets agreement in 1990 <https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/history-of-the-remit-and-policy-targets-agreement>; Reserve Bank of Australia: inflation targeting adopted in 1993, formalized in 1996 <https://www.rba.gov.au/speeches/2018/sp-dg-2018-04-12.html>
+
+Aspirational electorate (Torben Iversen and David Soskice)
+Voters whose political support reflects hopes of gaining or preserving access to the knowledge economy for themselves or their children, including some who are not currently employed in its advanced sectors.
+Sources: S10 slides, PDF p.11,30; S10 assigned reading / notes, PDF p.4,8,13,14,17,18,42
+
+Symbiotic relationship between advanced capitalism and democracy (Torben Iversen and David Soskice)
+A proposed mutual dependence in which electoral incentives lead governments to sustain the skills and institutions needed for advanced production, while that production supports jobs, incomes and revenues valued by decisive voters. It can coexist with inequality and excluded groups.
+Sources: S10 slides, PDF p.4,30; S10 assigned reading / notes, PDF p.13,14,42
+
+Fundamental law of democracy (Torben Iversen and David Soskice’s stated hypothesis)
+The proposition that decisive voters seek to preserve a broadly stable share of productive capacity for themselves through education and transfers, giving them an interest in expanding advanced production even when gains at the top are disproportionate. It is an explanatory hypothesis, not a legal rule or guarantee of equality.
+Sources: S10 slides, PDF p.30; S10 assigned reading / notes, PDF p.14,19
+
+Educational and geographical cleavage (Torben Iversen and David Soskice)
+A division in opportunities and political interests associated with educational attainment and location, particularly skilled groups in successful urban clusters versus less-skilled groups in peripheral communities. It is a patterned relationship, not a deterministic label for every individual.
+Sources: S10 slides, PDF p.6,11,30; S10 assigned reading / notes, PDF p.4,5,6,35,36,37,38,42
+
+Analytical and relational skills (Iversen and Soskice’s knowledge-production analysis)
+Analytical skills support using knowledge and computing to solve problems; relational skills support communication, cooperation and joint decision-making. Their combination and development through repeated interaction help explain education and colocation in knowledge production.
+Sources: S10 slides, PDF p.9,11; S10 assigned reading / notes, PDF p.27,28,29,30
+
+Fordist social compromise (Iversen and Soskice context; course’s growth-model comparison)
+An arrangement connecting mass production and wage-supported consumption through organized bargaining, Keynesian demand management and welfare protection. The knowledge-economy framework reorganizes these institutional supports around more differentiated production and careers.
+Sources: S10 slides, PDF p.5,7
+
+Foreign direct investment (FDI) (Iversen and Soskice’s decentralized-production account)
+Cross-border investment establishing a lasting interest and influence in an enterprise, including subsidiaries used to access complementary skills and technologies in foreign clusters. It differs from merely purchasing a product or making a short-term portfolio trade.
+Sources: S10 slides, PDF p.20,21; S10 assigned reading / notes, PDF p.8,9,34
+
+Vertical integration (Fordist comparison in Iversen and Soskice)
+Organization of successive production stages within a company’s hierarchy. The knowledge-economy comparison emphasizes increased outsourcing and horizontal coordination among specialized units, without implying all large firms vanish.
+Sources: S10 slides, PDF p.5,20; S10 assigned reading / notes, PDF p.8,9
+
+Wage restraint (Iversen and Soskice’s macroeconomic-institutional argument)
+Wage settlements moderated in anticipation of competitiveness and macroeconomic constraints. Coordinated wage setters may restrain increases when they expect an anti-inflation central bank to respond to inflationary bargains with tighter policy and employment costs.
+Sources: S10 slides, PDF p.26; S10 assigned reading / notes, PDF p.10,11
+

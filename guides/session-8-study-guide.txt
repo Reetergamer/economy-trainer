@@ -1,0 +1,457 @@
+WEB EDITION: explanations and figure-reading notes. Original figures are available in your course slide decks.
+
+Session 8: The Demand Side: Growth Models and Capitalist Development
+OFFLINE STUDY GUIDE
+Complete slide coverage, with the slides as the primary source and assigned readings used to explain mechanisms.
+Work through each consecutive four-slide block, answer its four comprehension questions, then check the separate answer book. The vocabulary list is at the end.
+Diagram images and source PDFs are included for offline use. Hypothetical examples are teaching applications, not additional historical observations.
+Sharing edition: no previous scores, personal study checkpoint or written responses are included. Track your own progress in the offline trainer.
+Every slide is included, including the Keynes andsocial-compromise recap; already familiar sections can be used for retrieval.
+The assigned file is labelled Session 11 but is supplied in 8-Weekand matches this deck; the authors are Lucio Baccaro and Jonas Pontusson.
+Main country comparisons concern 1994-2007; graphs andtables keep their own reference periods.
+Original figures and exact source limitations are included. Questions emphasise mechanisms and distinctions rather than obscure reading-only figures.
+The earlier Solow/Romer growth-factor discussion differs from this demand-side growth-model perspective.
+
+
+Block S8-B1: slides 1-4
+
+Slide 1: From production institutions to demand drivers
+Connection: The course now asks who buys the output that institutional production arrangements make possible.
+Session 6 examined how institutions support firms' strategies; Session 7 added regional family incentives. Session 8 introduces the growth-model perspective of Lucio Baccaro and Jonas Pontusson. It compares the sources of demand sustaining economic growth.
+This is a different meaning of growth models from the Solow-Romer discussion: the focus here is consumption, exports, distribution and their institutional support, rather than only the production-side sources of technological growth.
+Sources: S8 slides, PDF p.1; S8 assigned reading / notes, PDF p.2,3
+
+Slide 2: Course structure and the demand-side question
+Connection: The agenda places the new perspective after national and regional varieties of capitalism.
+The sequence connects national coordination, regional diversity and demand-driven capitalist development. These perspectives can complement one another because what firms produce, how households earn income and where demand originates are linked.
+The growth-model comparison is not a claim that technology, skills or corporate governance cease to matter. Baccaro and Pontusson deliberately emphasise a dimension they find underdeveloped in the Varieties of Capitalism literature.
+Sources: S8 slides, PDF p.2; S8 assigned reading / notes, PDF p.2,3,28
+
+Slide 3: Repeated course structure
+Connection: This repeats the navigation without adding a separate learning objective.
+Use the repeated agenda as a transition: from how actors coordinate production to which purchases sustain that production. The relevant authors for the new perspective are Baccaro and Pontusson; Hall and Soskice remain the authors of the LME/CME framework.
+An economy can retain many coordinated institutions while changing the relative role of domestic consumption and exports. This possibility motivates a dynamic account of growth paths.
+Sources: S8 slides, PDF p.3; S8 assigned reading / notes, PDF p.2,3
+
+Slide 4: The central research question
+Connection: The demand perspective becomes a comparison of different capitalist trajectories.
+The question is what drives growth in modern capitalist economies and why those drivers differ. The article compares Germany, the United Kingdom, Sweden and Italy primarily over 1994-2007, before the global financial crisis. Its examples are historically bounded rather than permanent national identities.
+Household consumption depends on incomes and finance; export demand depends on foreign markets and competitiveness; investment responds to profitability and demand expectations. Institutions and distribution shape these channels. A growth model identifies their relative importance, not the absence of all other purchases.
+Sources: S8 slides, PDF p.4; S8 assigned reading / notes, PDF p.2,3,12,13,28
+
+FOUR COMPREHENSION QUESTIONS
+1. [S8-B1-C1] What question does the growth-model perspective add to Varieties of Capitalism?
+2. [S8-B1-C2] Which authors belong to the growth-model perspective and which to the LME/CME approach?
+3. [S8-B1-C3] Why should the country examples retain their historical period?
+4. [S8-B1-C4] How does this demand-side meaning of growth models differ from the earlier Solow-Romer comparison?
+
+Block S8-B2: slides 5-8
+
+Slide 5: Fordist mass production and the postwar wage driver
+Connection: The account starts with the growth arrangement that later came under pressure.
+The lecture describes mass production by large firms in sectors such as vehicles and steel, supported by economies of scale and productivity growth. Stronger labour organisation and wage bargaining helped transmit productivity gains into workers' purchasing power.
+Wages were both a production cost and a source of demand for mass-produced goods. The historical wage-led arrangement joined rising productivity, broadly rising incomes, consumption and sustained production. It is a stylised postwar pattern, not a claim that any wage increase under any conditions automatically raises growth.
+Keynesian demand management and welfare arrangements helped cushion fluctuations that large, capital-intensive production systems found difficult to absorb. This connects the demand side to the industrial organisation already studied.
+Sources: S8 slides, PDF p.5; S8 assigned reading / notes, PDF p.4,7,8,10,11
+
+Slide 6: The social compromise: three supporting institutions
+Connection: The diagram shows how the wage driver was institutionally supported.
+Read the triangle as an account of complementary supports: corporatist bargaining helped organise wages; Keynesian policy supported aggregate demand; welfare arrangements maintained income when employment was disrupted. Together they helped stabilise a mass-production/mass-consumption growth pattern.
+The arrows labelled growth represent an argument about a reinforcing configuration. They do not measure a growth rate or prove that every component worked equally well in every country. Corporatism, demand management and welfare have different functions even when their effects interact.
+Figure: Course files: 8-Week/Sitzung8 Growth Models.pdf, PDF p.6
+Corporatism is at the top; Keynesianism and welfare state form the lower corners.
+The wage driver is the central mechanism linking earnings and purchasing power.
+This is a conceptual diagram, not statistical data.
+Sources: S8 slides, PDF p.6; S8 assigned reading / notes, PDF p.4,7,8,10
+
+Slide 7: Corporatism: organised interests in policy and bargaining
+Connection: The first support of the compromise is explained.
+Corporatism means institutionalised involvement of organised interests, particularly employers and trade unions, in bargaining and public policy. The lecture uses the German collective-bargaining system as an example. This is not a synonym for corporations privately controlling the state.
+Coordination can help actors negotiate wage restraint during inflation or commitments supporting employment and production. It can therefore reconcile some competing demands. The slide says such arrangements have sometimes improved problem solving; their existence does not establish agreement without conflict or one guaranteed outcome.
+In the growth argument, bargaining matters because distribution affects both firms' costs and households' ability to purchase goods. The institution links production decisions to demand.
+Sources: S8 slides, PDF p.7; S8 assigned reading / notes, PDF p.4,23
+
+Slide 8: Why Keynesianism fitted large-firm production
+Connection: The next support addresses demand instability.
+Large plants involve durable capital and production routines that cannot always be scaled down quickly when orders fall. Demand management can support purchases and reduce the need for layoffs while productive resources are unused. This is the policy fit with Fordism emphasised by the slide.
+The claim is conditional: government and monetary support influence spending, rather than guaranteeing that every existing plant or product remains viable. Nor does the fit imply that Keynesian analysis applies only to large firms. The historical argument concerns why it became useful in this particular configuration.
+Sources: S8 slides, PDF p.8; S8 assigned reading / notes, PDF p.4,7,8
+
+FOUR COMPREHENSION QUESTIONS
+1. [S8-B2-C1] How can wages be both a cost and a support for growth?
+2. [S8-B2-C2] Explain the roles of the three corners of the social-compromise triangle.
+3. [S8-B2-C3] What does corporatism mean in this context?
+4. [S8-B2-C4] Why did demand management have a particular fit with Fordist large-firm production?
+
+Block S8-B3: slides 9-12
+
+Slide 9: Steel: overcapacity, price competition and welfare responses
+Connection: A sectoral example makes the production-demand mismatch concrete.
+The slide describes recurring steel overproduction from the 1960s. Large furnaces and high adjustment costs made rapid adaptation to volatile demand difficult. When several producers kept output high, competition over customers could drive prices down and deepen the sector's difficulties.
+Subsidies in countries such as France and Italy supported plants and jobs, while early retirement could replace lost earnings when employment contracted. Piombino is the lecture's example. Subsidising production and supporting household income are related responses but not the same measure.
+These policies cushioned some consequences without themselves guaranteeing competitive production or renewed demand. The example links state-led industrial organisation with Keynesian and welfare responses; it does not establish that every industrial subsidy is effective or ineffective.
+Sources: S8 slides, PDF p.9
+
+Slide 10: Keynes recap: demand, investment and involuntary unemployment
+Connection: The sector example is connected to the general demand mechanism.
+John Maynard Keynes rejects the inference that an economy necessarily returns promptly to full employment through market adjustment. Firms hire to produce output they expect to sell. Insufficient aggregate demand can therefore leave willing workers unemployed and equipment idle.
+Real investment means spending on productive assets and inventories, not simply buying existing shares. It depends on expected future returns compared with financing conditions, including interest rates. Pessimistic expectations can restrain investment even when borrowing is relatively cheap.
+The slide's contrast with classical/neoclassical thought is a broad teaching contrast, not evidence that every economist in those traditions held one identical view of unemployment. Retain the specific demand and investment mechanism.
+Sources: S8 slides, PDF p.10; S8 assigned reading / notes, PDF p.7,8,9
+
+Slide 11: Multiplier and accelerator: two different links
+Connection: The investment mechanism is followed through the economy.
+Lower policy and lending rates can encourage borrowing and spending when expected returns and credit access support it. An initial investment pays suppliers and workers, whose subsequent purchases generate further income: this is the multiplier mechanism.
+An improved outlook for sales and utilisation can then encourage firms to add capacity. The lecture calls this the accelerator effect. Distinguish subsequent consumption out of income from subsequent investment responding to demand. Neither link requires every euro to be spent rather than saved or used for imports.
+These channels are possibilities under relevant conditions, not an automatic chain from a rate cut to full employment. The link to later country comparisons is that investment and consumption respond to different supports and constraints.
+Sources: S8 slides, PDF p.11; S8 assigned reading / notes, PDF p.8,9
+
+Slide 12: Uncertainty and public investment
+Connection: The recap explains why cheap credit alone can be insufficient.
+Private spending may remain weak when firms anticipate poor sales and households face insecure incomes. Animal spirits refers in Keynes's argument to confidence and the willingness to act under uncertainty; the slide's herd-behaviour shorthand captures one possible social aspect rather than the whole concept.
+Public investment can create orders, jobs and income when private demand is insufficient. Deficit spending means expenditure exceeding current revenue, with the financing and consequences depending on monetary and fiscal arrangements. In a depressed economy, additional demand can bring idle resources into production.
+The slide places the theory in the deflationary 1930s setting. The 1970s difficulty was a different combination of inflation, cost shocks and weak employment, not a logical proof that demand never matters after 1939.
+Sources: S8 slides, PDF p.12; S8 assigned reading / notes, PDF p.7,8,9
+
+FOUR COMPREHENSION QUESTIONS
+1. [S8-B3-C1] How could inflexible steel production contribute to a price war?
+2. [S8-B3-C2] Distinguish multiplier from accelerator.
+3. [S8-B3-C3] Why might a rate cut fail to revive investment?
+4. [S8-B3-C4] What does public investment change in the depressed-economy mechanism?
+
+Block S8-B4: slides 13-16
+
+Slide 13: The compromise revisited
+Connection: After the Keynes recap, the diagram can be read as a connected mechanism.
+Wage bargaining, demand management and welfare provision supported one another around the wage driver. Labour incomes sustained consumption; demand policy reduced disruptive downturns; benefits protected purchasing power when employment fell.
+This is not three independent labels to memorise. The next slides ask what happened when the wage-based link weakened and the institutional compromise came under pressure. Keep the distinction between an institutional support, a source of income and a component of demand.
+Figure: Course files: 8-Week/Sitzung8 Growth Models.pdf, PDF p.13
+This repeats the social-compromise triangle from slide 6.
+Use the recap to explain each corner's role rather than treating the repeat as a new theory.
+Sources: S8 slides, PDF p.13; S8 assigned reading / notes, PDF p.4,7,8,10
+
+Slide 14: Welfare states and income replacement
+Connection: The third support of the compromise is specified.
+Income-replacement schemes maintain some purchasing power when workers lose earnings. This can cushion consumption during sectoral decline. A benefit is therefore both social protection and a possible stabiliser of demand; its precise effect depends on design, recipients' spending and financing.
+The lecture contrasts generous, institutionalised Scandinavian arrangements; residual liberal schemes such as Britain's; conservative/status-maintaining insurance such as Germany's; and weaker or improvised coverage in Mediterranean cases. These are welfare-regime ideal types, not descriptions of every person's entitlement.
+Connect this carefully to Session 7: broad services enabling independent careers differ from privileges concentrated on protected breadwinner jobs. The amount and form of welfare are separate questions.
+Sources: S8 slides, PDF p.14; S8 assigned reading / notes, PDF p.4,10,12
+
+Slide 15: Stagflation and erosion of the compromise
+Connection: The postwar arrangement meets the crisis already studied in Session 5.
+Higher oil costs contributed to inflation while weakening output and employment. Additional spending could cushion demand without directly removing the increased input cost, creating a difficult employment-inflation policy balance.
+The lecture links the crisis to attacks on unions and social benefits and the declining authority of simple demand-management responses. The oil shock was an important part of the history, not the only cause of every country's problems.
+The relevant connection to growth models is that wage bargaining and the wage share no longer supplied the same support for consumption. Different economies sought different replacement demand drivers.
+Sources: S8 slides, PDF p.15; S8 assigned reading / notes, PDF p.4,10,11,12
+
+Slide 16: The neoliberal turn: attributed political interpretation
+Connection: The crisis is connected with changes in policy and bargaining power.
+The Monbiot quotation links Thatcher and Reagan with tax cuts, weaker unions, deregulation, privatisation, outsourcing and competition in public services. It also identifies international channels for market-oriented reform. Treat its evaluative language as Monbiot's critical interpretation.
+For the growth argument, weakening labour bargaining and changing welfare/financial arrangements affect who receives income and how consumption is financed. This does not mean that every policy had the same effect or that public demand support disappeared.
+Neoliberalism is a later market-oriented reform project drawing on older economic liberal ideas; it is not the same term as the neoclassical method or the LME ideal type. Those distinctions are explained in the separate liberalism-neoliberalism note.
+Sources: S8 slides, PDF p.16; S8 assigned reading / notes, PDF p.4,10,11,12
+
+FOUR COMPREHENSION QUESTIONS
+1. [S8-B4-C1] How can income-replacement benefits stabilise demand?
+2. [S8-B4-C2] Distinguish residual welfare from status-maintaining social insurance.
+3. [S8-B4-C3] Why did the oil shock create a dilemma for simple demand expansion?
+4. [S8-B4-C4] Why is the Monbiot quotation an attributed interpretation rather than proof of one uniform outcome?
+
+Block S8-B5: slides 17-20
+
+Slide 17: Wage shares: distribution, not wage levels
+Connection: The change in the wage driver is examined with historical data.
+The vertical axis is labour compensation as a percentage of GDP, shown as five-year moving averages from 1960 to 2010. It measures the wage share, not the level of nominal or real wages. A wage share can fall while real wages rise if output/income grows faster than labour compensation.
+The four paths fluctuate but show a broad decline from the 1970s peak region; the timing and extent differ. Germany falls markedly, Italy falls and later recovers somewhat, while Sweden and Britain have their own trajectories. Avoid interpreting the source as one simultaneous linear fall in all four countries.
+The finding motivates the question of what sustained demand as the distributional support for wage-led consumption weakened. The graph alone does not identify the causal contribution of each reform or establish every household's income path.
+Figure: Course files: 8-Week/Sitzung8 Growth Models.pdf, PDF p.17
+Figure 2: labour compensation/GDP, five-year moving averages, 1960-2010.
+Germany solid; Italy dotted; Sweden dashed; UK dash-dot.
+Do not read a value near 65 as an hourly wage, an unemployment rate or the share of workers employed.
+Sources: S8 slides, PDF p.17; S8 assigned reading / notes, PDF p.10,11,12
+
+Slide 18: Replacing the wage driver
+Connection: A common historical pressure is connected to diverging responses.
+The lecture describes a postwar wage-led configuration and subsequent efforts to replace declining wage-share support. The article distinguishes the relative role of household consumption and exports rather than assuming that every economy converged on one neoliberal model.
+Consumption may be sustained by real income growth and credit; exports provide demand from abroad. These sources can coexist, and their balance affects vulnerabilities and distributional consequences. Investment and public expenditure still contribute to demand even where they are not the defining comparative growth driver.
+The historical wage-led description is a stylised account of the economies discussed, not a verified claim that every country in the world had identical postwar institutions.
+Sources: S8 slides, PDF p.18; S8 assigned reading / notes, PDF p.10,11,12,25
+
+Slide 19: Britain and Germany: different demand emphases
+Connection: The first country comparison gives content to the alternatives.
+For 1994-2007, Baccaro and Pontusson characterise Britain as consumption-led, supported by real wage growth and household borrowing. Germany relied more strongly on export expansion, alongside weak domestic consumption and wage restraint.
+Lower labour-cost growth can support competitiveness in price-sensitive markets, but wages are also household income. That creates a possible trade-off between export competitiveness and domestic consumption. Compare labour costs with productivity and competitors: higher nominal wages alone do not settle a change in competitiveness.
+In national accounting, net exports are exports minus imports. Domestic consumption can create import demand as well as demand for home production; not every additional purchase increases domestic GDP by the same amount. The growth-model labels describe relative drivers rather than exclusive sources of demand.
+Sources: S8 slides, PDF p.19; S8 assigned reading / notes, PDF p.12,13,14,15,16,19,20
+
+Slide 20: Sweden and Italy: combination and stagnation
+Connection: The comparison shows why two pure models do not exhaust the cases.
+Sweden combined export expansion with stronger domestic consumption. The article associates this with a less price-sensitive export composition, including knowledge-intensive activities, making wage growth and domestic demand less damaging to exports than in the German comparison.
+Italy is presented as failing to find a similarly effective replacement for the weakened wage driver, with sluggish exports and consumption. This is an argument about a historical period, not a permanent national incapacity.
+Balanced here means a combination of consumption and exports. It does not mean a balanced government budget, equal export and import values, or Solow's steady-state/balanced-growth concept.
+Sources: S8 slides, PDF p.20; S8 assigned reading / notes, PDF p.13,15,16,17,19,25
+
+FOUR COMPREHENSION QUESTIONS
+1. [S8-B5-C1] What does a falling wage share establish, and what does it not establish about wages?
+2. [S8-B5-C2] Contrast the main British and German growth drivers in the period examined.
+3. [S8-B5-C3] Why could Sweden combine export and consumption growth more readily in the authors' account?
+4. [S8-B5-C4] What does balanced mean in this comparison, and why is Italy treated differently?
+
+Block S8-B6: slides 21-24
+
+Slide 21: Earnings inequality: changes can cross the LME/CME divide
+Connection: Distributional evidence tests what national labels can predict.
+The table reports average annual changes in 90-10 earnings ratios for 1975-1995 and 1995-2011, with country-specific exceptions noted. The ratio compares earnings near the 90th percentile with those near the 10th; a rising ratio indicates greater upper-to-lower earnings dispersion.
+The table presents changes in that ratio, not the inequality level itself. Germany and Denmark show larger increases than Canada and Britain in the later comparison even though the national types differ. This does not imply that their final inequality levels or welfare outcomes were identical.
+Negative entries indicate narrowing in the reported measure, not negative earnings. Keep the displayed measure and differing observation windows; do not translate the decimal values into an unverified percentage effect or a current 2026 inequality ranking.
+Figure: Course files: 8-Week/Sitzung8 Growth Models.pdf, PDF p.21
+Table 1: changes in 90-10 earnings ratios across two historical windows.
+Denmark is visible in the original image even where OCR omits its row.
+The highlighted later-period entries illustrate increases within coordinated economies.
+Sources: S8 slides, PDF p.21; S8 assigned reading / notes, PDF p.5,6,21,22
+
+Slide 22: Why growth models cut across national institutional types
+Connection: The inequality and debt patterns motivate another comparative classification.
+The lecture gives two examples: earnings-inequality increases do not map neatly onto LME/CME, and high household indebtedness appears in both Britain and Sweden. A national coordination type therefore does not uniquely identify every demand or distribution outcome.
+The growth-model approach asks how consumption and exports are financed and sustained. It can group countries differently from a framework centred on production-side coordination. Different research questions can generate different useful typologies without one empirical exception refuting every use of the other.
+The article's objective is to restore demand and distribution to the explanation and later connect them more fully to supply-side institutions. It does not claim that institutions or innovation systems are unnecessary.
+Sources: S8 slides, PDF p.22; S8 assigned reading / notes, PDF p.5,6,19,28
+
+Slide 23: Household debt: stock relative to income
+Connection: The debt comparison is made visible.
+The graph shows household debt as a percentage of net disposable income for 1995-2007. Debt is a stock of outstanding liabilities; disposable income is an income-flow denominator. A ratio above 100% does not mean every household is bankrupt or that annual debt repayments exceed all income.
+British and Swedish ratios rise strongly, while Germany's is broadly stable then falls and Italy's rises from a much lower starting point. Sweden's similarity to Britain cuts across the CME/LME distinction. It does not imply identical financial systems or identical reliance on consumption.
+The reading also argues that real wage growth and borrowing can complement one another in sustaining consumption. Do not reduce the British case to debt replacing all wage growth or treat high debt as sufficient proof of consumption-led growth.
+Figure: Course files: 8-Week/Sitzung8 Growth Models.pdf, PDF p.23
+Figure 4: household debt/net disposable income, 1995-2007; the axis extends beyond the plotted period.
+Germany solid; Italy dotted; Sweden dashed; UK dash-dot.
+The denominator is household net disposable income, not GDP or government revenue.
+Sources: S8 slides, PDF p.23; S8 assigned reading / notes, PDF p.19,20,25
+
+Slide 24: Dynamics and labour-market dualisation
+Connection: The approach moves from aggregate classification to a distributional mechanism.
+Baccaro and Pontusson emphasise institutional change and demand asymmetries. The German example combines comparatively protected manufacturing jobs with a low-wage service segment. Dualisation means divisions in protection, pay and bargaining positions rather than one uniform national employment arrangement.
+Weak wage growth in low-end services can reduce domestic purchasing power and contribute to lower costs in activities supporting exporters. Manufacturing pay and service pay therefore need separate examination. Export-led growth cannot be explained adequately by saying that every German worker's wage was compressed equally.
+This is also a criticism of using an overly static national ideal type as a complete description of a changing economy. It does not require treating every institution as either purely liberal or purely coordinated.
+Sources: S8 slides, PDF p.24; S8 assigned reading / notes, PDF p.21,22,23,24
+
+FOUR COMPREHENSION QUESTIONS
+1. [S8-B6-C1] Why does a larger increase in the 90-10 ratio not establish a higher final inequality level?
+2. [S8-B6-C2] What does the British-Swedish debt similarity show about the LME/CME classification?
+3. [S8-B6-C3] What is the denominator in the debt graph, and what does a ratio above 100% mean?
+4. [S8-B6-C4] Explain German labour-market dualisation in the growth-model account.
+
+Block S8-B7: slides 25-28
+
+Slide 25: German wages and productivity: read the index
+Connection: The dualisation mechanism is checked against sectoral trajectories.
+The chart labels its plotted comparison Germany 1994-2007 and indexes real hourly compensation to 1994=100. Manufacturing compensation rises while low-end private-service compensation is broadly flat and later falls; economy-wide productivity increases.
+An index of 120 means about 20%above that series's own base-year value; it is not a wage of 120 euros. Because each series is normalised, equal starting indices do not mean equal wage levels. Theproductivity series is economy-wide, not a separate observation of each sector's productivity.
+The figure supports attention to divergence between workers in different sectors. Its caption says 1991-2007 while the plotted heading and base identify 1994; retain the actual visible comparison rather than inventing earlier observations.
+Figure: Course files: 8-Week/Sitzung8 Growth Models.pdf, PDF p.25
+Figure 7: manufacturing, low-end private services and productivity; 1994=100.
+Low-end services refer to selected retail/hospitality activities in the source, not every service occupation.
+Heading/base and caption have a date discrepancy; use the plotted 1994-2007 comparison.
+Source qualification / correction:
+Do not interpret rebased indices as euro wage levels or the common 100 base as equal initial wages.
+Sources: S8 slides, PDF p.25; S8 assigned reading / notes, PDF p.23,24
+
+Slide 26: Swedish comparison: broader wage growth
+Connection: The same kind of plot allows a comparison of sectoral patterns.
+The Swedish figure also uses 1994=100. Both manufacturing and selected low-end-service compensation rise, alongside productivity, unlike the broad stagnation of German low-end-service compensation. This fits a different distributional basis for domestic consumption.
+The conclusion concerns trajectories relative to each series's own base, not an absolute ranking of Swedish and German wages. Sweden's stronger growth at the lower end can coexist with rising upper-end earnings inequality; do not collapse all distributional measures into one claim.
+The original article connects stronger domestic demand and bargaining conditions with support for less-skilled workers. That mechanism is an explanation to assess, rather than a causal effect established by a line graph alone.
+Figure: Course files: 8-Week/Sitzung8 Growth Models.pdf, PDF p.26
+Figure 8: manufacturing, low-end private services and productivity in Sweden.
+Both compensation lines rise; they need not coincide exactly with productivity.
+As in the German figure, the caption's 1991st art differs from the plotted heading/base.
+Sources: S8 slides, PDF p.26; S8 assigned reading / notes, PDF p.22,23,25
+
+Slide 27: Export-price sensitivity and the wage-consumption trade-off
+Connection: The two national patterns receive a conditional explanation.
+The lecture's claim is that German exports in the period examined were more sensitive to price competitiveness than Swedish exports. The source relates Sweden's export composition to knowledge-intensive products and high-end services; it does not equate Germany with simple low-quality commodities.
+If an exporter competes strongly on price, wage restraint can help contain costs, but also restrain domestic consumption. Less price-sensitive exports can allow more room for rising domestic wages and demand. Productivity, exchange rates, imported inputs, product quality and mark-ups condition the link; nominal pay alone is not the full competitiveness measure.
+Read Germany has to compress wages as the model's historical trade-off, not an immutable law. The article does not establish that higher German wages could never coexist with exports or that Swedish exporters face no cost constraints.
+Sources: S8 slides, PDF p.27; S8 assigned reading / notes, PDF p.15,16,17,23,25
+
+Slide 28: Three demand configurations
+Connection: The conceptual diagram summarises the comparison.
+Export-led growth places relatively greater weight on foreign demand; consumption-led growth on household purchases; a mixed or balanced configuration combines them. The same purchase can be supported by wages, credit and institutional arrangements, so the categories require more than identifying whether a country exports anything.
+For the historical comparison, Germany illustrates the export-led path, Britain the consumption-led path, Sweden the combination, and Italy a failure to generate a comparably effective replacement driver. These are analytical patterns for the period, not permanent country definitions.
+Figure: Course files: 8-Week/Sitzung8 Growth Models.pdf, PDF p.28
+The diagram labels alternative and combined demand drivers.
+It does not show numerical weights, equal shares or a measured causal effect.
+Sources: S8 slides, PDF p.28; S8 assigned reading / notes, PDF p.12,13,25,28
+
+FOUR COMPREHENSION QUESTIONS
+1. [S8-B7-C1] What does 1994=100 mean in the compensation plots?
+2. [S8-B7-C2] What is the main German-Swedish sectoral contrast in the plots?
+3. [S8-B7-C3] Why does higher nominal pay not alone establish reduced export competitiveness?
+4. [S8-B7-C4] When can export and consumption drivers be complementary rather than sharply opposed?
+
+Block S8-B8: slides 29-29
+
+Slide 29: Conclusion: growth, distribution and vulnerabilities
+Connection: The country comparison reconnects to the question of diverse capitalist development.
+The lecture contrasts replacement demand drivers after the erosion of the Fordist wage-led configuration. Export-price sensitivity helps explain why some economies combine exports with domestic consumption more easily than others.
+Different models carry different tensions: the German-type price-sensitive export path can be linked to wage restraint and inequality; consumption-based expansion may involve growing household debt. These are patterned vulnerabilities, not universal conclusions that exports always create inequality or that consumption growth is necessarily financed only by borrowing.
+Baccaro and Pontusson explicitly recognise that models evolve and do not exhaust every country. Their concluding research agenda reconnects demand with education, innovation, finance and institutions. The broader lesson is to explain the mechanism, distribution and historical period rather than merely attach a national label.
+Sources: S8 slides, PDF p.29; S8 assigned reading / notes, PDF p.25,27,28
+
+FOUR COMPREHENSION QUESTIONS
+1. [S8-B8-C1] How does the growth-model perspective challenge an overly static use of national varieties?
+2. [S8-B8-C2] What vulnerabilities are associated with the German and British examples?
+3. [S8-B8-C3] Why is credit not a complete substitute for wage growth in the authors' comparison?
+4. [S8-B8-C4] What remains to connect demand explanations with production institutions?
+
+SOURCES AND SCOPE
+S8 assigned reading / notes: Course files: 8-Week/Session 11 Bacccaro Pontusson Growth Model.pdf. Page references in this guide are PDF page positions.
+S8 slides: Course files: 8-Week/Sitzung8 Growth Models.pdf. Page references in this guide are PDF page positions.
+ACCURACY NOTES
+Slide 12: Animal spirits is shortened to herd behaviour. Confidence and willingness to act under uncertainty are the broader Keynesian concept; herding is not its complete definition.
+S8 slides, PDF p.10,11,12
+Slide 21: OCR can omit Denmark and obscure signs in the earnings table. The original image includes Denmark; the table reports changes in ratios, not inequality levels.
+S8 slides, PDF p.21,22; S8 assigned reading / notes, PDF p.5,6
+Slide 25: Caption 1991-2007 differs from the plotted heading/base 1994-2007. Explain the visible 1994=100 series and do not invent observations outside the plotted comparison.
+S8 slides, PDF p.25,26; S8 assigned reading / notes, PDF p.23,24,25
+Slide 27: The German wage-compression wording could be mistaken for an immutable law. Retain the historical andconditional relative-price mechanism; productivity and export composition matter.
+S8 slides, PDF p.27,29; S8 assigned reading / notes, PDF p.15,16,25,28
+Unresolved source limitation: The exact construction underlying each decimal in the reproduced earnings-change table is not supplied on the slide; compare reported changes without inventing a percentage conversion.
+
+VOCABULARY
+Growth-model perspective (Lucio Baccaro and Jonas Pontusson)
+An approach comparing the relative demand drivers sustaining growth, their financing, distributional effects and institutional support; its national patterns can change over time.
+Sources: S8 slides, PDF p.4,18,22,29; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Wage share (Baccaro and Pontusson; national accounts)
+Labour compensation expressed as a share of GDP or income as defined by the source; a change in the share differs from a change in wage levels.
+Sources: S8 slides, PDF p.17; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Wage-led growth (Neo-Kaleckian analysis; Baccaro and Pontusson)
+A configuration in which the demand effects of labour income support growth; wages stimulate consumption while their cost effects on investment and exports must also be considered.
+Sources: S8 slides, PDF p.5,17,18; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Consumption-led growth (Baccaro and Pontusson)
+Growth relying relatively strongly on household consumption, which can be sustained by labour incomes and credit rather than a single exclusive funding source.
+Sources: S8 slides, PDF p.18,19,28; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Export-led growth (Baccaro and Pontusson)
+Growth relying relatively strongly on foreign demand, with domestic distribution and policy shaped partly by the conditions of export competitiveness.
+Sources: S8 slides, PDF p.19,27,28; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Balanced growth model (Baccaro and Pontusson; Swedish historical case)
+A configuration combining export expansion and household-consumption growth; balanced here does not mean a balanced budget or Solow steady-state growth.
+Sources: S8 slides, PDF p.20,28; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Corporatism (Comparative political economy; organised labour and employers)
+Institutionalised involvement of organised interests in bargaining and public policy, including coordination between employers, trade unions and public authorities.
+Sources: S8 slides, PDF p.6,7; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Social compromise (Postwar Fordism; Baccaro and Pontusson)
+A historically specific combination of wage bargaining, Keynesian demand management and welfare support helping sustain mass production and consumption.
+Sources: S8 slides, PDF p.6,13,15; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Income replacement (Welfare-state arrangements)
+Benefits that replace some lost employment earnings, providing social protection and potentially cushioning household spending during downturns.
+Sources: S8 slides, PDF p.14; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Residual welfare (Liberal welfare-regime ideal type)
+A comparatively limited safety-net approach with a larger role for market income and private provision than comprehensive universal public services.
+Sources: S8 slides, PDF p.14; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Status maintenance (Conservative/social-insurance welfare-regime ideal type)
+Protection that tends to preserve prior earnings or occupational position through employment-linked insurance benefits.
+Sources: S8 slides, PDF p.14; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Real wage (Wage and purchasing-power analysis)
+A wage adjusted for changes in prices, representing purchasing power rather than the nominal number of currency units paid.
+Sources: S8 slides, PDF p.19,25,26; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Wage restraint (Bargaining and export-competitiveness analysis)
+Limiting wage growth relative to a relevant benchmark; its effect depends on productivity, prices and competitors rather than nominal wages alone.
+Sources: S8 slides, PDF p.7,19,27; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Unit labour cost (Competitiveness analysis; Baccaro and Pontusson context)
+Labour cost per unit of output, determined by compensation relative to productivity; higher wages need not raise unit costs if productivity grows sufficiently.
+Sources: S8 slides, PDF p.19,27; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Price sensitivity of exports (Baccaro and Pontusson)
+The responsiveness of external demand to relative prices; greater sensitivity can intensify the tension between cost competitiveness and domestic wage-led consumption.
+Sources: S8 slides, PDF p.20,27,29; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Net exports (National accounts; demand comparison)
+Exports minus imports; subtracting imports avoids counting foreign production within domestic GDP when it is included in consumption or investment expenditure.
+Sources: S8 slides, PDF p.19,28; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+90-10 earnings ratio (OECD earnings data; Baccaro and Pontusson)
+Earnings at the 90th percentile divided by earnings at the 10th percentile; an increase indicates widening upper-to-lower earnings dispersion.
+Sources: S8 slides, PDF p.21; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Household indebtedness ratio (Baccaro and Pontusson; OECD data)
+Outstanding household liabilities relative to net disposable income in the displayed series; it is a stock-to-income ratio rather than annual debt repayments as a share of GDP.
+Sources: S8 slides, PDF p.23; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Net disposable income (Household-income statistics)
+Income available for consumption or saving after the relevant taxes, transfers and adjustments used in the source; it is not the same as GDP or gross wages.
+Sources: S8 slides, PDF p.23; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Labour-market dualisation (Baccaro and Pontusson; German application)
+Increasing division between employment segments with different pay, protection and bargaining conditions, such as protected manufacturing and weaker low-end services.
+Sources: S8 slides, PDF p.24,25; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Index base year (Historical compensation charts)
+A reference observation set equal to a common index value, here 1994=100, allowing relative changes to be compared without implying equal initial wage levels.
+Sources: S8 slides, PDF p.25,26; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Five-year moving average (Wage-share chart)
+A smoothing measure combining observations across a five-year window; it reduces short-run fluctuation but differs from the raw value for a single year.
+Sources: S8 slides, PDF p.17; S8 assigned reading / notes, PDF p.7,8,11,12,19,23,25
+
+Fordist mass production (Henry Ford; later political-economy application)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.5,6
+
+Economies of scale (Production theory; earlier Smith/Marshall discussion)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.5
+
+Aggregate demand (John Maynard Keynes)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.10,11
+
+Real investment (John Maynard Keynes)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.10
+
+Multiplier effect (Richard Kahn; John Maynard Keynes)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.11
+
+Accelerator effect (Acceleration principle; John Maurice Clark and Keynesian analysis)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.11
+
+Animal spirits (John Maynard Keynes)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.12
+
+Deficit spending (Keynesian fiscal policy)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.12
+
+Stagflation (1970s crisis analysis)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.15
+
+Neoliberalism (Hayek/Friedman and later policy projects)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.16
+
+LME and CME (Peter Hall and David Soskice)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.22
+
+Family welfare/business models (Ulrich Glassmann)
+Existing card: retain its established definition. This guide explains the application without introducing a duplicate flashcard.
+Sources: S8 slides, PDF p.14
+

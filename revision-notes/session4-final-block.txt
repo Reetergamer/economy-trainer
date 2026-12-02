@@ -1,0 +1,48 @@
+SESSION 4 — FINAL FOUR SLIDES, 16–19
+24 November 2026
+
+16 — KEYNES: DEMAND MANAGEMENT
+The diagram holds prices relatively fixed over an illustrated range with unused resources. Higher aggregate demand can therefore raise real output and employment. Its no-inflation label is conditional on these assumptions; it is not a guarantee for every economic situation. The earlier graph distinction remains a review priority, as explicitly reported by the learner.
+
+17 — HAYEK: THE ROAD TO SERFDOM
+The discussion moves from recovery policy to the political power involved in directing an economy. Hayek argues that comprehensive central planning concentrates control of production, investment and livelihoods in a central authority, threatening independent choices and individual freedom.
+The slide connects fascism with collectivist planning. This is Hayek’s political-historical interpretation, not an established proof that every government intervention creates dictatorship.
+Source correction: the slide’s phrase fascism is not an anti-capitalist reaction is unclear and likely misstated. Hayek’s own introduction rejects the interpretation of fascism/Nazism as a reaction against prior socialist tendencies; he links them to those tendencies. His interview specifically rejects the capitalist-reaction-against-socialism explanation. Learn the attributed planning/power/liberty argument, not the ambiguous slide phrase.
+
+18 — HAYEK: THE CONSTITUTION OF LIBERTY
+The proposed institutional framework combines competitive markets, individual liberty and the rule of law. Government power should be constrained by predictable general legal rules rather than arbitrary decisions.
+The rule of law is a legal framework for freedom; it does not imply the absence of government. The slide reports Margaret Thatcher’s endorsement to illustrate Hayek’s later political influence.
+Book distinction: The Road to Serfdom warns about concentrated planning power; The Constitution of Liberty develops a framework for protecting liberty.
+
+19 — CONCLUSION AND POLICY SCOPE
+The course’s Keynesian recovery argument makes demand management central when private spending is insufficient. The caution is that this is not a universal remedy for every kind of crisis. Do not translate it into a claim that Keynesian economics is relevant only when prices actually fall.
+The conclusion also links Friedman’s monetary-stability insights to modern central-bank tools. Quantitative easing is central-bank asset purchasing using newly created central-bank money. It is distinct from government expenditure exceeding government revenue. Do not infer that Friedman invented QE.
+
+NEW-ONLY VOCABULARY
+Collectivism (Friedrich Hayek’s critique): Organising economic life around a binding common plan that takes precedence over independent individual choices.
+Central planning (Friedrich Hayek’s critique): A central authority directing major production, investment and resource-allocation decisions instead of relying primarily on decentralised competitive decisions.
+Rule of law (Friedrich Hayek): Government power constrained by publicly known, predictable general rules that limit arbitrary interference with individuals.
+The Road to Serfdom (Friedrich Hayek): A book arguing that comprehensive central economic planning concentrates political power and threatens individual liberty.
+The Constitution of Liberty (Friedrich Hayek): A book defending individual liberty through general legal rules and competitive markets, against extensive central direction.
+Demand management (John Maynard Keynes; Keynesian policy): Policies influencing aggregate spending to stabilise output and employment, including support when private demand is insufficient.
+Fiscal policy (John Maynard Keynes’s policy framework): Government spending and taxation used to influence economic activity; deficit spending is one possible fiscal stance.
+Monetary policy (central banking; John Maynard Keynes and Milton Friedman): Central-bank measures affecting interest rates, money and financial conditions to influence activity and prices.
+Quantitative easing (central-bank policy; monetary-stability connection to Milton Friedman): Central-bank purchases of financial assets using newly created central-bank money, intended to ease financial conditions and encourage spending. The attribution is a connection to monetary analysis, not a claim that Friedman invented QE.
+
+FOUR COMPREHENSION QUESTIONS
+The registered four-item check is stored in mocks/economy-keynes-slides16-19-20261124-v1.json with its exact options, answer key, explanations and sources. It begins unanswered; no attempt or understanding is inferred from preparing it.
+Its topics are the conditions behind the horizontal-AS diagram, Hayek’s planning/power argument, the programme of The Constitution of Liberty, and QE versus deficit spending.
+
+SOURCES
+Main slides: /Users/home/Documents/Allgemein Schule/Studium/Economy/4-Week/Sitzung4_Keynsian Economics.pdf, PDF16–19.
+Assigned Keynesian reading: /Users/home/Documents/Allgemein Schule/Studium/Economy/4-Week/Session 4 Keynesian Economics.pdf, PDF3–5, printed56–58.
+Reading context for the brief Hayek slides: /Users/home/Documents/Allgemein Schule/Studium/Economy/5-Week/Session 5 Neoliberalism.pdf, PDF7–8, printed81–82. This supports the current material; it is not a substitute for teaching the Session5 slides.
+Hayek’s own text, introduction printed4 and rule-of-law discussion printed75:
+https://xenopraxis.net/readings/hayek_roadtoserfdom.pdf
+Hayek’s own interview, passages explaining the origins of The Road to Serfdom:
+https://static.library.ucla.edu/oralhistory/text/masters/21198-zz0008zd21-4-master.html
+QE technical clarification:
+https://www.bankofengland.co.uk/monetary-policy/quantitative-easing
+
+COVERAGE STATUS
+This finishes coverage of the19-slide Keynesian deck. The Hayek/Keynes mechanism and graphs remain unresolved review items; coverage is not mastery. A separate Week4 PartII deck remains separately tracked in the coverage audit. Session5 and6 offline preparation and the later trainer remain queued.

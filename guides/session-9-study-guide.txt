@@ -1,0 +1,369 @@
+WEB EDITION: explanations and figure-reading notes. Original figures are available in your course slide decks.
+
+Session 9: The Euro Crisis, Monetary Union and Different Models of Capitalism
+OFFLINE STUDY GUIDE
+Complete slide coverage, with the slides as the primary source and assigned readings used to explain mechanisms.
+Work through each consecutive four-slide block, answer its four comprehension questions, then check the separate answer book. The vocabulary list is at the end.
+Diagram images and source PDFs are included for offline use. Hypothetical examples are teaching applications, not additional historical observations.
+Sharing edition: no previous scores, personal study checkpoint or written responses are included. Track your own progress in the offline trainer.
+Primary material: all 25 lecture slides. The assigned Scharpf paper is a July 2011 historical analysis; PDF page 5 is printed page 1. Reading references use PDF positions.
+The guide explains every slide, including repeated agenda and diagrams. Main practice tests substantive course arguments; explicit factual corrections are identified.
+No exact chart-value memorization, unprovided video content or claim of predicting official exam questions.
+
+
+Block S9-B1: slides 1-4
+
+Slide 1: From growth models to the euro crisis
+Connection: Session 8 explained differences in sources of demand; Session 9 asks how those economies interacted under one currency.
+The topic is the euro crisis, monetary union and different models of capitalism. Germany’s export-oriented growth and the credit-supported demand of other member economies became interconnected. The central explanatory author is Fritz W. Scharpf.
+Keep three levels distinct throughout: national production and wage-setting institutions; the common monetary framework; and the financial shock that exposed accumulated vulnerabilities. The crisis is analysed as an interaction between them, rather than one event with one identical national cause.
+Sources: S9 slides, PDF p.1; S9 assigned reading / notes, PDF p.5,6
+
+Slide 2: Course sequence: regions, demand and monetary integration
+Connection: The agenda puts the monetary question after regional varieties and growth models.
+Session 7 showed why national labels can conceal regional differences. Session 8 asked whether demand is sustained primarily by consumption, exports or a combination. Session 9 now examines economies with different structures sharing the euro and a central bank.
+A shared currency removes national exchange-rate adjustments among its members. It does not by itself make their industries, bargaining systems, inflation or growth patterns identical. That gap between monetary integration and persistent economic diversity is the organizing problem.
+Sources: S9 slides, PDF p.2; S9 assigned reading / notes, PDF p.6,14,15
+
+Slide 3: Repeated agenda: keep the connection to demand
+Connection: This repeats the sequence, not a second theory.
+An exporter needs purchasers. If some economies restrain domestic demand and run external surpluses while others borrow to sustain purchases, their growth paths can reinforce one another before a crisis. Financial integration makes that interdependence easier to finance and potentially vulnerable when lending contracts.
+Use this transition to connect wages, imports, exports and credit. It is not a claim that every German export was bought by a southern euro member or that every deficit had the same composition.
+Sources: S9 slides, PDF p.3; S9 assigned reading / notes, PDF p.23,24,25,26
+
+Slide 4: The question: how did the crisis evolve, and how did countries respond?
+Connection: The course asks for a causal sequence and national differences.
+The lecture organizes the explanation into four phases: lower borrowing costs and credit expansion; Germany’s initially weak position and response; accumulating wage-cost and external imbalances; and the financial crisis becoming a sovereign refinancing crisis.
+The framework should let you explain why the same monetary environment could encourage a boom in one economy and place pressure on another. It should also distinguish the origins of vulnerability from the later consequences, including unemployment and public-debt increases.
+Sources: S9 slides, PDF p.4; S9 assigned reading / notes, PDF p.14,16,27,29,30
+
+FOUR COMPREHENSION QUESTIONS
+1. [S9-B1-C1] Why does the euro crisis follow the growth-model comparison in the course?
+2. [S9-B1-C2] Which three levels need to be connected in an explanation of the euro crisis?
+3. [S9-B1-C3] Why is one currency not evidence of one identical real economy?
+4. [S9-B1-C4] Distinguish a pre-crisis vulnerability from a later crisis consequence.
+
+Block S9-B2: slides 5-8
+
+Slide 5: Fritz W. Scharpf: institutional constraints on national economies
+Connection: The lecture identifies the author behind its explanation.
+Fritz W. Scharpf’s assigned paper, Monetary Union, Fiscal Crisis and the Preemption of Democracy (July 2011), argues that monetary union interacted with different national institutions to generate destabilizing imbalances. National governments remained politically accountable while losing important tools for managing their economies.
+The slide also associates Scharpf with the joint-decision trap. In broad terms this concerns decision systems in which multiple governments must agree, making substantial change difficult when their interests conflict. The label is background here; the lecture’s substantive crisis explanation follows on the next slides.
+Source qualification / correction:
+Biographical correction: the Max Planck Institute identifies Renate Mayntz as its founding director in 1984; Scharpf became its second director in 1986. Do not memorize the slide’s founding-director claim.
+Sources: S9 slides, PDF p.5; S9 assigned reading / notes, PDF p.5,6,38,41; MPIfG institutional history <https://www.mpifg.de/574223/geschichte>; Scharpf, Community and Autonomy, Joint-decision Trap chapter, printed pp.49-59 <https://www.mpifg.de/135440/mpifg_bd_68.pdf>
+
+Slide 6: Three theses: debt alone, structural differences and monetary union
+Connection: The author’s argument is reduced to three claims that the figures then develop.
+First, high initial public debt is not a sufficient general explanation of crisis vulnerability. Spain and Ireland entered the crisis with comparatively low public-debt ratios, unlike Greece. The thesis challenges a uniform fiscal-profligacy account; it does not make government debt irrelevant.
+Second, national differences in production, wage setting, growth and inflation matter. These are institutional and economic differences, not simply different attitudes toward saving. Third, sharing a currency and monetary policy can amplify those differences when policy fits the euro-area average rather than each member’s conditions.
+The mechanism is therefore structural difference → asymmetric monetary effects → divergent demand and costs → financial vulnerability. The international crisis then exposes and deepens those vulnerabilities.
+Sources: S9 slides, PDF p.6; S9 assigned reading / notes, PDF p.14,16,24,25,26,27,28,29,30
+
+Slide 7: Government debt: why the starting positions matter
+Connection: The first thesis is supported by contrasting country trajectories.
+The graph plots general government gross debt as a percentage of GDP for Greece, Ireland, Portugal, Germany and Spain from 1999, with endpoints extending to 2012. Greece already has a high ratio; Ireland and Spain have much lower pre-crisis ratios and then large increases.
+The relevant finding is that vulnerability cannot be read from one common high-debt starting condition. A private credit boom can end in a public-debt problem when banks need support and recession weakens government revenue. Italy is not one of the plotted series; do not silently substitute it for Ireland.
+Figure: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf, PDF p.7
+Greece begins near the top; Spain and Ireland are comparatively low before the financial crisis.
+Follow the change around the crisis, not just the final ordering. Debt/GDP can rise because debt increases and because GDP falls.
+The source is AMECO as reproduced in a July 2011 paper. Endpoints beyond publication are projections in that data vintage, not completed 2012 observations.
+Sources: S9 slides, PDF p.7; S9 assigned reading / notes, PDF p.27,28,29
+
+Slide 8: Inflation convergence before the euro: closer, not identical
+Connection: The second thesis begins with the earlier monetary setting.
+The figure shows falling consumer-price inflation in several European countries between 1980 and 1995. Rates become closer, but differences remain. In Scharpf’s account, efforts to qualify for monetary union increased confidence that governments would sustain greater price stability.
+Before union, inflation and wage-cost differences could be accompanied by exchange-rate realignments. As long as devaluation remained possible, lenders could demand extra interest to cover that currency risk. Expectations of irrevocably fixing exchange rates helped those premia shrink before and around euro entry.
+Convergence of inflation and borrowing conditions did not mean convergence of wage-setting institutions. That distinction explains why differences could reappear or accumulate under the common monetary regime.
+Figure: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf, PDF p.8
+All displayed countries show substantial disinflation relative to the early 1980s.
+Italy remains above Germany and France near the end. The economically relevant feature is residual national variation despite the overall downward movement.
+Sources: S9 slides, PDF p.8; S9 assigned reading / notes, PDF p.11,12,13,14
+
+FOUR COMPREHENSION QUESTIONS
+1. [S9-B2-C1] What does Scharpf challenge by comparing Ireland and Spain with Greece?
+2. [S9-B2-C2] How can national wage-setting institutions matter in monetary union?
+3. [S9-B2-C3] Why did declining devaluation risk matter for borrowing rates?
+4. [S9-B2-C4] Why does pre-entry inflation convergence not settle the problem of real convergence?
+
+Block S9-B3: slides 9-12
+
+Slide 9: Phase 1: cheaper borrowing and credit-supported growth
+Connection: The pre-entry change in risk perceptions becomes a growth impulse.
+The disappearance of national devaluation risk and declining risk premia brought borrowing rates in previously higher-rate member economies toward Germany’s lower rates. Scharpf describes a boost to investment and demand where financing costs fell substantially.
+Credit expansion could support construction, consumption and imports. When domestic spending grew more rapidly than competitive export capacity, external deficits widened. In Spain and Ireland, housing and private borrowing are especially important in the reading; Greece also had serious pre-existing fiscal problems.
+The ECB set a common monetary policy for the euro area. This must not be described as a separate low ECB policy rate for each southern country. National market rates and the extra risk premium on those rates are different from the common policy rate.
+Sources: S9 slides, PDF p.9; S9 assigned reading / notes, PDF p.13,14,16,17,20,21,22,23,24; ECB: nominal and real interest rates <https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/nominal_and_real_interest_rates.en.html>
+
+Slide 10: Current-account imbalances: Germany and deficit economies
+Connection: The external side of the credit boom is made visible.
+The current account records the balance of goods and services trade plus net primary income and net secondary income between residents and non-residents. Primary income includes labour and investment income; secondary income includes current transfers. It differs from both the trade balance alone and the government budget balance.
+The graph shows Germany moving into a substantial surplus while Greece, Portugal and Spain develop persistent deficits; Ireland is also in deficit before the crisis. In Scharpf’s mechanism, credit-supported domestic expenditure and relative cost changes help explain this divergence.
+A country’s external deficit is associated with cross-border financing and changes in foreign assets and liabilities. Borrowing can supply that financing, but a domestic tax increase is not itself an inflow of foreign funds. Fiscal policy can change demand, saving and imports, which is an adjustment mechanism rather than a definition of external financing.
+Figure: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf, PDF p.10
+Identify Germany’s surplus against the persistent deficits of the other displayed economies.
+The current-account balance is expressed relative to GDP. The crisis discussion concerns external relations, not a chart of government budgets.
+Source qualification / correction:
+The slide’s explanatory overlay wrongly equates the current-account sign with the goods-and-services trade-balance sign and suggests taxes as direct external financing. Use the corrected definition above.
+Sources: S9 slides, PDF p.10; S9 assigned reading / notes, PDF p.21,24,25; ECB: current account components and financial-account distinction <https://data.ecb.europa.eu/methodology/what-are-current-and-capital-account-balances>
+
+Slide 11: Who borrows? Household debt and the public/private distinction
+Connection: The lecture prevents public borrowing from swallowing the whole explanation.
+Glassmann and Filsinger’s 2015 comparison measures household debt relative to annual net disposable income. It shows substantial household borrowing in several northern economies as well as Spain; Italy is much lower. Private indebtedness therefore does not map neatly onto a simple north-good/south-bad fiscal story.
+The purpose is to distinguish the borrower and the income base: households are not governments, and household disposable income is not GDP. Mortgage finance, housing institutions and growth arrangements help make borrowing patterns different across countries.
+This later cross-section is a supporting comparison. The reading supplies the pre-crisis mechanism; the 2015 chart alone does not establish how much households borrowed before 2008 or which borrowing caused the euro crisis.
+Figure: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf, PDF p.11
+The plotted measure is private HOUSEHOLD debt as a percentage of annual NET disposable income.
+Denmark and the Netherlands are toward the high end; Italy is far below them. Spain and Italy differ considerably.
+Retain the country contrast and public/private distinction; do not learn exact bar heights as pre-crisis observations.
+Sources: S9 slides, PDF p.11; Glassmann and Filsinger (2021), publisher record and Figure 1; full direct access previously restricted <https://www.tandfonline.com/doi/full/10.1080/09644008.2021.1877662>
+
+Slide 12: Why the Bundesbank model influenced the Eurosystem
+Connection: The lecture steps back to explain the institutional bargain.
+Under the European Monetary System, other currencies were effectively anchored to the Deutschmark. To maintain their pegs, other central banks often had to follow the Bundesbank even when German conditions differed from their own. Monetary union promised to end that asymmetric dependence and eliminate intra-union devaluation risk.
+Germany would lose a monetary policy closely fitted to its own economy and the credibility advantage of the stable Mark. In Scharpf’s historical interpretation, accepting monetary union was linked to the political bargain around German unification, while Germany obtained a strongly independent European central bank with price stability as its priority.
+This is why the institutional design matters: union replaced a German-centred system with a common policy, but retained a stability-oriented framework. The convergence criteria were intended to screen prospective members for readiness; they did not harmonize every institution of the real economy.
+Sources: S9 slides, PDF p.12; S9 assigned reading / notes, PDF p.10,11,12,13
+
+FOUR COMPREHENSION QUESTIONS
+1. [S9-B3-C1] How could lower borrowing costs produce an external deficit?
+2. [S9-B3-C2] What belongs in the current account besides goods and services?
+3. [S9-B3-C3] Why distinguish household indebtedness from public indebtedness?
+4. [S9-B3-C4] Why did Germany seek a Bundesbank-like European central bank?
+
+Block S9-B4: slides 13-16
+
+Slide 13: The four Maastricht convergence criteria
+Connection: The stability-oriented institutional design is specified.
+Price stability: sustainable inflation performance, with the average inflation rate no more than 1.5 percentage points above that of, at most, the three best-performing member states in price stability. The comparison is a reference group, not an absolute 1.5% inflation ceiling.
+Sound and sustainable public finances: the state must not be subject to a Council decision that an excessive deficit exists. The familiar treaty reference values are a government deficit of 3% of GDP and government debt of 60% of GDP, assessed with provisions for exceptional or temporary excess deficits and sufficiently declining debt.
+Durable convergence: the average nominal long-term interest rate must not exceed the corresponding reference countries’ rate by more than 2 percentage points. Exchange-rate stability: at least two years in ERM II without severe tensions, especially without devaluing the central rate against the euro on the country’s own initiative.
+These are four criteria even though the fiscal criterion includes two numerical reference values. Passing them does not establish that production systems, inflation dynamics or collective-bargaining arrangements will remain identical after entry.
+Figure: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf, PDF p.13
+Read all four columns: prices; public finances; long-term interest rates; exchange-rate stability.
+The 3% and 60% annotations belong to the public-finance criterion, not separate fifth and sixth criteria.
+Sources: S9 slides, PDF p.13; S9 assigned reading / notes, PDF p.12,13; ECB: convergence criteria and reference-value provisions <https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.en.html>
+
+Slide 14: Phase 2: Germany loses its relative low-interest advantage
+Connection: The same convergence now looks different from Germany’s perspective.
+Other member economies received a large drop in market borrowing rates; Germany, already at low rates, did not receive an equivalent convergence bonus. Scharpf also emphasizes that Germany’s lower inflation meant higher real borrowing costs than in faster-inflating members facing similar nominal rates.
+The approximate relation is real interest rate = nominal interest rate minus inflation. For investment decisions the expected real rate uses expected inflation. A common nominal financing rate can therefore be relatively restrictive in a low-inflation economy and relatively expansionary in a higher-inflation economy.
+The lecture connects this asymmetric impulse to weak German investment, domestic demand and labour-market performance up to the mid-2000s. It is a loss of relative advantage, not a claim that the ECB never cut interest rates affecting Germany.
+Source qualification / correction:
+The slide’s wording about ECB rates falling only for other countries conflates common policy rates with converging national borrowing rates. Keep the two distinct.
+Sources: S9 slides, PDF p.14; S9 assigned reading / notes, PDF p.14,16,17,18; ECB: nominal and real interest rates <https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/nominal_and_real_interest_rates.en.html>
+
+Slide 15: Common ECB policy rates are not national risk premia
+Connection: The policy-rate figure needs to be connected correctly to the preceding mechanism.
+The chart contains the main refinancing operations rate, marginal lending facility rate and deposit facility rate. They are common euro-area policy instruments. The refinancing and lending rates concern central-bank liquidity provision; the deposit rate concerns eligible overnight deposits at the central bank.
+Their historical movements show that the common monetary stance changed over time. The previous national comparison instead concerns different risk premia and real-rate effects around that common stance. One common policy does not guarantee identical bank lending conditions across national financial systems.
+Figure: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf, PDF p.15
+Keep this policy-rate history separate from the national ten-year government-bond yields shown later.
+The chart extends from 1999 into 2025 despite the heading saying 2000-2024. Its endpoint is a historical chart endpoint, not a claim about today’s rates.
+Sources: S9 slides, PDF p.15; ECB: definitions and history of key interest rates <https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html>
+
+Slide 16: Germany’s response: Hartz reforms, wage pressure and exports
+Connection: The lecture explains a national response to weak employment and demand.
+The Hartz labour-market and welfare reforms changed social assistance, unemployment support and incentives to accept employment. The lecture links them to stronger downward pressure on wages and an export-oriented response: restrained labour costs supported cost competitiveness while domestic purchasing power remained comparatively weak.
+It also links German support for fiscal discipline or austerity to a model relying heavily on exports rather than a domestic spending expansion. This can conflict with the needs of countries whose recovery would require stronger domestic or external demand.
+Treat this as a causal interpretation, not a proof that Hartz alone created German export success or began all wage restraint. The assigned reading also discusses reunification costs, earlier bargaining changes and the export sector’s coordinated wage setting.
+Source qualification / correction:
+Additional research dates important German wage-setting changes before Hartz and disputes a central Hartz role in competitiveness gains. Preserve the course mechanism while avoiding a single-cause claim.
+Sources: S9 slides, PDF p.16; S9 assigned reading / notes, PDF p.17,18,19,20; Dustmann et al. (2014), From Sick Man of Europe to Economic Superstar, especially printed p.184; qualification only <https://www.homepages.ucl.ac.uk/~uctpb21/Cpapers/jep_germany_competitiveness.pdf>
+
+FOUR COMPREHENSION QUESTIONS
+1. [S9-B4-C1] Name the four convergence criteria and identify the fiscal reference values.
+2. [S9-B4-C2] Why can similar nominal interest rates imply different real borrowing costs?
+3. [S9-B4-C3] What is wrong with saying the ECB cut a southern policy rate but not Germany’s?
+4. [S9-B4-C4] How does the lecture connect Hartz reforms to the German growth strategy?
+
+Block S9-B5: slides 17-20
+
+Slide 17: Divergent labour-market paths: Germany and Italy
+Connection: The national response is followed by observed outcomes.
+The comparison shows German unemployment rising to the mid-2000s and then falling, while Italian unemployment rises markedly after the financial crisis and remains much higher later. The EU-25 series provides an aggregate comparison. These paths make the lecture’s claim of divergent national experience concrete.
+Use the finding to explain the question posed by Scharpf: why did common monetary membership coexist with such different outcomes? The mechanism combines institutions, costs, demand and financing; the graph is not a separate theory of unemployment.
+Figure: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf, PDF p.17
+Germany’s high point precedes the financial crisis; its later trajectory differs from Italy’s.
+The title covers 1998-2017. The next graph has a different time window and an explicit age restriction. Do not fuse them into one exact numerical series.
+Sources: S9 slides, PDF p.17
+
+Slide 18: Early boom, then sudden unemployment increases
+Connection: The broader country comparison shows why apparently successful pre-crisis paths were vulnerable.
+For ages 25-64 over 1999-2009, unemployment falls before the crisis in several credit-expanding economies, especially Spain. Germany’s unemployment first rises and then improves. Around the crisis, Spain and Ireland deteriorate sharply.
+Scharpf’s point is that lower unemployment during a credit boom did not establish sustainable convergence. Financing conditions could temporarily support demand and employment while cost and external imbalances accumulated. When credit conditions reversed, the demand-dependent employment gains became vulnerable.
+Figure: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf, PDF p.18
+Compare Germany’s early weakness with the initially improving labour markets in the booming economies.
+Spain and Ireland show particularly abrupt deterioration at the crisis endpoint. This is the economic comparison to retain, not a generic exercise about line slopes.
+Sources: S9 slides, PDF p.18; S9 assigned reading / notes, PDF p.18
+
+Slide 19: Phase 3: wage divergence and mutually connected imbalances
+Connection: The lecture combines the monetary impulse with national responses.
+Germany’s wage restraint reduced its labour-cost growth relative to partners and limited domestic demand. The lecture links this to export surpluses, while Greece, Ireland, Portugal and Spain sustained imports partly through credit-supported spending. Surplus and deficit growth paths were connected through trade and finance.
+Within the euro, a deficit country could no longer devalue its own national currency against Germany or set an independent national policy interest rate. Its relative competitiveness therefore could not be restored through those former national instruments.
+Adjustment still remained possible through wages and other costs, productivity, changes in spending and imports, transfers or policy reform. These routes can be slow and costly in employment and income. The loss of exchange-rate adjustment is not an impossibility of all current-account adjustment.
+Source qualification / correction:
+The slide literally says deficits cannot be corrected because of EMU. That is too strong: independent nominal devaluation is removed, while other adjustment channels remain.
+Sources: S9 slides, PDF p.19; S9 assigned reading / notes, PDF p.19,20,21,23,24,25,28,31,35; ECB Economic Bulletin 4/2015, Box 4, printed pp.43-45: current-account adjustment <https://www.ecb.europa.eu/pub/pdf/ecbu/eb201504.en.pdf>
+
+Slide 20: German wage restraint: real compensation trajectories
+Connection: The first cost-related figure illustrates the wage-income side of divergence.
+Real compensation per employee grows much less in Germany than in Ireland and Greece during the pre-crisis years, with Spain and Portugal also generally above the German trajectory. This is consistent with the course’s contrast between restrained German purchasing power and stronger wage-income growth elsewhere.
+Real compensation adjusts remuneration for prices and therefore concerns purchasing power. It is not the same measure as nominal pay or unit labour costs. The next figure adds the relationship between compensation and productivity, which matters for production-cost competitiveness.
+Figure: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf, PDF p.20
+The countries are each indexed to 2000 = 100. Germany’s weak relative growth is the substantive result.
+Do not read equal starting indices as equal actual wages. Post-publication endpoints in the 2011 source are projections.
+Sources: S9 slides, PDF p.20; S9 assigned reading / notes, PDF p.19
+
+FOUR COMPREHENSION QUESTIONS
+1. [S9-B5-C1] How did the early German employment path differ from those in credit-booming economies?
+2. [S9-B5-C2] Connect German wage restraint with both exports and domestic demand.
+3. [S9-B5-C3] Which adjustment instruments did monetary union remove, and which routes remained?
+4. [S9-B5-C4] What does the real-compensation comparison add to the account?
+
+Block S9-B6: slides 21-24
+
+Slide 21: Unit labour costs: wages relative to productivity
+Connection: The competitiveness mechanism requires costs per unit, not wages alone.
+Unit labour costs relate labour compensation per worker to real output per worker. They can rise when compensation grows faster than productivity, and can be restrained by wage moderation, productivity improvements or a combination. A highly paid worker is not necessarily a high-cost worker per unit produced.
+The graph shows Germany’s much flatter unit-cost trajectory compared with Greece, Spain, Portugal and Ireland before the crisis. Scharpf links these cumulative differences to changing relative competitiveness inside a currency area where nominal exchange rates cannot offset them.
+Faster unit-cost growth is a mechanism within the argument, not an exhaustive explanation of every export outcome. Export composition, quality and foreign demand also matter; Session 8 already distinguished these channels.
+Figure: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf, PDF p.21
+Germany remains much closer to its base-year index while the other trajectories rise substantially.
+The meaningful comparison is relative cost development. It does not establish that every German product became absolutely cheaper or that German wages were the lowest.
+Sources: S9 slides, PDF p.21; S9 assigned reading / notes, PDF p.23,24
+
+Slide 22: Phase 4: from banking crisis to fiscal deterioration
+Connection: The international shock turns the accumulated vulnerabilities into an acute crisis.
+The financial crisis disrupted banks and cross-border financing. Banks reduced lending as losses, funding pressure and uncertainty increased. Households and firms that depended on new credit faced constraints, weakening demand, investment and employment.
+Public finances deteriorated through bank support and the recession: lower tax receipts, higher unemployment-related expenditure and falling GDP worsened deficits and debt ratios. Ireland and Spain show especially clearly why a crisis can migrate from private balance sheets to the public sector.
+Greece’s pre-existing public-debt and fiscal problems mean that bank rescue is not an identical origin story for every country. Distinguish the shared transmission mechanism from the specific national starting conditions.
+Sources: S9 slides, PDF p.22; S9 assigned reading / notes, PDF p.27,28,29
+
+Slide 23: Sovereign risk returns: refinancing becomes expensive
+Connection: Banking and recession problems feed back into government financing.
+Investors reassessed the ability of weak-growth, highly indebted states to service their debt. Larger risk premia raised the yields demanded on new government borrowing. Refinancing means replacing debt reaching maturity with new borrowing; higher refinancing costs can make an already fragile fiscal position worse.
+This is the reversal of the pre-crisis convergence of national borrowing costs. Euro membership removed national devaluation risk but did not make sovereign default or restructuring risk vanish. Markets could therefore price government debts very differently again.
+The feedback is weak growth and bank-related fiscal costs → doubts about repayment → higher borrowing costs → further fiscal pressure. The common ECB rate and national sovereign yields remain distinct throughout.
+Sources: S9 slides, PDF p.23; S9 assigned reading / notes, PDF p.29,30
+
+Slide 24: Government-bond yields: convergence gives way to divergence
+Connection: The risk-premium mechanism is visible in the financial data.
+The ten-year government-bond yield series show close borrowing conditions in the earlier euro years and widening differences after the financial shock. Greece’s yield rises most dramatically by 2010; Ireland and Portugal also rise above Germany, while Spain’s increase is smaller in this window.
+The point is that the currency union did not permanently equalize perceived sovereign credit risk. Germany’s yield can fall while Greek yields rise even though both countries share the ECB’s monetary policy. Investors demand different compensation for holding different governments’ debt.
+Figure: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf, PDF p.24
+Read the pre-crisis closeness and later split as a change in national sovereign financing conditions.
+Greece is the extreme trajectory in the displayed period. The lines are not separate national central-bank policy rates.
+Sources: S9 slides, PDF p.24; S9 assigned reading / notes, PDF p.30
+
+FOUR COMPREHENSION QUESTIONS
+1. [S9-B6-C1] Why is unit labour cost more relevant to cost competitiveness than wages alone?
+2. [S9-B6-C2] Give two routes from the banking crisis to worsening public finances.
+3. [S9-B6-C3] Why can sovereign yields diverge inside one currency union?
+4. [S9-B6-C4] Why can higher refinancing costs become self-reinforcing?
+
+Block S9-B7: slides 25-25
+
+Slide 25: Conclusion: monetary integration without sufficient real convergence
+Connection: The four phases lead back to the institutional question.
+Scharpf’s central conclusion is that a uniform monetary framework can generate or reinforce divergent national paths when economies differ in wage-setting institutions, inflation, production and demand. Nominal convergence before entry did not ensure lasting convergence of the real economies.
+The crisis sequence connects falling risk premia and credit expansion to wage-cost and external imbalances, then the financial shock, fiscal deterioration and sovereign repricing. Germany’s export strategy and the credit-supported demand of deficit economies are interconnected parts of the account.
+The lost instruments are independent national policy rates and nominal exchange-rate adjustment inside the union. Other adjustments remain, but they can demand severe wage, spending and employment changes. In the reading, this also becomes a democratic problem: national governments remain accountable for outcomes while their effective choices are constrained.
+Keep the argument historically dated to the July 2011 paper. It evaluates the early crisis and then-current rescue framework; it is not a complete account of all later euro-area reforms.
+Sources: S9 slides, PDF p.25; S9 assigned reading / notes, PDF p.6,27,28,31,37,38,39,40,41,42; ECB Economic Bulletin 4/2015, Box 4, printed pp.43-45: current-account adjustment <https://www.ecb.europa.eu/pub/pdf/ecbu/eb201504.en.pdf>
+
+FOUR COMPREHENSION QUESTIONS
+1. [S9-B7-C1] What is Scharpf’s central institutional explanation of euro-area divergence?
+2. [S9-B7-C2] Reconstruct the four-phase crisis sequence.
+3. [S9-B7-C3] Why is neither “all fiscal overspending” nor “no fiscal problem” adequate?
+4. [S9-B7-C4] What democratic issue does the assigned reading add?
+
+SOURCES AND SCOPE
+S9 assigned reading / notes: Course files: 9-Week/2011 MPIfG Scharpf Monetary Union.pdf. Page references in this guide are PDF page positions.
+S9 slides: Course files: 9-Week/Sitzung9_Euro Crisis, Monetray Union etc.pdf. Page references in this guide are PDF page positions.
+ACCURACY NOTES
+Slide 10: Current account is equated with trade balance and domestic taxation is offered as direct external financing. Use the goods/services plus net primary/secondary income definition. Distinguish adjustment through fiscal policy from cross-border financing.
+ECB: current account components and financial-account distinction <https://data.ecb.europa.eu/methodology/what-are-current-and-capital-account-balances>
+Slide 14-15: Common ECB policy rates and national borrowing-rate convergence are conflated. Explain nominal policy rates, market risk premia and real interest rates separately.
+ECB: nominal and real interest rates <https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/nominal_and_real_interest_rates.en.html>
+Slide 19,25: Loss of national devaluation is described as impossibility of correcting external deficits. Other adjustment routes remain; their costs are central to the argument.
+ECB Economic Bulletin 4/2015, Box 4, printed pp.43-45: current-account adjustment <https://www.ecb.europa.eu/pub/pdf/ecbu/eb201504.en.pdf>
+Slide 6,7,22: The debt thesis can be overgeneralized. Spain and Ireland weaken a uniform initial-public-debt explanation; Greece still had major pre-existing fiscal problems.
+S9 slides, PDF p.6,7,22; S9 assigned reading / notes, PDF p.27,28,29,30
+Slide 13: Numerical convergence criteria need their proper reference groups and exceptions. 1.5 and 2 are percentage-point margins over reference-country averages; the fiscal reference values are assessed with treaty provisions.
+ECB: convergence criteria and reference-value provisions <https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.en.html>
+Unresolved source limitation: The complete set of raw observations behind the lecture charts has not been independently reconstructed. The 2015 household-debt publisher page was previously inaccessible directly; the recorded verification used its indexed figure text.
+
+VOCABULARY
+European Monetary Union (EMU) (Fritz W. Scharpf’s euro-crisis analysis)
+A monetary arrangement in which participating economies share a currency and common monetary policy, giving up independent national policy interest rates and nominal exchange-rate changes against one another.
+Sources: S9 slides, PDF p.6,9,12,25; S9 assigned reading / notes, PDF p.6,10,14
+
+Risk premium (Fritz W. Scharpf’s euro-crisis analysis)
+Additional compensation lenders demand for bearing perceived risk. Before euro entry, reduced devaluation risk helped national borrowing rates converge; in the crisis, sovereign credit-risk premia rose again.
+Sources: S9 slides, PDF p.8,9,23,24; S9 assigned reading / notes, PDF p.11,13,14,30
+
+Current-account balance (Scharpf’s external-imbalance analysis; ECB accounting definition)
+The balance of a country’s trade in goods and services plus net primary income and net secondary income with non-residents. It is distinct from the trade balance alone and from the government budget balance.
+Sources: S9 slides, PDF p.9,10,19; S9 assigned reading / notes, PDF p.24,25; ECB: current account components and financial-account distinction <https://data.ecb.europa.eu/methodology/what-are-current-and-capital-account-balances>
+
+Primary income (ECB current-account accounting; clarification of Scharpf’s external-imbalance topic)
+Income earned from supplying labour, capital or other productive resources across borders, including employee compensation, interest and dividends; net primary income is receipts from abroad minus payments abroad.
+Sources: S9 slides, PDF p.10; ECB: current account components and financial-account distinction <https://data.ecb.europa.eu/methodology/what-are-current-and-capital-account-balances>
+
+Secondary income (ECB current-account accounting; clarification of Scharpf’s external-imbalance topic)
+Current transfers between residents and non-residents without a corresponding exchange of goods, services or assets, such as personal current transfers and certain aid payments. Net secondary income is part of the current account.
+Sources: S9 slides, PDF p.10; ECB: current account components and financial-account distinction <https://data.ecb.europa.eu/methodology/what-are-current-and-capital-account-balances>
+
+Maastricht convergence criteria (EU treaty framework discussed by Fritz W. Scharpf)
+Conditions assessing price stability, sustainable public finances, long-term interest-rate convergence and exchange-rate stability before euro adoption. The fiscal reference values are deficit/GDP of 3% and debt/GDP of 60%, subject to treaty qualifications.
+Sources: S9 slides, PDF p.12,13; S9 assigned reading / notes, PDF p.12,13; ECB: convergence criteria and reference-value provisions <https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.en.html>
+
+Nominal interest rate (Scharpf’s monetary-union analysis; ECB terminology)
+The interest rate stated in monetary terms before adjustment for inflation. A common nominal rate can imply different real financing costs where expected inflation differs.
+Sources: S9 slides, PDF p.9,14,15,24; S9 assigned reading / notes, PDF p.16,17; ECB: nominal and real interest rates <https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/nominal_and_real_interest_rates.en.html>
+
+Real interest rate (Scharpf’s monetary-union analysis; ECB terminology)
+An inflation-adjusted interest rate, approximately the nominal rate minus inflation. For forward-looking borrowing or investment decisions, expected inflation is the relevant adjustment.
+Sources: S9 slides, PDF p.14; S9 assigned reading / notes, PDF p.16,17; ECB: nominal and real interest rates <https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/nominal_and_real_interest_rates.en.html>
+
+Hartz reforms (German labour-market reforms; Scharpf and the lecture’s interpretation)
+Changes to employment services, unemployment support and social assistance associated with Germany’s early-2000s labour-market reform programme. The course links their wage and employment incentives to an export-oriented response, without establishing them as the sole cause of wage restraint.
+Sources: S9 slides, PDF p.16; S9 assigned reading / notes, PDF p.18,19,20
+
+Nominal devaluation (Scharpf’s monetary-union adjustment analysis)
+A reduction in the external value of a national currency under an adjustable exchange-rate regime. A euro member cannot independently devalue a separate national currency against other euro members.
+Sources: S9 slides, PDF p.12,19,25; S9 assigned reading / notes, PDF p.11,12,28
+
+Internal devaluation (Scharpf’s euro-area adjustment analysis)
+An attempt to restore relative cost competitiveness inside a fixed-currency arrangement by reducing domestic wages and other costs relative to trading partners, rather than changing a national nominal exchange rate. It can carry substantial demand and employment costs.
+Sources: S9 slides, PDF p.19,25; S9 assigned reading / notes, PDF p.28,31,35
+
+Sovereign refinancing (Fritz W. Scharpf’s sovereign-debt crisis analysis)
+A government’s replacement of maturing debt with new borrowing. Higher yields on new borrowing raise refinancing costs and can deepen fiscal vulnerability.
+Sources: S9 slides, PDF p.23,24; S9 assigned reading / notes, PDF p.29,30
+
+Public debt versus private debt (Scharpf; household comparison by Glassmann and Filsinger)
+Public debt is owed by government; private debt is owed by private borrowers such as households and firms. Private banking losses and recession can worsen public finances, so a later public-debt crisis need not begin as high government borrowing.
+Sources: S9 slides, PDF p.6,7,11,22; S9 assigned reading / notes, PDF p.27,28,29
+
+Household debt / net disposable income (Glassmann and Filsinger’s comparison used in the euro-crisis lecture)
+A comparison of household debt outstanding with annual household income available after taxes and transfers and net of capital consumption. It measures household indebtedness relative to that income base, not government debt relative to GDP.
+Sources: S9 slides, PDF p.11
+
+Unit labour costs (Scharpf’s cost-competitiveness analysis)
+Labour compensation per unit of real output, calculated as compensation per employee relative to real output per employed person. Wage growth relative to productivity, rather than wages alone, shapes this measure.
+Sources: S9 slides, PDF p.21; S9 assigned reading / notes, PDF p.24
+
+Real compensation per employee (Scharpf’s wage-income comparison)
+Employee compensation adjusted for prices, reflecting remuneration in purchasing-power terms. Its growth differs from unit labour-cost growth because the latter also relates compensation to productivity.
+Sources: S9 slides, PDF p.20; S9 assigned reading / notes, PDF p.19
+
+Real convergence (Fritz W. Scharpf’s euro-crisis conclusion)
+A process of economies becoming more similar in their real economic structures and performance, rather than merely sharing a currency or meeting entry indicators. The euro-crisis argument stresses persistent differences in institutions, costs and growth paths.
+Sources: S9 slides, PDF p.6,25; S9 assigned reading / notes, PDF p.14,15,37,38
+
+Joint-decision trap (Fritz W. Scharpf)
+A situation in which decisions requiring agreement among multiple interdependent governments can be blocked or diluted by conflicting interests, making substantial reform difficult. The euro-crisis slide names this contribution as author background.
+Sources: S9 slides, PDF p.5; Scharpf, Community and Autonomy, Joint-decision Trap chapter, printed pp.49-59 <https://www.mpifg.de/135440/mpifg_bd_68.pdf>
+
