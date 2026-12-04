@@ -1,13 +1,13 @@
 'use strict';
 const PREFIX = 'economy-trainer:' + self.registration.scope + ':';
-const CACHE = PREFIX + '20261202-3bad36b5c2d25247';
+const CACHE = PREFIX + '20261204-3ae23cd42c2721fe';
 const BASE = new URL('./', self.location.href);
 const FILES = ["./", "./index.html", "./README.html", "./manifest.webmanifest", "./icon.svg", "guides/session-10-study-guide.txt", "guides/session-5-study-guide.txt", "guides/session-6-study-guide.txt", "guides/session-7-study-guide.txt", "guides/session-8-study-guide.txt", "guides/session-9-study-guide.txt", "revision-notes/Authors and the Great Depression.txt", "revision-notes/Liberalism and neoliberalism.txt", "revision-notes/Week 4 supplement - reductionism.txt", "revision-notes/hayek-keynes-revision.txt", "revision-notes/session4-final-block.txt"].map(path => new URL(path, BASE).href);
 const FILE_SET = new Set(FILES);
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    await cache.addAll(FILES);
+    await cache.addAll(FILES.map(url => new Request(url, {cache: 'reload'})));
     await self.skipWaiting();
   })());
 });
